@@ -1,0 +1,2864 @@
+<h2 id="crossreference" class="list">Cross-reference for MVIKG Ontology classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by MVIKG Ontology.
+<div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#https://w3id.org/biolink/vocab/Article" title="https://w3id.org/biolink/vocab/Article">article</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a></li>
+  <li><a href="#Biome" title="https://w3id.org/mvikg#Biome">Biome</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Book" title="https://w3id.org/biolink/vocab/Book">book</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/BookChapter" title="https://w3id.org/biolink/vocab/BookChapter">book chapter</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/ChemicalEntity" title="https://w3id.org/biolink/vocab/ChemicalEntity">chemical entity</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct" title="https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct">chemical entity or gene or gene product</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide" title="https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide">chemical entity or protein or polypeptide</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment" title="https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment">chemical or drug or treatment</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001580" title="http://purl.obolibrary.org/obo/SO_0001580">coding_sequence_variant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001968" title="http://purl.obolibrary.org/obo/SO_0001968">coding_transcript_variant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_1000005" title="http://purl.obolibrary.org/obo/SO_1000005">complex_substitution</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000159" title="http://purl.obolibrary.org/obo/SO_0000159">deletion</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_1000032" title="http://purl.obolibrary.org/obo/SO_1000032">delins</a></li>
+  <li><a href="#DevelopmentalStage" title="https://w3id.org/mvikg#DevelopmentalStage">DevelopmentalStage</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature" title="https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature">disease or phenotypic feature</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/DrugLabel" title="https://w3id.org/biolink/vocab/DrugLabel">drug label</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_1000035" title="http://purl.obolibrary.org/obo/SO_1000035">duplication</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001791" title="http://purl.obolibrary.org/obo/SO_0001791">exon_variant</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/FeatureOfInterest" title="http://www.w3.org/ns/sosa/FeatureOfInterest">Feature Of Interest</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000733" title="http://purl.obolibrary.org/obo/SO_0000733">feature_attribute</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001906" title="http://purl.obolibrary.org/obo/SO_0001906">feature_truncation</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001878" title="http://purl.obolibrary.org/obo/SO_0001878">feature_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Gene" title="https://w3id.org/biolink/vocab/Gene">gene</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/GeneOrGeneProduct" title="https://w3id.org/biolink/vocab/GeneOrGeneProduct">gene or gene product</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001564" title="http://purl.obolibrary.org/obo/SO_0001564">gene_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001822" title="http://purl.obolibrary.org/obo/SO_0001822">inframe_deletion</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001820" title="http://purl.obolibrary.org/obo/SO_0001820">inframe_indel</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001650" title="http://purl.obolibrary.org/obo/SO_0001650">inframe_variant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000667" title="http://purl.obolibrary.org/obo/SO_0000667">insertion</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_1000036" title="http://purl.obolibrary.org/obo/SO_1000036">inversion</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/MacromolecularMachineMixin" title="https://w3id.org/biolink/vocab/MacromolecularMachineMixin">macromolecular machine mixin</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001583" title="http://purl.obolibrary.org/obo/SO_0001583">missense_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/MolecularEntity" title="https://w3id.org/biolink/vocab/MolecularEntity">molecular entity</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001992" title="http://purl.obolibrary.org/obo/SO_0001992">nonsynonymous_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/NucleicAcidEntity" title="https://w3id.org/biolink/vocab/NucleicAcidEntity">nucleic acid entity</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/OntologyClass" title="https://w3id.org/biolink/vocab/OntologyClass">ontology class</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Patent" title="https://w3id.org/biolink/vocab/Patent">patent</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/PhysicalEssence" title="https://w3id.org/biolink/vocab/PhysicalEssence">physical essence</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent" title="https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent">physical essence or occurrent</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/PreprintPublication" title="https://w3id.org/biolink/vocab/PreprintPublication">preprint publication</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001818" title="http://purl.obolibrary.org/obo/SO_0001818">protein_altering_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000001" title="http://purl.obolibrary.org/obo/SO_0000001">region</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/Result" title="http://www.w3.org/ns/sosa/Result">Result</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000400" title="http://purl.obolibrary.org/obo/SO_0000400">sequence_attribute</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0002072" title="http://purl.obolibrary.org/obo/SO_0002072">sequence_comparison</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000110" title="http://purl.obolibrary.org/obo/SO_0000110">sequence_feature</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001060" title="http://purl.obolibrary.org/obo/SO_0001060">sequence_variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Serial" title="https://w3id.org/biolink/vocab/Serial">serial</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000694" title="http://purl.obolibrary.org/obo/SO_0000694">SNP</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001483" title="http://purl.obolibrary.org/obo/SO_0001483">SNV</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001537" title="http://purl.obolibrary.org/obo/SO_0001537">structural_variant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000048" title="http://purl.obolibrary.org/obo/SO_0000048">substitute</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/ThingWithTaxon" title="https://w3id.org/biolink/vocab/ThingWithTaxon">thing with taxon</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0001576" title="http://purl.obolibrary.org/obo/SO_0001576">transcript_variant</a></li>
+  <li><a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/WebPage" title="https://w3id.org/biolink/vocab/WebPage">web page</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/SO_0000817" title="http://purl.obolibrary.org/obo/SO_0000817">wild_type</a></li>
+ </ul>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Article">
+  <h3>article<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Article</p>
+  <div class="comment">
+   <span class="markdown">a piece of writing on a particular topic presented as a stand-alone section of a larger publication</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/BiologicalEntity">
+  <h3>biological entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/BiologicalEntity</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature" title="https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature">disease or phenotypic feature</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/Gene" title="https://w3id.org/biolink/vocab/Gene">gene</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001411">
+  <h3>biological_region<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001411</p>
+  <div class="comment">
+   <span class="markdown">A region defined by its disposition to be involved in a biological process.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A region defined by its disposition to be involved in a biological process.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000001" title="http://purl.obolibrary.org/obo/SO_0000001">region</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000159" title="http://purl.obolibrary.org/obo/SO_0000159">deletion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0000667" title="http://purl.obolibrary.org/obo/SO_0000667">insertion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000036" title="http://purl.obolibrary.org/obo/SO_1000036">inversion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Biome">
+  <h3>Biome<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#Biome</p>
+  <div class="comment">
+   <span class="markdown">A biome classification describing a sample's environmental context, typically drawn from the GOLD biome vocabulary.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Book">
+  <h3>book<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Book</p>
+  <div class="comment">
+   <span class="markdown">This class may rarely be instantiated except if use cases of a given knowledge graph support its utility.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/BookChapter">
+  <h3>book chapter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/BookChapter</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/ChemicalEntity">
+  <h3>chemical entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/ChemicalEntity</p>
+  <div class="comment">
+   <span class="markdown">A chemical entity is a physical entity that pertains to chemistry or biochemistry.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/MolecularEntity" title="https://w3id.org/biolink/vocab/MolecularEntity">molecular entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct">
+  <h3>chemical entity or gene or gene product<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct</p>
+  <div class="comment">
+   <span class="markdown">A union of chemical entities and children, and gene or gene product. This mixin is helpful to use when searching across chemical entities that must include genes and their children as chemical entities.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide">
+  <h3>chemical entity or protein or polypeptide<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide</p>
+  <div class="comment">
+   <span class="markdown">A union of chemical entities and children, and protein and polypeptide. This mixin is helpful to use when searching across chemical entities that must include genes and their children as chemical entities.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment">
+  <h3>chemical or drug or treatment<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001580">
+  <h3>coding_sequence_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001580</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes the coding sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes the coding sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001968" title="http://purl.obolibrary.org/obo/SO_0001968">coding_transcript_variant</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001791" title="http://purl.obolibrary.org/obo/SO_0001791">exon_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001818" title="http://purl.obolibrary.org/obo/SO_0001818">protein_altering_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001968">
+  <h3>coding_transcript_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001968</p>
+  <div class="comment">
+   <span class="markdown">A transcript variant of a protein coding gene.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A transcript variant of a protein coding gene.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001576" title="http://purl.obolibrary.org/obo/SO_0001576">transcript_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001580" title="http://purl.obolibrary.org/obo/SO_0001580">coding_sequence_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_1000005">
+  <h3>complex_substitution<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_1000005</p>
+  <div class="comment">
+   <span class="markdown">When no simple or well defined DNA mutation event describes the observed DNA change, the keyword "complex" should be used. Usually there are multiple equally plausible explanations for the change.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">When no simple or well defined DNA mutation event describes the observed DNA change, the keyword "complex" should be used. Usually there are multiple equally plausible explanations for the change.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000159">
+  <h3>deletion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000159</p>
+  <div class="comment">
+   <span class="markdown">The point at which one or more contiguous nucleotides were excised.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">The point at which one or more contiguous nucleotides were excised.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_1000032">
+  <h3>delins<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_1000032</p>
+  <div class="comment">
+   <span class="markdown">A sequence alteration which included an insertion and a deletion, affecting 2 or more bases.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Indels can have a different number of bases than the corresponding reference sequence. The term name was changed from indel to delins on 2/24/2019 to align with the HGVS nomenclature term for a deletion-insertion. Indel was causing confusion in the annotation community (github issue 445). The HGVS nomenclature definition of deletion-insertion (delins) is a sequence change where, compared to a reference sequence, one or more nucleotides are replaced by one or more other nucleotides and which is not a substitution, inversion or conversion.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="DevelopmentalStage">
+  <h3>DevelopmentalStage<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#DevelopmentalStage</p>
+  <div class="comment">
+   <span class="markdown">Represents a specific point or period in an organism's life cycle</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#has_developmental_stage" title="https://w3id.org/mvikg#has_developmental_stage">has developmental stage</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature">
+  <h3>disease or phenotypic feature<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature</p>
+  <div class="comment">
+   <span class="markdown">Either one of a disease or an individual phenotypic feature. Some knowledge resources such as Monarch treat these as distinct, others such as MESH conflate. Please see definitions of phenotypic feature and disease in this model for their independent descriptions. This class is helpful to enforce domains and ranges that may involve either a disease or a phenotypic feature.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/DrugLabel">
+  <h3>drug label<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/DrugLabel</p>
+  <div class="comment">
+   <span class="markdown">a document accompanying a drug or its container that provides written, printed or graphic information about the drug, including drug contents, specific instructions or warnings for administration, storage and disposal instructions, etc.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_1000035">
+  <h3>duplication<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_1000035</p>
+  <div class="comment">
+   <span class="markdown">An insertion which derives from, or is identical in sequence to, nucleotides present at a known location in the genome.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">An insertion which derives from, or is identical in sequence to, nucleotides present at a known location in the genome.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000667" title="http://purl.obolibrary.org/obo/SO_0000667">insertion</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Entity">
+  <h3>entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Entity</p>
+  <div class="comment">
+   <span class="markdown">Root Biolink Model class for all things and informational relationships, real or imagined.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition" target="_blank" title="https://w3id.org/linkml/ClassDefinition">Class Definition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/category" title="https://w3id.org/biolink/vocab/category">category</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/type" title="https://w3id.org/biolink/vocab/type">type</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001791">
+  <h3>exon_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001791</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes exon sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes exon sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001576" title="http://purl.obolibrary.org/obo/SO_0001576">transcript_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001580" title="http://purl.obolibrary.org/obo/SO_0001580">coding_sequence_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/FeatureOfInterest">
+  <h3>Feature Of Interest<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/FeatureOfInterest</p>
+  <div class="comment">
+   <span class="markdown">The thing whose property is being estimated or calculated in the course of an Observation to arrive at a Result or whose property is being manipulated by an Actuator, or which is being sampled or transformed in an act of Sampling.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">The thing whose property is being estimated or calculated in the course of an Observation to arrive at a Result or whose property is being manipulated by an Actuator, or which is being sampled or transformed in an act of Sampling.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <dl>
+   <dt>
+    Example
+   </dt>
+   <dd>
+    <pre>When measuring the height of a tree, the height is the observed ObservableProperty, 20m may be the Result of the Observation, and the tree is the FeatureOfInterest. A window is a FeatureOfInterest for an automatic window control Actuator.</pre>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd></dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000733">
+  <h3>feature_attribute<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000733</p>
+  <div class="comment">
+   <span class="markdown">An attribute describing a located_sequence_feature.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">An attribute describing a located_sequence_feature.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000400" title="http://purl.obolibrary.org/obo/SO_0000400">sequence_attribute</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000817" title="http://purl.obolibrary.org/obo/SO_0000817">wild_type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001906">
+  <h3>feature_truncation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001906</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that causes the reduction of a genomic feature, with regard to the reference sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant that causes the reduction of a genomic feature, with regard to the reference sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001878" title="http://purl.obolibrary.org/obo/SO_0001878">feature_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001822" title="http://purl.obolibrary.org/obo/SO_0001822">inframe_deletion</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001878">
+  <h3>feature_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001878</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that falls entirely or partially within a genomic feature.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Created in conjunction with the EBI.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001537" title="http://purl.obolibrary.org/obo/SO_0001537">structural_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001906" title="http://purl.obolibrary.org/obo/SO_0001906">feature_truncation</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001564" title="http://purl.obolibrary.org/obo/SO_0001564">gene_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Gene">
+  <h3>gene<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Gene</p>
+  <div class="comment">
+   <span class="markdown">In MVIKG: A gene that may have sequence variants and associated phenotypes</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A region (or regions) that includes all of the sequence elements necessary to encode a functional transcript. A gene locus may include regulatory regions, transcribed regions and/or other functional sequence regions.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/GeneOrGeneProduct">
+  <h3>gene or gene product<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/GeneOrGeneProduct</p>
+  <div class="comment">
+   <span class="markdown">A union of gene loci or gene products. Frequently an identifier for one will be used as proxy for another</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/MacromolecularMachineMixin" title="https://w3id.org/biolink/vocab/MacromolecularMachineMixin">macromolecular machine mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001564">
+  <h3>gene_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001564</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant where the structure of the gene is changed.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant where the structure of the gene is changed.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001878" title="http://purl.obolibrary.org/obo/SO_0001878">feature_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001576" title="http://purl.obolibrary.org/obo/SO_0001576">transcript_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/GenomicEntity">
+  <h3>genomic entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/GenomicEntity</p>
+  <div class="comment">
+   <span class="markdown">In MVIKG: instances are minted per-record (scoped to document + organism + gene symbol), not shared across papers/organisms, to avoid collisions when the same gene symbol denotes different genes in different organisms. The canonical resolved gene identity is reachable one hop away via dcterms:identifier. The same per-record blank-node pattern applies to biolink:SequenceVariant and biolink:PhenotypicFeature instances.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/InformationContentEntity">
+  <h3>information content entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/InformationContentEntity</p>
+  <div class="comment">
+   <span class="markdown">a piece of information that typically describes some topic of discourse or is used as support.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001822">
+  <h3>inframe_deletion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001822</p>
+  <div class="comment">
+   <span class="markdown">An inframe non synonymous variant that deletes bases from the coding sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">An inframe non synonymous variant that deletes bases from the coding sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001906" title="http://purl.obolibrary.org/obo/SO_0001906">feature_truncation</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001820" title="http://purl.obolibrary.org/obo/SO_0001820">inframe_indel</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001820">
+  <h3>inframe_indel<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001820</p>
+  <div class="comment">
+   <span class="markdown">A coding sequence variant where the change does not alter the frame of the transcript.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A coding sequence variant where the change does not alter the frame of the transcript.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001650" title="http://purl.obolibrary.org/obo/SO_0001650">inframe_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001822" title="http://purl.obolibrary.org/obo/SO_0001822">inframe_deletion</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001650">
+  <h3>inframe_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001650</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant which does not cause a disruption of the translational reading frame.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant which does not cause a disruption of the translational reading frame.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001818" title="http://purl.obolibrary.org/obo/SO_0001818">protein_altering_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001820" title="http://purl.obolibrary.org/obo/SO_0001820">inframe_indel</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001992" title="http://purl.obolibrary.org/obo/SO_0001992">nonsynonymous_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000667">
+  <h3>insertion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000667</p>
+  <div class="comment">
+   <span class="markdown">The sequence of one or more nucleotides added between two adjacent nucleotides in the sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">The sequence of one or more nucleotides added between two adjacent nucleotides in the sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_1000035" title="http://purl.obolibrary.org/obo/SO_1000035">duplication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_1000036">
+  <h3>inversion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_1000036</p>
+  <div class="comment">
+   <span class="markdown">A continuous nucleotide sequence is inverted in the same position.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A continuous nucleotide sequence is inverted in the same position.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/MacromolecularMachineMixin">
+  <h3>macromolecular machine mixin<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/MacromolecularMachineMixin</p>
+  <div class="comment">
+   <span class="markdown">A union of gene locus, gene product, and macromolecular complex. These are the basic units of function in a cell. They either carry out individual biological activities, or they encode molecules which do this.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/GeneOrGeneProduct" title="https://w3id.org/biolink/vocab/GeneOrGeneProduct">gene or gene product</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001583">
+  <h3>missense_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001583</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant, that changes one or more bases, resulting in a different amino acid sequence but where the length is preserved.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">EBI term: Non-synonymous SNPs. SNPs that are located in the coding sequence and result in an amino acid change in the encoded peptide sequence. A change that causes a non_synonymous_codon can be more than 3 bases - for example 4 base substitution.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001992" title="http://purl.obolibrary.org/obo/SO_0001992">nonsynonymous_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/MolecularEntity">
+  <h3>molecular entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/MolecularEntity</p>
+  <div class="comment">
+   <span class="markdown">A molecular entity is a chemical entity composed of individual or covalently bonded atoms.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/ChemicalEntity" title="https://w3id.org/biolink/vocab/ChemicalEntity">chemical entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NucleicAcidEntity" title="https://w3id.org/biolink/vocab/NucleicAcidEntity">nucleic acid entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/NamedThing">
+  <h3>named thing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/NamedThing</p>
+  <div class="comment">
+   <span class="markdown">a databased entity or concept/class</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/ChemicalEntity" title="https://w3id.org/biolink/vocab/ChemicalEntity">chemical entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/node_property" title="https://w3id.org/biolink/vocab/node_property">node property</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001992">
+  <h3>nonsynonymous_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001992</p>
+  <div class="comment">
+   <span class="markdown">A non-synonymous variant is an inframe, protein altering variant, resulting in a codon change.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A non-synonymous variant is an inframe, protein altering variant, resulting in a codon change.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001650" title="http://purl.obolibrary.org/obo/SO_0001650">inframe_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001583" title="http://purl.obolibrary.org/obo/SO_0001583">missense_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/NucleicAcidEntity">
+  <h3>nucleic acid entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/NucleicAcidEntity</p>
+  <div class="comment">
+   <span class="markdown">A nucleic acid entity is a molecular entity characterized by availability in gene databases of nucleotide-based sequence representations of its precise sequence; for convenience of representation, partial sequences of various kinds are included.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/MolecularEntity" title="https://w3id.org/biolink/vocab/MolecularEntity">molecular entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/OntologyClass">
+  <h3>ontology class<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/OntologyClass</p>
+  <div class="comment">
+   <span class="markdown">a concept or class in an ontology, vocabulary or thesaurus. Note that nodes in a biolink compatible KG can be considered both instances of biolink classes, and OWL classes in their own right. In general you should not need to use this class directly. Instead, use the appropriate biolink class. For example, for the GO concept of endocytosis (GO:0006897), use bl:BiologicalProcess as the type.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/OrganismTaxon">
+  <h3>organism taxon<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/OrganismTaxon</p>
+  <div class="comment">
+   <span class="markdown">In MVIKG: The taxonomic classification of sampled organisms</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A classification of a set of organisms. Example instances: NCBITaxon:9606 (Homo sapiens), NCBITaxon:2 (Bacteria). Can also be used to represent strains or subspecies.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a> <sup class="type-op" title="object property">op</sup>, <a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a> <sup class="type-op" title="object property">op</sup>, <a href="#has_biome_text" title="https://w3id.org/mvikg#has_biome_text">has_biome_text</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/taxon_of" title="https://w3id.org/biolink/vocab/taxon_of">taxon of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://www.w3.org/ns/sosa/isSampleOf" title="http://www.w3.org/ns/sosa/isSampleOf">is sample of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Patent">
+  <h3>patent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Patent</p>
+  <div class="comment">
+   <span class="markdown">a legal document granted by a patent issuing authority which confers upon the patenter the sole right to make, use and sell an invention for a set period of time.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/PhenotypicFeature">
+  <h3>phenotypic feature<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/PhenotypicFeature</p>
+  <div class="comment">
+   <span class="markdown">In MVIKG: An observable characteristic linked to genes</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A combination of entity and quality that makes up a phenotyping statement. An observable characteristic of an individual resulting from the interaction of its genotype with its molecular and physical environment.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature" title="https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature">disease or phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#comparedTo" title="https://w3id.org/mvikg#comparedTo">compared to</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_evidence" title="https://w3id.org/biolink/vocab/has_evidence">has evidence</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/PhysicalEssence">
+  <h3>physical essence<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/PhysicalEssence</p>
+  <div class="comment">
+   <span class="markdown">Semantic mixin concept. Pertains to entities that have physical properties such as mass, volume, or charge.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent" title="https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent">physical essence or occurrent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent">
+  <h3>physical essence or occurrent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent</p>
+  <div class="comment">
+   <span class="markdown">Either a physical or processual entity.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/PhysicalEssence" title="https://w3id.org/biolink/vocab/PhysicalEssence">physical essence</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/PreprintPublication">
+  <h3>preprint publication<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/PreprintPublication</p>
+  <div class="comment">
+   <span class="markdown">a document reresenting an early version of an author's original scholarly work, such as a research paper or a review, prior to formal peer review and publication in a peer-reviewed scholarly or scientific journal.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001818">
+  <h3>protein_altering_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001818</p>
+  <div class="comment">
+   <span class="markdown">A sequence_variant which is predicted to change the protein encoded in the coding sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence_variant which is predicted to change the protein encoded in the coding sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001580" title="http://purl.obolibrary.org/obo/SO_0001580">coding_sequence_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001650" title="http://purl.obolibrary.org/obo/SO_0001650">inframe_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Publication">
+  <h3>publication<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Publication</p>
+  <div class="comment">
+   <span class="markdown">Any ‘published’ piece of information. Publications are considered broadly to include any document or document part made available in print or on the web - which may include scientific journal issues, individual articles, and books - as well as things like pre-prints, white papers, patents, drug labels, web pages, protocol documents, and even a part of a publication if of significant knowledge scope (e.g. a figure, figure legend, or section highlighted by NLP).</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Article" title="https://w3id.org/biolink/vocab/Article">article</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/Book" title="https://w3id.org/biolink/vocab/Book">book</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/BookChapter" title="https://w3id.org/biolink/vocab/BookChapter">book chapter</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/DrugLabel" title="https://w3id.org/biolink/vocab/DrugLabel">drug label</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/Patent" title="https://w3id.org/biolink/vocab/Patent">patent</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/PreprintPublication" title="https://w3id.org/biolink/vocab/PreprintPublication">preprint publication</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/Serial" title="https://w3id.org/biolink/vocab/Serial">serial</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/WebPage" title="https://w3id.org/biolink/vocab/WebPage">web page</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/publication_type" title="https://w3id.org/biolink/vocab/publication_type">publication type</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/published_in" title="https://w3id.org/biolink/vocab/published_in">published in</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/mentioned_by" title="https://w3id.org/biolink/vocab/mentioned_by">mentioned by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000001">
+  <h3>region<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000001</p>
+  <div class="comment">
+   <span class="markdown">A sequence_feature with an extent greater than zero. A nucleotide region is composed of bases and a polypeptide region is composed of amino acids.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence_feature with an extent greater than zero. A nucleotide region is composed of bases and a polypeptide region is composed of amino acids.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000110" title="http://purl.obolibrary.org/obo/SO_0000110">sequence_feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/Result">
+  <h3>Result<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/Result</p>
+  <div class="comment">
+   <span class="markdown">The Result of an Observation, Actuation, or act of Sampling. To store an observation's simple result value one can use the hasSimpleResult property.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">The Result of an Observation, Actuation, or act of Sampling. To store an observation's simple result value one can use the hasSimpleResult property.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <dl>
+   <dt>
+    Example
+   </dt>
+   <dd>
+    <pre>The value 20 as the height of a certain tree together with the unit, e.g., Meter.</pre>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/Sample">
+  <h3>Sample<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/Sample</p>
+  <div class="comment">
+   <span class="markdown">A Sample is the result from an act of Sampling.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Feature which is intended to be representative of a FeatureOfInterest on which Observations may be made.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <dl>
+   <dt>
+    Example
+   </dt>
+   <dd>
+    <pre>A 'station' is essentially an identifiable locality where a sensor system or Procedure may be deployed and an observation made. In the context of the observation model, it connotes the 'world in the vicinity of the station', so the observed properties relate to the physical medium at the station, and not to any physical artifact such as a mooring, buoy, benchmark, monument, well, etc.</pre>
+   </dd>
+   <dd>
+    <pre>A statistical sample is often designed to be characteristic of an entire population, so that observations can be made regarding the sample that provide a good estimate of the properties of the population.</pre>
+   </dd>
+  </dl>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/FeatureOfInterest" title="http://www.w3.org/ns/sosa/FeatureOfInterest">Feature Of Interest</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.w3.org/ns/sosa/Result" title="http://www.w3.org/ns/sosa/Result">Result</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#has_developmental_stage" title="https://w3id.org/mvikg#has_developmental_stage">has developmental stage</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>, <a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a> <sup class="type-op" title="object property">op</sup>, <a href="#has_biome_text" title="https://w3id.org/mvikg#has_biome_text">has_biome_text</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#http://www.w3.org/ns/sosa/isSampleOf" title="http://www.w3.org/ns/sosa/isSampleOf">is sample of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/mentioned_by" title="https://w3id.org/biolink/vocab/mentioned_by">mentioned by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/SequenceVariant">
+  <h3>sequence variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/SequenceVariant</p>
+  <div class="comment">
+   <span class="markdown">In MVIKG: A genomic variant associated with a specific gene</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence_variant is a non exact copy of a sequence_feature or genome exhibiting one or more sequence_alteration.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#alt" title="https://w3id.org/mvikg#alt">alternate allele</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/base_coordinate" title="https://w3id.org/biolink/vocab/base_coordinate">base coordinate</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/end_coordinate" title="https://w3id.org/biolink/vocab/end_coordinate">end coordinate</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#frequencyUnit" title="https://w3id.org/mvikg#frequencyUnit">frequency unit</a> <sup class="type-op" title="object property">op</sup>, <a href="#frequencyValue" title="https://w3id.org/mvikg#frequencyValue">frequency value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>, <a href="#ref" title="https://w3id.org/mvikg#ref">reference allele</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/start_coordinate" title="https://w3id.org/biolink/vocab/start_coordinate">start coordinate</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#effect" title="https://w3id.org/mvikg#effect">variant effect</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#length" title="https://w3id.org/mvikg#length">variant length</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001059">
+  <h3>sequence_alteration<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001059</p>
+  <div class="comment">
+   <span class="markdown">A sequence_alteration is a sequence_feature whose extent is the deviation from another sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Merged with partially characterized change in nucleotide sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0002072" title="http://purl.obolibrary.org/obo/SO_0002072">sequence_comparison</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000159" title="http://purl.obolibrary.org/obo/SO_0000159">deletion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000032" title="http://purl.obolibrary.org/obo/SO_1000032">delins</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0000667" title="http://purl.obolibrary.org/obo/SO_0000667">insertion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000036" title="http://purl.obolibrary.org/obo/SO_1000036">inversion</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000400">
+  <h3>sequence_attribute<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000400</p>
+  <div class="comment">
+   <span class="markdown">An attribute describes a quality of sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">An attribute describes a quality of sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000733" title="http://purl.obolibrary.org/obo/SO_0000733">feature_attribute</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000110" title="http://purl.obolibrary.org/obo/SO_0000110">sequence_feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0002072">
+  <h3>sequence_comparison<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0002072</p>
+  <div class="comment">
+   <span class="markdown">A position or feature where two sequences have been compared.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A position or feature where two sequences have been compared.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000110" title="http://purl.obolibrary.org/obo/SO_0000110">sequence_feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000110">
+  <h3>sequence_feature<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000110</p>
+  <div class="comment">
+   <span class="markdown">Any extent of continuous biological sequence.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Any extent of continuous biological sequence.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000001" title="http://purl.obolibrary.org/obo/SO_0000001">region</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0002072" title="http://purl.obolibrary.org/obo/SO_0002072">sequence_comparison</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000400" title="http://purl.obolibrary.org/obo/SO_0000400">sequence_attribute</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001060">
+  <h3>sequence_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001060</p>
+  <div class="comment">
+   <span class="markdown">A sequence_variant is a non exact copy of a sequence_feature or genome exhibiting one or more sequence_alteration.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence_variant is a non exact copy of a sequence_feature or genome exhibiting one or more sequence_alteration.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001537" title="http://purl.obolibrary.org/obo/SO_0001537">structural_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Serial">
+  <h3>serial<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Serial</p>
+  <div class="comment">
+   <span class="markdown">This class may rarely be instantiated except if use cases of a given knowledge graph support its utility.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000694">
+  <h3>SNP<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000694</p>
+  <div class="comment">
+   <span class="markdown">SNPs are single base pair positions in genomic DNA at which different sequence alternatives exist in normal individuals in some population(s), wherein the least frequent variant has an abundance of 1% or greater.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">SNPs are single base pair positions in genomic DNA at which different sequence alternatives exist in normal individuals in some population(s), wherein the least frequent variant has an abundance of 1% or greater.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001483" title="http://purl.obolibrary.org/obo/SO_0001483">SNV</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001483">
+  <h3>SNV<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001483</p>
+  <div class="comment">
+   <span class="markdown">SNVs are single nucleotide positions in genomic DNA at which different sequence alternatives exist.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">SNVs are single nucleotide positions in genomic DNA at which different sequence alternatives exist.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000694" title="http://purl.obolibrary.org/obo/SO_0000694">SNP</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001537">
+  <h3>structural_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001537</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes one or more structural features.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes one or more structural features.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001060" title="http://purl.obolibrary.org/obo/SO_0001060">sequence_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001878" title="http://purl.obolibrary.org/obo/SO_0001878">feature_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000048">
+  <h3>substitute<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000048</p>
+  <div class="comment">
+   <span class="markdown">To substitute a subsection of sequence for another.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">To substitute a subsection of sequence for another.</span>
+  </div>
+  <dl>
+   <dt>
+    Is deprecated
+   </dt>
+   <dd>
+    true
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_1000002">
+  <h3>substitution<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_1000002</p>
+  <div class="comment">
+   <span class="markdown">A sequence alteration where the length of the change in the variant is the same as that of the reference.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence alteration where the length of the change in the variant is the same as that of the reference.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001483" title="http://purl.obolibrary.org/obo/SO_0001483">SNV</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_1000005" title="http://purl.obolibrary.org/obo/SO_1000005">complex_substitution</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/ThingWithTaxon">
+  <h3>thing with taxon<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/ThingWithTaxon</p>
+  <div class="comment">
+   <span class="markdown">A mixin that can be used on any entity that can be taxonomically classified. This includes individual organisms; genes, their products and other molecular entities; body parts; biological processes</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/taxon_of" title="https://w3id.org/biolink/vocab/taxon_of">taxon of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0001576">
+  <h3>transcript_variant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0001576</p>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes the structure of the transcript.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A sequence variant that changes the structure of the transcript.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001564" title="http://purl.obolibrary.org/obo/SO_0001564">gene_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0001968" title="http://purl.obolibrary.org/obo/SO_0001968">coding_transcript_variant</a> <sup class="type-c" title="class">c</sup>, <a href="#http://purl.obolibrary.org/obo/SO_0001791" title="http://purl.obolibrary.org/obo/SO_0001791">exon_variant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://qudt.org/schema/qudt/Unit">
+  <h3>Unit<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://qudt.org/schema/qudt/Unit</p>
+  <div class="comment">
+   <span class="markdown">A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/WebPage">
+  <h3>web page<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/WebPage</p>
+  <div class="comment">
+   <span class="markdown">a document that is published according to World Wide Web standards, which may incorporate text, graphics, sound, and/or other features.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000817">
+  <h3>wild_type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000817</p>
+  <div class="comment">
+   <span class="markdown">An attribute describing sequence with the genotype found in nature and/or standard laboratory stock.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">An attribute describing sequence with the genotype found in nature and/or standard laboratory stock.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/SO_0000733" title="http://purl.obolibrary.org/obo/SO_0000733">feature_attribute</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#http://www.w3.org/2004/02/skos/core#broader" title="http://www.w3.org/2004/02/skos/core#broader">broader term</a></li>
+  <li><a href="#frequencyUnit" title="https://w3id.org/mvikg#frequencyUnit">frequency unit</a></li>
+  <li><a href="#has_developmental_stage" title="https://w3id.org/mvikg#has_developmental_stage">has developmental stage</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_evidence" title="https://w3id.org/biolink/vocab/has_evidence">has evidence</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a></li>
+  <li><a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a></li>
+  <li><a href="#http://www.w3.org/ns/sosa/isSampleOf" title="http://www.w3.org/ns/sosa/isSampleOf">is sample of</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/mentioned_by" title="https://w3id.org/biolink/vocab/mentioned_by">mentioned by</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a></li>
+  <li><a href="#http://www.w3.org/2004/02/skos/core#narrower" title="http://www.w3.org/2004/02/skos/core#narrower">narrower term</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/node_property" title="https://w3id.org/biolink/vocab/node_property">node property</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/published_in" title="https://w3id.org/biolink/vocab/published_in"> <span>published in</span> </a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/taxon_of" title="https://w3id.org/biolink/vocab/taxon_of">taxon of</a></li>
+ </ul>
+ <div class="entity" id="http://www.w3.org/2004/02/skos/core#broader">
+  <h3>broader term<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/2004/02/skos/core#broader</p>
+  <div class="description">
+   <dl>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/2004/02/skos/core#narrower" title="http://www.w3.org/2004/02/skos/core#narrower">narrower term</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="frequencyUnit">
+  <h3>frequency unit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#frequencyUnit</p>
+  <div class="comment">
+   <span class="markdown">The unit — percent or unitless — in which a sequence variant's mvikg:frequencyValue is expressed.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     { <a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a> <sup class="type-ni" title="named individual">ni</sup> }
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="has_developmental_stage">
+  <h3>has developmental stage<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#has_developmental_stage</p>
+  <div class="comment">
+   <span class="markdown">Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#DevelopmentalStage" title="https://w3id.org/mvikg#DevelopmentalStage">DevelopmentalStage</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_evidence">
+  <h3>has evidence<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_evidence</p>
+  <div class="comment">
+   <span class="markdown">Connects a phenotypic feature assertion to the type of evidence (ECO) supporting it.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     { <a href="#http://purl.obolibrary.org/obo/ECO_0000035" title="http://purl.obolibrary.org/obo/ECO_0000035">no evidence data found</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#http://purl.obolibrary.org/obo/ECO_0000305" title="http://purl.obolibrary.org/obo/ECO_0000305">curator inference used in manual assertion</a> <sup class="type-ni" title="named individual">ni</sup> }
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/hasFeatureOfInterest">
+  <h3>has feature of interest<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/hasFeatureOfInterest</p>
+  <div class="comment">
+   <span class="markdown">A relation between an Observation and the entity whose quality was observed, or between an Actuation and the entity whose property was modified, or between an act of Sampling and the entity that was sampled.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A relation between an Observation and the entity whose quality was observed, or between an Actuation and the entity whose property was modified, or between an act of Sampling and the entity that was sampled.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <dl>
+   <dt>
+    Example
+   </dt>
+   <dd>
+    <pre>For example, in an Observation of the weight of a person, the FeatureOfInterest is the person and the property is its weight.</pre>
+   </dd>
+  </dl>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     domain includes
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Actuation" target="_blank" title="http://www.w3.org/ns/sosa/Actuation">Actuation</a> <sup class="type-ep" title="external property">ep</sup>
+    </dd>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Observation" target="_blank" title="http://www.w3.org/ns/sosa/Observation">Observation</a> <sup class="type-ep" title="external property">ep</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     range includes
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/FeatureOfInterest" title="http://www.w3.org/ns/sosa/FeatureOfInterest">Feature Of Interest</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_phenotype">
+  <h3>has phenotype<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_phenotype</p>
+  <div class="comment">
+   <span class="markdown">holds between a biological entity and a phenotype, where a phenotype is construed broadly as any kind of quality of an organism part, a collection of these qualities, or a change in quality or qualities (e.g. abnormally increased temperature). In SNOMEDCT, disorders with keyword 'characterized by' should translate into this predicate.</span>
+  </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    check the range
+   </dd>
+  </dl>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/Gene" title="https://w3id.org/biolink/vocab/Gene">gene</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/hasSample">
+  <h3>has sample<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/hasSample</p>
+  <div class="comment">
+   <span class="markdown">Relation between a FeatureOfInterest and the Sample used to represent it.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Relation between a FeatureOfInterest and the Sample used to represent it.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <div class="description">
+   <p><strong>has characteristics: </strong> inverse functional</p>
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     range includes
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/isSampleOf" title="http://www.w3.org/ns/sosa/isSampleOf">is sample of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_sequence_variant">
+  <h3>has sequence variant<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_sequence_variant</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="has_biome_term">
+  <h3>has_biome_term<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#has_biome_term</p>
+  <div class="comment">
+   <span class="markdown">Relates a sample or organism taxon to a resolved, curated biome term (typically from GOLD). Use mvikg:has_biome_text instead when the source text does not map to a controlled term.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Biome" title="https://w3id.org/mvikg#Biome">Biome</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/in_taxon">
+  <h3>in taxon<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/in_taxon</p>
+  <div class="comment">
+   <span class="markdown">connects an entity to its taxonomic classification. Only certain kinds of entities can be taxonomically classified; see 'thing with taxon'</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/ThingWithTaxon" title="https://w3id.org/biolink/vocab/ThingWithTaxon">thing with taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/taxon_of" title="https://w3id.org/biolink/vocab/taxon_of">taxon of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">
+  <h3>is feature of interest of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/isFeatureOfInterestOf</p>
+  <div class="comment">
+   <span class="markdown">A relation between a FeatureOfInterest and an Observation about it, an Actuation acting on it, or an act of Sampling that sampled it.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">A relation between a FeatureOfInterest and an Observation about it, an Actuation acting on it, or an act of Sampling that sampled it.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     domain includes
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/FeatureOfInterest" title="http://www.w3.org/ns/sosa/FeatureOfInterest">Feature Of Interest</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     range includes
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Actuation" target="_blank" title="http://www.w3.org/ns/sosa/Actuation">Actuation</a> <sup class="type-ep" title="external property">ep</sup>
+    </dd>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Observation" target="_blank" title="http://www.w3.org/ns/sosa/Observation">Observation</a> <sup class="type-ep" title="external property">ep</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/sosa/isSampleOf">
+  <h3>is sample of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/isSampleOf</p>
+  <div class="comment">
+   <span class="markdown">Relation from a Sample to the FeatureOfInterest that it is intended to be representative of.</span>
+  </div>
+  <div class="comment">
+   <span class="markdown">Relation from a Sample to the FeatureOfInterest that it is intended to be representative of.</span>
+  </div>
+  <dl class="definedBy">
+   <dt>
+    Is defined by
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/">http://www.w3.org/ns/sosa/</a>
+   </dd>
+  </dl>
+  <div class="description">
+   <p><strong>has characteristics: </strong> functional</p>
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     domain includes
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/is_sequence_variant_of">
+  <h3>is sequence variant of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/is_sequence_variant_of</p>
+  <div class="comment">
+   <span class="markdown">holds between a sequence variant and a nucleic acid entity</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/mentioned_by">
+  <h3>mentioned by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/mentioned_by</p>
+  <div class="comment">
+   <span class="markdown">refers to is a relation between one named thing and the information content entity that it makes reference to.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/mentions">
+  <h3>mentions<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/mentions</p>
+  <div class="comment">
+   <span class="markdown">refers to is a relation between one information content entity and the named thing that it makes reference to.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/mentioned_by" title="https://w3id.org/biolink/vocab/mentioned_by">mentioned by</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://www.w3.org/2004/02/skos/core#narrower">
+  <h3>narrower term<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/2004/02/skos/core#narrower</p>
+  <div class="description">
+   <dl>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/2004/02/skos/core#broader" title="http://www.w3.org/2004/02/skos/core#broader">broader term</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/node_property">
+  <h3>node property<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/node_property</p>
+  <div class="comment">
+   <span class="markdown">A grouping for any property that holds between a node and a value</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/published_in" title="https://w3id.org/biolink/vocab/published_in">published in</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/phenotype_of">
+  <h3>phenotype of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/phenotype_of</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/Gene" title="https://w3id.org/biolink/vocab/Gene">gene</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/published_in">
+  <h3>published in<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/published_in</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/node_property" title="https://w3id.org/biolink/vocab/node_property">node property</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is also defined as
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/published_in">data property</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/related_to">
+  <h3>related to<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/related_to</p>
+  <div class="comment">
+   <span class="markdown">A relationship that is asserted between two named things</span>
+  </div>
+  <div class="description">
+   <p><strong>has characteristics: </strong> symmetric</p>
+   <dl>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/related_to_at_instance_level">
+  <h3>related to at instance level<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/related_to_at_instance_level</p>
+  <div class="comment">
+   <span class="markdown">Represents a relationship held between two instances of a data classes. Much like an assertion component, in an ABox, these represent facts associated with the conceptual model.</span>
+  </div>
+  <div class="description">
+   <p><strong>has characteristics: </strong> symmetric</p>
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/mentioned_by" title="https://w3id.org/biolink/vocab/mentioned_by">mentioned by</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/taxon_of" title="https://w3id.org/biolink/vocab/taxon_of">taxon of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/taxon_of">
+  <h3>taxon of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/taxon_of</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/related_to_at_instance_level" title="https://w3id.org/biolink/vocab/related_to_at_instance_level">related to at instance level</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/ThingWithTaxon" title="https://w3id.org/biolink/vocab/ThingWithTaxon">thing with taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#alt" title="https://w3id.org/mvikg#alt">alternate allele</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/base_coordinate" title="https://w3id.org/biolink/vocab/base_coordinate">base coordinate</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/category" title="https://w3id.org/biolink/vocab/category">category</a></li>
+  <li><a href="#comparedTo" title="https://w3id.org/mvikg#comparedTo">compared to</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/end_coordinate" title="https://w3id.org/biolink/vocab/end_coordinate">end coordinate</a></li>
+  <li><a href="#frequencyValue" title="https://w3id.org/mvikg#frequencyValue">frequency value</a></li>
+  <li><a href="#has_biome_text" title="https://w3id.org/mvikg#has_biome_text">has_biome_text</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/publication_type" title="https://w3id.org/biolink/vocab/publication_type">publication type</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/published_in" title="https://w3id.org/biolink/vocab/published_in"> <span>published in</span> </a></li>
+  <li><a href="#ref" title="https://w3id.org/mvikg#ref">reference allele</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/sequence_localization_attribute" title="https://w3id.org/biolink/vocab/sequence_localization_attribute">sequence localization attribute</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/start_coordinate" title="https://w3id.org/biolink/vocab/start_coordinate">start coordinate</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/type" title="https://w3id.org/biolink/vocab/type">type</a></li>
+  <li><a href="#effect" title="https://w3id.org/mvikg#effect">variant effect</a></li>
+  <li><a href="#length" title="https://w3id.org/mvikg#length">variant length</a></li>
+ </ul>
+ <div class="entity" id="alt">
+  <h3>alternate allele<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#alt</p>
+  <div class="comment">
+   <span class="markdown">The alternate (variant) allele observed at a given sequence position.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/base_coordinate">
+  <h3>base coordinate<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/base_coordinate</p>
+  <div class="comment">
+   <span class="markdown">A position in the base coordinate system. Base coordinates start at position 1 instead of position 0.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/sequence_localization_attribute" title="https://w3id.org/biolink/vocab/sequence_localization_attribute">sequence localization attribute</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/end_coordinate" title="https://w3id.org/biolink/vocab/end_coordinate">end coordinate</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/start_coordinate" title="https://w3id.org/biolink/vocab/start_coordinate">start coordinate</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/category">
+  <h3>category<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/category</p>
+  <div class="comment">
+   <span class="markdown">Name of the high level ontology class in which this entity is categorized. Corresponds to the label for the biolink entity type class. In a neo4j database this MAY correspond to the neo4j label tag. In an RDF database it should be a biolink model class URI. This field is multi-valued. It should include values for ancestors of the biolink class; for example, a protein such as Shh would have category values `biolink:Protein`, `biolink:GeneProduct`, `biolink:MolecularEntity`. In an RDF database, nodes will typically have an rdf:type triples. This can be to the most specific biolink class, or potentially to a class more specific than something in biolink. For example, a sequence feature `f` may have a rdf:type assertion to a SO class such as TF_binding_site, which is more specific than anything in biolink. Here we would have categories {biolink:GenomicEntity, biolink:MolecularEntity, biolink:NamedThing}</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/type" title="https://w3id.org/biolink/vocab/type">type</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="comparedTo">
+  <h3>compared to<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#comparedTo</p>
+  <div class="comment">
+   <span class="markdown">A free-text description of the baseline or control a phenotype outcome was compared against.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/description">
+  <h3>description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/description</p>
+  <div class="comment">
+   <span class="markdown">a human-readable description of an entity</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/end_coordinate">
+  <h3>end coordinate<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/end_coordinate</p>
+  <div class="comment">
+   <span class="markdown">The position at which the subject genomic entity ends on the chromosome or other entity to which it is located on.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/base_coordinate" title="https://w3id.org/biolink/vocab/base_coordinate">base coordinate</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="frequencyValue">
+  <h3>frequency value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#frequencyValue</p>
+  <div class="comment">
+   <span class="markdown">The numeric frequency value of a sequence variant or allele within a population; interpreted together with mvikg:frequencyUnit.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="has_biome_text">
+  <h3>has_biome_text<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#has_biome_text</p>
+  <div class="comment">
+   <span class="markdown">Free-text description of a sample or organism taxon's environmental biome, used when the source text could not be mapped to a controlled GOLD biome term. If a value was normalized into mvikg:has_biome_term, the original text should still be retained here for provenance.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/id">
+  <h3>id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/id</p>
+  <div class="comment">
+   <span class="markdown">A unique identifier for an entity. Must be either a CURIE shorthand for a URI or a complete URI</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/publication_type">
+  <h3>publication type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/publication_type</p>
+  <div class="comment">
+   <span class="markdown">Ontology term for publication type may be drawn from Dublin Core types (https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/), FRBR-aligned Bibliographic Ontology (https://sparontologies.github.io/fabio/current/fabio.html), the MESH publication types (https://www.nlm.nih.gov/mesh/pubtypes.html), the Confederation of Open Access Repositories (COAR) Controlled Vocabulary for Resource Type Genres (http://vocabularies.coar-repositories.org/documentation/resource_types/), Wikidata (https://www.wikidata.org/wiki/Wikidata:Publication_types), or equivalent publication type ontology. When a given publication type ontology term is used within a given knowledge graph, then the CURIE identified term must be documented in the graph as a concept node of biolink:category biolink:OntologyClass.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/published_in">
+  <h3>published in<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/published_in</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+    <dt>
+     is also defined as
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/published_in">object property</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="ref">
+  <h3>reference allele<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#ref</p>
+  <div class="comment">
+   <span class="markdown">The reference allele reported at a given sequence position, prior to the observed variant.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/sequence_localization_attribute">
+  <h3>sequence localization attribute<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/sequence_localization_attribute</p>
+  <div class="comment">
+   <span class="markdown">An attribute that can be applied to a genome sequence localization edge. These edges connect a nucleic acid entity such as an exon to an entity such as a chromosome. Edge properties are used to ascribe specific positional information and other metadata to the localization. In pragmatic terms this can be thought of as columns in a GFF3 line.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/base_coordinate" title="https://w3id.org/biolink/vocab/base_coordinate">base coordinate</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/start_coordinate">
+  <h3>start coordinate<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/start_coordinate</p>
+  <div class="comment">
+   <span class="markdown">The position at which the subject genomic entity starts on the chromosome or other entity to which it is located on. (ie: the start of the sequence being referenced is 1).</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/base_coordinate" title="https://w3id.org/biolink/vocab/base_coordinate">base coordinate</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/type">
+  <h3>type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/type</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/category" title="https://w3id.org/biolink/vocab/category">category</a> <sup class="type-dp" title="data property">dp</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="effect">
+  <h3>variant effect<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#effect</p>
+  <div class="comment">
+   <span class="markdown">A free-text description of the functional effect of a sequence variant, as reported in the source.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="length">
+  <h3>variant length<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg#length</p>
+  <div class="comment">
+   <span class="markdown">The length of a sequence variant.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+ <h3 id="namedindividuals" class="list">Named Individuals</h3>
+ <ul class="hlist">
+  <li><a href="#http://purl.obolibrary.org/obo/ECO_0000305" title="http://purl.obolibrary.org/obo/ECO_0000305">curator inference used in manual assertion</a></li>
+  <li><a href="#/linkml" title="https://w3id.org/mvikg/linkml">MVIKG LinkML-generated schema subset</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/ECO_0000035" title="http://purl.obolibrary.org/obo/ECO_0000035">no evidence data found</a></li>
+  <li><a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a></li>
+  <li><a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a></li>
+ </ul>
+ <div class="entity" id="http://purl.obolibrary.org/obo/ECO_0000305">
+  <h3>curator inference used in manual assertion<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/ECO_0000305</p>
+  <div class="comment">
+   <span class="markdown">A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion.</span>
+  </div>
+ </div>
+ <div class="entity" id="/linkml">
+  <h3>MVIKG LinkML-generated schema subset<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mvikg/linkml</p>
+  <div class="comment">
+   <span class="markdown">Identifies the LinkML-generated subset of the MVIKG schema.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/ECO_0000035">
+  <h3>no evidence data found<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/ECO_0000035</p>
+  <div class="comment">
+   <span class="markdown">A type of curator inference that results when research finds no evidence information in the scientific literature, at reference databases, or from other resources.</span>
+  </div>
+ </div>
+ <div class="entity" id="http://qudt.org/vocab/unit/PERCENT">
+  <h3>Percent<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://qudt.org/vocab/unit/PERCENT</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://qudt.org/schema/qudt/symbol" target="_blank" title="http://qudt.org/schema/qudt/symbol">symbol</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"%"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://qudt.org/vocab/unit/UNITLESS">
+  <h3>Unitless<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://qudt.org/vocab/unit/UNITLESS</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
+<sup class="type-ep" title="External Properties">ep</sup>: External Properties
+</div>
+</div>
