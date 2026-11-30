@@ -9,6 +9,9 @@ temp
 run*
 .DS_Store
 catalog*
+linkml/gen-owl.log
+linkml/gen-shacl.log
+scratch/
 
 # Personal dynamic notes
 NOTES.md
