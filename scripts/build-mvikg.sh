@@ -71,7 +71,8 @@ robot annotate \
   --annotation rdfs:label "MVIKG Ontology" \
   --annotation rdfs:comment "A schema for bacterial genotype-phenotype data integration" \
   --annotation dc:title "MVIKG: Multi-Variant Integration Knowledge Graph" \
-  --annotation dc:description "An integrated ontology combining BioLink, SOSA, ENVO, RO, GOLD and other established ontologies for bacterial variant data modeling" \
+  --annotation dc:abstract "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, QUDT, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." \
+  --annotation dc:description "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed. Rather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible -- extracting only the relevant term subsets -- and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology." \
   --annotation dc:license "https://creativecommons.org/licenses/by/4.0/" \
   --annotation dc:creator "MVIKG" \
   --annotation owl:versionInfo "0.0.1" \
