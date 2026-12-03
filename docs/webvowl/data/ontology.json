@@ -59,7 +59,7 @@
     "id" : "29",
     "type" : "owl:Class"
   }, {
-    "id" : "32",
+    "id" : "36",
     "type" : "owl:Class"
   }, {
     "id" : "42",
@@ -89,10 +89,10 @@
     "id" : "97",
     "type" : "owl:Class"
   }, {
-    "id" : "102",
+    "id" : "7",
     "type" : "owl:Class"
   }, {
-    "id" : "7",
+    "id" : "103",
     "type" : "owl:Class"
   }, {
     "id" : "104",
@@ -104,10 +104,10 @@
     "id" : "78",
     "type" : "owl:Class"
   }, {
-    "id" : "39",
+    "id" : "15",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "39",
     "type" : "owl:Class"
   }, {
     "id" : "96",
@@ -122,7 +122,7 @@
     "id" : "31",
     "type" : "owl:Class"
   }, {
-    "id" : "116",
+    "id" : "118",
     "type" : "owl:Class"
   }, {
     "id" : "119",
@@ -284,7 +284,7 @@
     "id" : "196",
     "type" : "owl:Thing"
   }, {
-    "id" : "34",
+    "id" : "33",
     "type" : "owl:Thing"
   }, {
     "id" : "99",
@@ -314,7 +314,7 @@
     "id" : "179",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "103",
+    "id" : "102",
     "type" : "owl:Class"
   }, {
     "id" : "166",
@@ -350,16 +350,16 @@
     "id" : "195",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "35",
+    "id" : "34",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "101",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "89",
+    "id" : "81",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "118",
+    "id" : "117",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "163",
@@ -405,12 +405,12 @@
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://datacommons.org/browser/Thing",
+        "value" : "https://lhncbc.nlm.nih.gov/semanticnetwork/download/sg_archive/SemGroups-v04.txtOBJC",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://lhncbc.nlm.nih.gov/semanticnetwork/download/sg_archive/SemGroups-v04.txtOBJC",
+        "value" : "https://www.wikidata.org/entity/Q35120",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
@@ -420,7 +420,7 @@
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://www.wikidata.org/entity/Q35120",
+        "value" : "https://datacommons.org/browser/Thing",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -452,12 +452,7 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -467,10 +462,20 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
+        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "SO:ke",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "Jannovar:exon_variant",
+        "type" : "label"
+      }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "VAAST:exon_variant",
@@ -479,11 +484,6 @@
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "exon variant",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "Jannovar:exon_variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -514,16 +514,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "id" : [ {
-        "identifier" : "id",
-        "language" : "undefined",
-        "value" : "SO:0001791",
-        "type" : "label"
-      } ],
       "creation_date" : [ {
         "identifier" : "creation_date",
         "language" : "undefined",
         "value" : "2011-05-06T01:51:17Z",
+        "type" : "label"
+      } ],
+      "id" : [ {
+        "identifier" : "id",
+        "language" : "undefined",
+        "value" : "SO:0001791",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -579,7 +579,7 @@
       "en" : "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind."
     },
     "attributes" : [ "external" ],
-    "id" : "32"
+    "id" : "36"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -613,7 +613,12 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://www.wikidata.org/entity/Q79529",
+        "value" : "http://purl.bioontology.org/ontology/STY/T103",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/CHEBI_24431",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
@@ -623,12 +628,7 @@
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T103",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/CHEBI_24431",
+        "value" : "https://www.wikidata.org/entity/Q79529",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -652,17 +652,17 @@
       "narrowMatch" : [ {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T123",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.bioontology.org/ontology/STY/T131",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
         "value" : "https://www.wikidata.org/entity/Q43460564",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T123",
         "type" : "iri"
       } ]
     },
@@ -679,12 +679,6 @@
     "baseIri" : "http://purl.obolibrary.org/obo",
     "instances" : 0,
     "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A position or feature where two sequences have been compared.",
-        "type" : "label"
-      } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
@@ -694,6 +688,12 @@
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "sequence comparison",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A position or feature where two sequences have been compared.",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -708,16 +708,16 @@
         "value" : "INSDC_feature:misc_feature",
         "type" : "label"
       } ],
-      "creation_date" : [ {
-        "identifier" : "creation_date",
-        "language" : "undefined",
-        "value" : "2015-11-23T14:14:32Z",
-        "type" : "label"
-      } ],
       "id" : [ {
         "identifier" : "id",
         "language" : "undefined",
         "value" : "SO:0002072",
+        "type" : "label"
+      } ],
+      "creation_date" : [ {
+        "identifier" : "creation_date",
+        "language" : "undefined",
+        "value" : "2015-11-23T14:14:32Z",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -749,21 +749,21 @@
         "value" : "SO:cb",
         "type" : "label"
       } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A region defined by its disposition to be involved in a biological process.",
-        "type" : "label"
-      } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "INSDC_note:biological_region",
+        "value" : "biological region",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "biological region",
+        "value" : "INSDC_note:biological_region",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A region defined by its disposition to be involved in a biological process.",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -862,7 +862,7 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "value" : "http://vat.gersteinlab.org/formats.php",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -872,7 +872,7 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://vat.gersteinlab.org/formats.php",
+        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
@@ -910,16 +910,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "creation_date" : [ {
-        "identifier" : "creation_date",
-        "language" : "undefined",
-        "value" : "2010-03-22T11:31:01Z",
-        "type" : "label"
-      } ],
       "id" : [ {
         "identifier" : "id",
         "language" : "undefined",
         "value" : "SO:0001537",
+        "type" : "label"
+      } ],
+      "creation_date" : [ {
+        "identifier" : "creation_date",
+        "language" : "undefined",
+        "value" : "2010-03-22T11:31:01Z",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -960,7 +960,7 @@
       "narrowMatch" : [ {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T088",
+        "value" : "https://bioschemas.org/MolecularEntity",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -970,7 +970,7 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "https://bioschemas.org/MolecularEntity",
+        "value" : "http://purl.bioontology.org/ontology/STY/T088",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -1021,12 +1021,12 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
+        "value" : "SO:ke",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
@@ -1037,12 +1037,12 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "cds-indel",
+        "value" : "inframe variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "inframe variant",
+        "value" : "cds-indel",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -1071,12 +1071,12 @@
       "hasSynonymType" : [ {
         "identifier" : "hasSynonymType",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#dbsnp",
+        "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       }, {
         "identifier" : "hasSynonymType",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#VAR",
+        "value" : "http://purl.obolibrary.org/obo/so#dbsnp",
         "type" : "iri"
       } ],
       "creation_date" : [ {
@@ -1110,47 +1110,6 @@
     "id" : "97",
     "superClasses" : [ "98" ]
   }, {
-    "iri" : "https://w3id.org/biolink/vocab/WebPage",
-    "baseIri" : "https://w3id.org/biolink/vocab",
-    "instances" : 0,
-    "annotations" : {
-      "exactMatch" : [ {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://semanticscience.org/resource/SIO_000302",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://purl.org/spar/fabio/WebPage",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/ncit#C142749",
-        "type" : "iri"
-      } ],
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/biolink/biolink-model",
-        "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "a document that is published according to World Wide Web standards, which may incorporate text, graphics, sound, and/or other features.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "WebPage",
-      "undefined" : "web page"
-    },
-    "attributes" : [ "external" ],
-    "id" : "102",
-    "superClasses" : [ "22" ]
-  }, {
     "iri" : "https://w3id.org/biolink/vocab/Entity",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "instances" : 0,
@@ -1175,7 +1134,48 @@
     "subClasses" : [ "6" ],
     "attributes" : [ "external" ],
     "id" : "7",
-    "superClasses" : [ "103" ]
+    "superClasses" : [ "102" ]
+  }, {
+    "iri" : "https://w3id.org/biolink/vocab/WebPage",
+    "baseIri" : "https://w3id.org/biolink/vocab",
+    "instances" : 0,
+    "annotations" : {
+      "exactMatch" : [ {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/ncit#C142749",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://semanticscience.org/resource/SIO_000302",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://purl.org/spar/fabio/WebPage",
+        "type" : "iri"
+      } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "a document that is published according to World Wide Web standards, which may incorporate text, graphics, sound, and/or other features.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "WebPage",
+      "undefined" : "web page"
+    },
+    "attributes" : [ "external" ],
+    "id" : "103",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/biolink/vocab/PhysicalEssence",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -1214,23 +1214,23 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "loinc:LA6687-3",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "loinc:LA6687-3",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "nucleotide insertion",
+        "value" : "insertion",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "insertion",
+        "value" : "nucleotide insertion",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -1265,12 +1265,12 @@
       "inSubset" : [ {
         "identifier" : "inSubset",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#DBVAR",
+        "value" : "http://purl.obolibrary.org/obo/so#SOFA",
         "type" : "iri"
       }, {
         "identifier" : "inSubset",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#SOFA",
+        "value" : "http://purl.obolibrary.org/obo/so#DBVAR",
         "type" : "iri"
       } ],
       "hasAlternativeId" : [ {
@@ -1299,12 +1299,12 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "EBI:fc",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "EBI:fc",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
@@ -1356,57 +1356,11 @@
     "id" : "78",
     "superClasses" : [ "76" ]
   }, {
-    "iri" : "https://w3id.org/mvikg#DevelopmentalStage",
-    "baseIri" : "https://w3id.org/mvikg",
-    "instances" : 0,
-    "annotations" : {
-      "note" : [ {
-        "identifier" : "note",
-        "language" : "undefined",
-        "value" : "A developmental stage is a stage corresponding to a stage in bacteria's growth. e.g.: exponential, lag.",
-        "type" : "label"
-      } ],
-      "exactMatch" : [ {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://w3id.org/mvikg#DevelopmentalStage",
-        "type" : "iri"
-      } ],
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/mvikg/linkml",
-        "type" : "iri"
-      } ],
-      "closeMatch" : [ {
-        "identifier" : "closeMatch",
-        "language" : "undefined",
-        "value" : "http://www.ebi.ac.uk/efo/EFO_0000399",
-        "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "Represents a specific point or period in an organism's life cycle",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "DevelopmentalStage",
-      "undefined" : "DevelopmentalStage"
-    },
-    "id" : "39"
-  }, {
     "iri" : "http://purl.obolibrary.org/obo/SO_0000817",
     "baseIri" : "http://purl.obolibrary.org/obo",
     "instances" : 0,
     "annotations" : {
       "hasDbXref" : [ {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "SO:ke",
-        "type" : "label"
-      }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
         "value" : "http://en.wikipedia.org/wiki/Wild_type",
@@ -1416,17 +1370,22 @@
         "language" : "undefined",
         "value" : "loinc:LA9658-1",
         "type" : "label"
-      } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
+      }, {
+        "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "wild type",
+        "value" : "SO:ke",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "An attribute describing sequence with the genotype found in nature and/or standard laboratory stock.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "wild type",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -1444,7 +1403,7 @@
     },
     "label" : {
       "IRI-based" : "SO_0000817",
-      "undefined" : "wiki"
+      "undefined" : "wild type"
     },
     "comment" : {
       "undefined" : "An attribute describing sequence with the genotype found in nature and/or standard laboratory stock."
@@ -1452,6 +1411,47 @@
     "attributes" : [ "external" ],
     "id" : "15",
     "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/mvikg#DevelopmentalStage",
+    "baseIri" : "https://w3id.org/mvikg",
+    "instances" : 0,
+    "annotations" : {
+      "note" : [ {
+        "identifier" : "note",
+        "language" : "undefined",
+        "value" : "A developmental stage is a stage corresponding to a stage in bacteria's growth. e.g.: exponential, lag.",
+        "type" : "label"
+      } ],
+      "exactMatch" : [ {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://w3id.org/mvikg#DevelopmentalStage",
+        "type" : "iri"
+      } ],
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://www.ebi.ac.uk/efo/EFO_0000399",
+        "type" : "iri"
+      } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/mvikg/linkml",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "Represents a specific point or period in an organism's life cycle",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DevelopmentalStage",
+      "undefined" : "DevelopmentalStage"
+    },
+    "id" : "39"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -1463,16 +1463,16 @@
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "phenome",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "undefined",
         "value" : "Either one of a disease or an individual phenotypic feature. Some knowledge resources such as Monarch treat these as distinct, others such as MESH conflate.  Please see definitions of phenotypic feature and disease in this model for their independent descriptions.  This class is helpful to enforce domains and ranges that may involve either a disease or a phenotypic feature.",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "phenome",
         "type" : "label"
       } ],
       "narrowMatch" : [ {
@@ -1498,12 +1498,12 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -1511,16 +1511,10 @@
         "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
         "type" : "label"
       } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A sequence variant that causes the reduction of a genomic feature, with regard to the reference sequence.",
-        "type" : "label"
-      } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "feature truncation",
+        "value" : "Jannovar:feature_truncation",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -1530,7 +1524,13 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "Jannovar:feature_truncation",
+        "value" : "feature truncation",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A sequence variant that causes the reduction of a genomic feature, with regard to the reference sequence.",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -1545,16 +1545,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "creation_date" : [ {
-        "identifier" : "creation_date",
-        "language" : "undefined",
-        "value" : "2012-04-12T05:05:28Z",
-        "type" : "label"
-      } ],
       "id" : [ {
         "identifier" : "id",
         "language" : "undefined",
         "value" : "SO:0001906",
+        "type" : "label"
+      } ],
+      "creation_date" : [ {
+        "identifier" : "creation_date",
+        "language" : "undefined",
+        "value" : "2012-04-12T05:05:28Z",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -1603,11 +1603,6 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://snp.gs.washington.edu/SeattleSeqAnnotation137/HelpHowToUse.jsp",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
         "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
         "type" : "label"
       }, {
@@ -1618,23 +1613,28 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
+        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
         "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
+        "value" : "http://snp.gs.washington.edu/SeattleSeqAnnotation137/HelpHowToUse.jsp",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VEP:coding_sequence_variant",
+        "value" : "coding sequence variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "Seattleseq:coding",
+        "value" : "VEP:coding_sequence_variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -1644,22 +1644,12 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
+        "value" : "Seattleseq:coding",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
         "value" : "snpEff:CDS",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "coding sequence variant",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "VAAST:coding_sequence_variant",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "codon variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -1670,6 +1660,16 @@
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "codon_variant",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "codon variant",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "VAAST:coding_sequence_variant",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -1696,16 +1696,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "creation_date" : [ {
-        "identifier" : "creation_date",
-        "language" : "undefined",
-        "value" : "2010-03-22T02:34:36Z",
-        "type" : "label"
-      } ],
       "id" : [ {
         "identifier" : "id",
         "language" : "undefined",
         "value" : "SO:0001580",
+        "type" : "label"
+      } ],
+      "creation_date" : [ {
+        "identifier" : "creation_date",
+        "language" : "undefined",
+        "value" : "2010-03-22T02:34:36Z",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -1723,7 +1723,7 @@
     },
     "label" : {
       "IRI-based" : "SO_0001580",
-      "undefined" : "Seattleseq"
+      "undefined" : "coding_sequence_variant"
     },
     "subClasses" : [ "98" ],
     "comment" : {
@@ -1766,7 +1766,7 @@
       "undefined" : "article"
     },
     "attributes" : [ "external" ],
-    "id" : "116",
+    "id" : "118",
     "superClasses" : [ "22" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/SO_0001583",
@@ -1786,42 +1786,7 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "EBI:fc",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
         "value" : "http://snp.gs.washington.edu/SeattleSeqAnnotation137/HelpHowToUse.jsp",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "http://en.wikipedia.org/wiki/Missense_mutation",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "SO:ke",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "ftp://ftp.ncbi.nih.gov/snp/specs/docsum_3.1.xsd",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "EBI:gr",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -1831,33 +1796,54 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
+        "value" : "EBI:gr",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "ftp://ftp.ncbi.nih.gov/snp/specs/docsum_3.1.xsd",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "SO:ke",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "EBI:fc",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "http://en.wikipedia.org/wiki/Missense_mutation",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
         "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A sequence variant, that changes one or more bases, resulting in a different amino acid sequence but where the length is preserved.",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VEP:missense_variant",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
         "value" : "Seattleseq:missense",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "Jannovar:missense_variant",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "snpEff:NON_SYNONYMOUS_CODING",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "VAT:nonsynonymous",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -1867,29 +1853,43 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VAAST:missense_variant",
+        "value" : "VAT:nonsynonymous",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "missense",
         "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
+      }, {
+        "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "A sequence variant, that changes one or more bases, resulting in a different amino acid sequence but where the length is preserved.",
+        "value" : "snpEff:NON_SYNONYMOUS_CODING",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "VAAST:missense_variant",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "VEP:missense_variant",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "Jannovar:missense_variant",
         "type" : "label"
       } ],
       "hasRelatedSynonym" : [ {
         "identifier" : "hasRelatedSynonym",
         "language" : "undefined",
-        "value" : "ANNOVAR:nonsynonymous SNV",
+        "value" : "Seattleseq:missense-near-splice",
         "type" : "label"
       }, {
         "identifier" : "hasRelatedSynonym",
         "language" : "undefined",
-        "value" : "Seattleseq:missense-near-splice",
+        "value" : "ANNOVAR:nonsynonymous SNV",
         "type" : "label"
       }, {
         "identifier" : "hasRelatedSynonym",
@@ -1909,16 +1909,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "id" : [ {
-        "identifier" : "id",
-        "language" : "undefined",
-        "value" : "SO:0001583",
-        "type" : "label"
-      } ],
       "creation_date" : [ {
         "identifier" : "creation_date",
         "language" : "undefined",
         "value" : "2010-03-22T02:35:49Z",
+        "type" : "label"
+      } ],
+      "id" : [ {
+        "identifier" : "id",
+        "language" : "undefined",
+        "value" : "SO:0001583",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -1941,7 +1941,7 @@
     },
     "label" : {
       "IRI-based" : "SO_0001583",
-      "undefined" : "Missense"
+      "undefined" : "Seattleseq"
     },
     "comment" : {
       "undefined" : "EBI term: Non-synonymous SNPs. SNPs that are located in the coding sequence and result in an amino acid change in the encoded peptide sequence. A change that causes a non_synonymous_codon can be more than 3 bases - for example 4 base substitution."
@@ -1957,7 +1957,7 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -1967,7 +1967,7 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
+        "value" : "SO:ke",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
@@ -1983,12 +1983,12 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VAAST:transcript_variant",
+        "value" : "transcript variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "transcript variant",
+        "value" : "VAAST:transcript_variant",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -2009,16 +2009,16 @@
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "creation_date" : [ {
-        "identifier" : "creation_date",
-        "language" : "undefined",
-        "value" : "2010-03-22T02:32:41Z",
-        "type" : "label"
-      } ],
       "id" : [ {
         "identifier" : "id",
         "language" : "undefined",
         "value" : "SO:0001576",
+        "type" : "label"
+      } ],
+      "creation_date" : [ {
+        "identifier" : "creation_date",
+        "language" : "undefined",
+        "value" : "2010-03-22T02:32:41Z",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -2087,22 +2087,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
+        "value" : "http://id.nlm.nih.gov/mesh/D010641",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
         "value" : "http://semanticscience.org/resource/SIO_010056",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://www.wikidata.org/entity/Q104053",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/NCIT_C16977",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "http://id.nlm.nih.gov/mesh/D010641",
+        "value" : "http://purl.obolibrary.org/obo/UPHENO_0001001",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
@@ -2117,7 +2112,12 @@
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/UPHENO_0001001",
+        "value" : "https://www.wikidata.org/entity/Q104053",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/NCIT_C16977",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -2129,12 +2129,12 @@
       "broadMatch" : [ {
         "identifier" : "broadMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/BFO_0000019",
+        "value" : "http://purl.obolibrary.org/obo/PATO_0000001",
         "type" : "iri"
       }, {
         "identifier" : "broadMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/PATO_0000001",
+        "value" : "http://purl.obolibrary.org/obo/BFO_0000019",
         "type" : "iri"
       } ],
       "altLabel" : [ {
@@ -2150,17 +2150,17 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "symptom",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
         "value" : "sign",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "phenotype",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "symptom",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -2170,6 +2170,41 @@
         "type" : "label"
       } ],
       "narrowMatch" : [ {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/TO_0000387",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T190",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/MP_0000001",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/ZP_00000000",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T184",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/WBPhenotype_0000886",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://www.wikidata.org/entity/Q25203551",
+        "type" : "iri"
+      }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/APO_0000017",
@@ -2182,32 +2217,7 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/WBPhenotype_0000886",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T190",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/HP_0000118",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T184",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://www.wikidata.org/entity/Q25203551",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/TO_0000387",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -2217,22 +2227,12 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/ZP_00000000",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/XPO_00000000",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/FBcv_0001347",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/MP_0000001",
+        "value" : "http://purl.obolibrary.org/obo/XPO_00000000",
         "type" : "iri"
       } ]
     },
@@ -2254,12 +2254,12 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://purl.org/spar/fabio/Preprint",
+        "value" : "http://www.ebi.ac.uk/efo/EFO_0010558",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://www.ebi.ac.uk/efo/EFO_0010558",
+        "value" : "http://purl.org/spar/fabio/Preprint",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -2390,12 +2390,12 @@
       "narrowMatch" : [ {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T050",
+        "value" : "https://www.wikidata.org/entity/Q28845870",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "https://www.wikidata.org/entity/Q28845870",
+        "value" : "http://purl.bioontology.org/ontology/STY/T050",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -2444,6 +2444,11 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
+        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
         "value" : "http://snpeff.sourceforge.net/SnpEff_manual.html",
         "type" : "label"
       }, {
@@ -2451,16 +2456,17 @@
         "language" : "undefined",
         "value" : "SO:ke",
         "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
         "language" : "undefined",
-        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "value" : "A sequence variant where the structure of the gene is changed.",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VAAST:gene_variant",
+        "value" : "snpEff:GENE",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -2475,13 +2481,7 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "snpEff:GENE",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A sequence variant where the structure of the gene is changed.",
+        "value" : "VAAST:gene_variant",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -2534,18 +2534,18 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "LAMHDI:mb",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "LAMHDI:mb",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "INSDC_note:sequence_feature",
+        "value" : "INSDC_note:other",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -2560,12 +2560,12 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "located_sequence_feature",
+        "value" : "INSDC_note:sequence_feature",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "INSDC_note:other",
+        "value" : "located_sequence_feature",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -2574,16 +2574,16 @@
         "value" : "Any extent of continuous biological sequence.",
         "type" : "label"
       } ],
-      "hasOBONamespace" : [ {
-        "identifier" : "hasOBONamespace",
-        "language" : "undefined",
-        "value" : "sequence",
-        "type" : "label"
-      } ],
       "hasRelatedSynonym" : [ {
         "identifier" : "hasRelatedSynonym",
         "language" : "undefined",
         "value" : "located sequence feature",
+        "type" : "label"
+      } ],
+      "hasOBONamespace" : [ {
+        "identifier" : "hasOBONamespace",
+        "language" : "undefined",
+        "value" : "sequence",
         "type" : "label"
       } ],
       "id" : [ {
@@ -2634,6 +2634,11 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
+        "value" : "loinc:LA9659-9",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
         "value" : "http://en.wikipedia.org/wiki/Indel",
         "type" : "label"
       }, {
@@ -2641,27 +2646,22 @@
         "language" : "undefined",
         "value" : "http://varnomen.hgvs.org/recommendations/DNA/variant/delins/",
         "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "loinc:LA9659-9",
-        "type" : "label"
-      } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "indel",
-        "type" : "label"
-      }, {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "deletion-insertion",
-        "type" : "label"
       } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "A sequence alteration which included an insertion and a deletion, affecting 2 or more bases.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "deletion-insertion",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "indel",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -2679,7 +2679,7 @@
     },
     "label" : {
       "IRI-based" : "SO_1000032",
-      "undefined" : "Insertion and Deletion"
+      "undefined" : "delins"
     },
     "comment" : {
       "undefined" : "Indels can have a different number of bases than the corresponding reference sequence. The term name was changed from indel to delins on 2/24/2019 to align with the HGVS nomenclature term for a deletion-insertion. Indel was causing confusion in the annotation community (github issue 445). The HGVS nomenclature definition of deletion-insertion (delins) is a sequence change where, compared to a reference sequence, one or more nucleotides are replaced by one or more other nucleotides and which is not a substitution, inversion or conversion."
@@ -2760,23 +2760,23 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "genomic entity",
+        "value" : "sequence feature",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "sequence feature",
+        "value" : "genomic entity",
         "type" : "label"
       } ],
       "narrowMatch" : [ {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T114",
+        "value" : "http://purl.bioontology.org/ontology/STY/T086",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T086",
+        "value" : "http://purl.bioontology.org/ontology/STY/T114",
         "type" : "iri"
       } ]
     },
@@ -2807,12 +2807,12 @@
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "inframe indel",
+        "value" : "inframe change in CDS length",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "inframe change in CDS length",
+        "value" : "inframe indel",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -2890,7 +2890,7 @@
       "IRI-based" : "Publication",
       "undefined" : "publication"
     },
-    "subClasses" : [ "21", "24", "26", "28", "156", "102", "116", "145" ],
+    "subClasses" : [ "21", "24", "26", "28", "156", "103", "118", "145" ],
     "attributes" : [ "external" ],
     "id" : "22",
     "superClasses" : [ "10" ]
@@ -2907,17 +2907,17 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
-        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
-        "type" : "label"
-      }, {
-        "identifier" : "hasDbXref",
-        "language" : "undefined",
         "value" : "EBI:gr",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "type" : "label"
+      }, {
+        "identifier" : "hasDbXref",
+        "language" : "undefined",
+        "value" : "http://www.openbioinformatics.org/annovar/annovar_download.html",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
@@ -2927,15 +2927,10 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "ANNOVAR:nonframeshift deletion",
-        "type" : "label"
-      }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "Jannovar:inframe_deletion",
@@ -2948,29 +2943,28 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VAT:deletionNFS",
+        "value" : "inframe decrease in CDS length",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "inframe decrease in CDS length",
+        "value" : "ANNOVAR:nonframeshift deletion",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "VEP:inframe_deletion",
         "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "VAT:deletionNFS",
+        "type" : "label"
       } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "An inframe non synonymous variant that deletes bases from the coding sequence.",
-        "type" : "label"
-      } ],
-      "hasOBONamespace" : [ {
-        "identifier" : "hasOBONamespace",
-        "language" : "undefined",
-        "value" : "sequence",
         "type" : "label"
       } ],
       "hasRelatedSynonym" : [ {
@@ -2989,22 +2983,28 @@
         "value" : "inframe deletion",
         "type" : "label"
       } ],
+      "hasOBONamespace" : [ {
+        "identifier" : "hasOBONamespace",
+        "language" : "undefined",
+        "value" : "sequence",
+        "type" : "label"
+      } ],
       "hasSynonymType" : [ {
         "identifier" : "hasSynonymType",
         "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/so#VAR",
         "type" : "iri"
       } ],
-      "id" : [ {
-        "identifier" : "id",
-        "language" : "undefined",
-        "value" : "SO:0001822",
-        "type" : "label"
-      } ],
       "creation_date" : [ {
         "identifier" : "creation_date",
         "language" : "undefined",
         "value" : "2011-06-27T11:27:10Z",
+        "type" : "label"
+      } ],
+      "id" : [ {
+        "identifier" : "id",
+        "language" : "undefined",
+        "value" : "SO:0001822",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -3038,11 +3038,11 @@
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "173",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "anyURI"
     }
   }, {
     "iri" : "http://purl.obolibrary.org/obo/SO_0000048",
@@ -3096,24 +3096,24 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "loinc:LA6689-9",
+        "value" : "EBI:www.ebi.ac.uk/mutations/recommendations/mutevent.html",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "EBI:www.ebi.ac.uk/mutations/recommendations/mutevent.html",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A continuous nucleotide sequence is inverted in the same position.",
+        "value" : "loinc:LA6689-9",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "inversion",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A continuous nucleotide sequence is inverted in the same position.",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -3137,18 +3137,18 @@
       "inSubset" : [ {
         "identifier" : "inSubset",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#DBVAR",
+        "value" : "http://purl.obolibrary.org/obo/so#SOFA",
         "type" : "iri"
       }, {
         "identifier" : "inSubset",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/so#SOFA",
+        "value" : "http://purl.obolibrary.org/obo/so#DBVAR",
         "type" : "iri"
       } ]
     },
     "label" : {
       "IRI-based" : "SO_1000036",
-      "undefined" : "Inversion"
+      "undefined" : "inversion"
     },
     "comment" : {
       "undefined" : "A continuous nucleotide sequence is inverted in the same position."
@@ -3184,16 +3184,16 @@
         "value" : "loinc:LA6686-5",
         "type" : "label"
       } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "nucleotide duplication",
-        "type" : "label"
-      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "An insertion which derives from, or is identical in sequence to, nucleotides present at a known location in the genome.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "nucleotide duplication",
         "type" : "label"
       } ],
       "hasRelatedSynonym" : [ {
@@ -3217,7 +3217,7 @@
     },
     "label" : {
       "IRI-based" : "SO_1000035",
-      "undefined" : "duplication"
+      "undefined" : "Duplication"
     },
     "comment" : {
       "undefined" : "An insertion which derives from, or is identical in sequence to, nucleotides present at a known location in the genome."
@@ -3233,17 +3233,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://semanticscience.org/resource/SIO_010035",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "https://datacommons.org/browser/Gene",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://www.wikidata.org/entity/Q7187",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://semanticscience.org/resource/SIO_010035",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
@@ -3287,11 +3287,11 @@
     "id" : "51",
     "superClasses" : [ "9" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "188",
     "label" : {
-      "IRI-based" : "anyURI"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://purl.obolibrary.org/obo/SO_0001818",
@@ -3301,12 +3301,12 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "EBI:gr",
+        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http:www.ensembl.org/info/genome/variation/predicted_data.html#consequences",
+        "value" : "EBI:gr",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -3318,12 +3318,12 @@
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "protein altering variant",
+        "value" : "VEP:protein_altering_variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VEP:protein_altering_variant",
+        "value" : "protein altering variant",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -3415,7 +3415,7 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://bioschemas.org/Taxon",
+        "value" : "http://purl.bioontology.org/ontology/STY/T001",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
@@ -3425,7 +3425,7 @@
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T001",
+        "value" : "https://bioschemas.org/Taxon",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -3433,12 +3433,6 @@
         "language" : "undefined",
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "A classification of a set of organisms. Example instances: NCBITaxon:9606 (Homo sapiens), NCBITaxon:2 (Bacteria). Can also be used to represent strains or subspecies.",
-        "type" : "label"
       } ],
       "altLabel" : [ {
         "identifier" : "altLabel",
@@ -3449,6 +3443,12 @@
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "taxonomic classification",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "A classification of a set of organisms. Example instances: NCBITaxon:9606 (Homo sapiens), NCBITaxon:2 (Bacteria). Can also be used to represent strains or subspecies.",
         "type" : "label"
       } ],
       "narrowMatch" : [ {
@@ -3513,12 +3513,12 @@
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://en.wikipedia.org/wiki/Nucleotide_deletion",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http://en.wikipedia.org/wiki/Nucleotide_deletion",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
@@ -3639,12 +3639,12 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "loinc:LA6690-7",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "loinc:LA6690-7",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -3694,16 +3694,16 @@
         "value" : "EBI:www.ebi.ac.uk/mutations/recommendations/mutevent.html",
         "type" : "label"
       } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "complex substitution",
-        "type" : "label"
-      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "When no simple or well defined DNA mutation event describes the observed DNA change, the keyword \"complex\" should be used. Usually there are multiple equally plausible explanations for the change.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "complex substitution",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -3827,12 +3827,12 @@
       "example" : [ {
         "identifier" : "example",
         "language" : "en",
-        "value" : "A statistical sample is often designed to be characteristic of an entire population, so that observations can be made regarding the sample that provide a good estimate of the properties of the population.",
+        "value" : "A 'station' is essentially an identifiable locality where a sensor system or Procedure may be deployed and an observation made. In the context of the observation model, it connotes the 'world in the vicinity of the station', so the observed properties relate to the physical medium at the station, and not to any physical artifact such as a mooring, buoy, benchmark, monument, well, etc.",
         "type" : "label"
       }, {
         "identifier" : "example",
         "language" : "en",
-        "value" : "A 'station' is essentially an identifiable locality where a sensor system or Procedure may be deployed and an observation made. In the context of the observation model, it connotes the 'world in the vicinity of the station', so the observed properties relate to the physical medium at the station, and not to any physical artifact such as a mooring, buoy, benchmark, monument, well, etc.",
+        "value" : "A statistical sample is often designed to be characteristic of an entire population, so that observations can be made regarding the sample that provide a good estimate of the properties of the population.",
         "type" : "label"
       } ]
     },
@@ -3884,16 +3884,16 @@
         "value" : "SO:bm",
         "type" : "label"
       } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "single nucleotide variant",
-        "type" : "label"
-      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "SNVs are single nucleotide positions in genomic DNA at which different sequence alternatives exist.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "single nucleotide variant",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -3902,16 +3902,16 @@
         "value" : "sequence",
         "type" : "label"
       } ],
-      "id" : [ {
-        "identifier" : "id",
-        "language" : "undefined",
-        "value" : "SO:0001483",
-        "type" : "label"
-      } ],
       "creation_date" : [ {
         "identifier" : "creation_date",
         "language" : "undefined",
         "value" : "2009-10-08T11:37:49Z",
+        "type" : "label"
+      } ],
+      "id" : [ {
+        "identifier" : "id",
+        "language" : "undefined",
+        "value" : "SO:0001483",
         "type" : "label"
       } ],
       "created_by" : [ {
@@ -4026,7 +4026,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "34",
+    "id" : "33",
     "label" : {
       "undefined" : "Thing"
     }
@@ -4046,6 +4046,12 @@
         "value" : "http://ensembl.org/info/docs/variation/index.html",
         "type" : "label"
       } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A non-synonymous variant is an inframe, protein altering variant, resulting in a codon change.",
+        "type" : "label"
+      } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
@@ -4055,12 +4061,6 @@
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
         "value" : "nonsynonymous variant",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A non-synonymous variant is an inframe, protein altering variant, resulting in a codon change.",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -4137,20 +4137,16 @@
         "value" : "https://www.wikidata.org/entity/Q15304597",
         "type" : "iri"
       } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ],
       "closeMatch" : [ {
         "identifier" : "closeMatch",
         "language" : "undefined",
-        "value" : "http://semanticscience.org/resource/SIO_010277",
-        "type" : "iri"
-      }, {
-        "identifier" : "closeMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/GENO_0000002",
-        "type" : "iri"
-      }, {
-        "identifier" : "closeMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/ga4gh/vr-spec/Allele",
+        "value" : "http://purl.obolibrary.org/obo/SO_0001060",
         "type" : "iri"
       }, {
         "identifier" : "closeMatch",
@@ -4160,13 +4156,17 @@
       }, {
         "identifier" : "closeMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SO_0001060",
+        "value" : "http://semanticscience.org/resource/SIO_010277",
         "type" : "iri"
-      } ],
-      "inScheme" : [ {
-        "identifier" : "inScheme",
+      }, {
+        "identifier" : "closeMatch",
         "language" : "undefined",
-        "value" : "https://w3id.org/biolink/biolink-model",
+        "value" : "https://github.com/ga4gh/vr-spec/Allele",
+        "type" : "iri"
+      }, {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/GENO_0000002",
         "type" : "iri"
       } ],
       "definition" : [ {
@@ -4227,7 +4227,7 @@
     },
     "subClasses" : [ "7" ],
     "attributes" : [ "external" ],
-    "id" : "103"
+    "id" : "102"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -4260,16 +4260,16 @@
         "value" : "SO:ke",
         "type" : "label"
       } ],
-      "hasExactSynonym" : [ {
-        "identifier" : "hasExactSynonym",
-        "language" : "undefined",
-        "value" : "sequence attribute",
-        "type" : "label"
-      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "An attribute describes a quality of sequence.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "sequence attribute",
         "type" : "label"
       } ],
       "hasOBONamespace" : [ {
@@ -4309,12 +4309,12 @@
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "INSDC_feature:variation",
+        "value" : "sequence alteration",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "sequence alteration",
+        "value" : "INSDC_feature:variation",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -4358,22 +4358,6 @@
         "value" : "http://purl.obolibrary.org/obo/so#SOFA",
         "type" : "iri"
       } ],
-      "hasNarrowSynonym" : [ {
-        "identifier" : "hasNarrowSynonym",
-        "language" : "undefined",
-        "value" : "partially_characterised_change_in_DNA_sequence",
-        "type" : "label"
-      }, {
-        "identifier" : "hasNarrowSynonym",
-        "language" : "undefined",
-        "value" : "uncharacterised_change_in_nucleotide_sequence",
-        "type" : "label"
-      }, {
-        "identifier" : "hasNarrowSynonym",
-        "language" : "undefined",
-        "value" : "partially characterised change in DNA sequence",
-        "type" : "label"
-      } ],
       "hasAlternativeId" : [ {
         "identifier" : "hasAlternativeId",
         "language" : "undefined",
@@ -4383,6 +4367,22 @@
         "identifier" : "hasAlternativeId",
         "language" : "undefined",
         "value" : "SO:1000007",
+        "type" : "label"
+      } ],
+      "hasNarrowSynonym" : [ {
+        "identifier" : "hasNarrowSynonym",
+        "language" : "undefined",
+        "value" : "uncharacterised_change_in_nucleotide_sequence",
+        "type" : "label"
+      }, {
+        "identifier" : "hasNarrowSynonym",
+        "language" : "undefined",
+        "value" : "partially characterised change in DNA sequence",
+        "type" : "label"
+      }, {
+        "identifier" : "hasNarrowSynonym",
+        "language" : "undefined",
+        "value" : "partially_characterised_change_in_DNA_sequence",
         "type" : "label"
       } ]
     },
@@ -4481,7 +4481,7 @@
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "VAAST:sequence_variant",
+        "value" : "Jannovar:sequence_variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
@@ -4491,7 +4491,7 @@
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "Jannovar:sequence_variant",
+        "value" : "VAAST:sequence_variant",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -4545,7 +4545,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "35",
+    "id" : "34",
     "label" : {
       "IRI-based" : "anyURI"
     }
@@ -4559,14 +4559,14 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "89",
+    "id" : "81",
     "label" : {
       "IRI-based" : "integer"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "118",
+    "id" : "117",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -4624,23 +4624,23 @@
       "hasDbXref" : [ {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
+        "value" : "SO:ke",
         "type" : "label"
       }, {
         "identifier" : "hasDbXref",
         "language" : "undefined",
-        "value" : "SO:ke",
+        "value" : "http://doc-openbio.readthedocs.org/projects/jannovar/en/master/var_effects.html",
         "type" : "label"
       } ],
       "hasExactSynonym" : [ {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "coding transcript variant",
+        "value" : "Jannovar:coding_transcript_variant",
         "type" : "label"
       }, {
         "identifier" : "hasExactSynonym",
         "language" : "undefined",
-        "value" : "Jannovar:coding_transcript_variant",
+        "value" : "coding transcript variant",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -4745,7 +4745,7 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "information",
+        "value" : "information entity",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -4755,7 +4755,7 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "information entity",
+        "value" : "information",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -4772,6 +4772,41 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T169",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T171",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T081",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T102",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://lhncbc.nlm.nih.gov/semanticnetwork/download/sg_archive/SemGroups-v04.txtCONC",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T079",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/STY/T082",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
         "value" : "http://purl.bioontology.org/ontology/STY/T078",
         "type" : "iri"
       }, {
@@ -4782,47 +4817,12 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T169",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://lhncbc.nlm.nih.gov/semanticnetwork/download/sg_archive/SemGroups-v04.txtCONC",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T102",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T171",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.bioontology.org/ontology/STY/T077",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T081",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.bioontology.org/ontology/STY/T089",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T082",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/STY/T079",
         "type" : "iri"
       } ]
     },
@@ -4878,16 +4878,16 @@
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
       } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "This class may rarely be instantiated except if use cases of a given knowledge graph support its utility.",
-        "type" : "label"
-      } ],
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
         "value" : "journal",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "This class may rarely be instantiated except if use cases of a given knowledge graph support its utility.",
         "type" : "label"
       } ]
     },
@@ -4906,17 +4906,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/IAO_0000313",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "http://semanticscience.org/resource/SIO_000153",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "http://purl.org/spar/fabio/Patent",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/IAO_0000313",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -4968,7 +4968,7 @@
     "id" : "27",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "33",
+    "id" : "32",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "37",
@@ -5016,11 +5016,11 @@
     "id" : "67",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "80",
+    "type" : "owl:datatypeProperty"
+  }, {
     "id" : "41",
     "type" : "owl:objectProperty"
-  }, {
-    "id" : "88",
-    "type" : "owl:datatypeProperty"
   }, {
     "id" : "90",
     "type" : "rdfs:SubClassOf"
@@ -5034,7 +5034,7 @@
     "id" : "95",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "81",
+    "id" : "83",
     "type" : "owl:objectProperty"
   }, {
     "id" : "100",
@@ -5043,7 +5043,7 @@
     "id" : "107",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "82",
+    "id" : "84",
     "type" : "owl:objectProperty"
   }, {
     "id" : "109",
@@ -5055,10 +5055,10 @@
     "id" : "114",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "83",
+    "id" : "85",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "117",
+    "id" : "116",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "120",
@@ -5127,10 +5127,10 @@
     "id" : "153",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "86",
+    "id" : "88",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "80",
+    "id" : "82",
     "type" : "owl:objectProperty"
   }, {
     "id" : "155",
@@ -5169,7 +5169,7 @@
     "id" : "171",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "87",
+    "id" : "89",
     "type" : "owl:objectProperty"
   }, {
     "id" : "172",
@@ -5214,7 +5214,7 @@
     "id" : "194",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "36",
+    "id" : "35",
     "type" : "owl:objectProperty"
   }, {
     "id" : "199",
@@ -5241,7 +5241,7 @@
     "id" : "208",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "84",
+    "id" : "86",
     "type" : "owl:objectProperty"
   }, {
     "id" : "210",
@@ -5295,7 +5295,7 @@
     "id" : "229",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "85",
+    "id" : "87",
     "type" : "owl:objectProperty"
   }, {
     "id" : "230",
@@ -5446,7 +5446,7 @@
   }, {
     "iri" : "https://w3id.org/biolink/vocab/published_in",
     "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "35",
+    "range" : "34",
     "annotations" : {
       "exactMatch" : [ {
         "identifier" : "exactMatch",
@@ -5471,12 +5471,12 @@
       "IRI-based" : "published_in",
       "undefined" : "published in"
     },
-    "superproperty" : [ "36" ],
+    "superproperty" : [ "35" ],
     "maxCardinality" : "1",
     "minCardinality" : "1",
-    "domain" : "34",
+    "domain" : "33",
     "attributes" : [ "external", "datatype" ],
-    "id" : "33"
+    "id" : "32"
   }, {
     "iri" : "https://w3id.org/mvikg#has_developmental_stage",
     "baseIri" : "https://w3id.org/mvikg",
@@ -5666,6 +5666,42 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "67"
   }, {
+    "iri" : "https://w3id.org/biolink/vocab/base_coordinate",
+    "baseIri" : "https://w3id.org/biolink/vocab",
+    "range" : "81",
+    "annotations" : {
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "A position in the base coordinate system.  Base coordinates start at position 1 instead of position 0.",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "one-based",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "fully-closed",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "base_coordinate",
+      "undefined" : "base coordinate"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "80"
+  }, {
     "iri" : "https://w3id.org/biolink/vocab/related_to_at_instance_level",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "44",
@@ -5693,47 +5729,11 @@
       "IRI-based" : "related_to_at_instance_level",
       "undefined" : "related to at instance level"
     },
-    "superproperty" : [ "80" ],
+    "superproperty" : [ "82" ],
     "domain" : "44",
-    "subproperty" : [ "81", "40", "82", "83", "84", "85", "86", "87" ],
+    "subproperty" : [ "83", "40", "84", "85", "86", "87", "88", "89" ],
     "attributes" : [ "external", "symmetric", "object" ],
     "id" : "41"
-  }, {
-    "iri" : "https://w3id.org/biolink/vocab/base_coordinate",
-    "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "89",
-    "annotations" : {
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/biolink/biolink-model",
-        "type" : "iri"
-      } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "one-based",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "fully-closed",
-        "type" : "label"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "A position in the base coordinate system.  Base coordinates start at position 1 instead of position 0.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "base_coordinate",
-      "undefined" : "base coordinate"
-    },
-    "domain" : "1",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "88"
   }, {
     "range" : "30",
     "domain" : "29",
@@ -5756,7 +5756,7 @@
     "id" : "95"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/in_taxon",
-    "inverse" : "85",
+    "inverse" : "87",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "8",
     "annotations" : {
@@ -5786,17 +5786,7 @@
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "gene product has organism source",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
         "value" : "gene found in organism",
-        "type" : "label"
-      }, {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "organism has gene",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
@@ -5806,7 +5796,17 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
+        "value" : "gene product has organism source",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
         "value" : "instance of",
+        "type" : "label"
+      }, {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "organism has gene",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -5829,7 +5829,7 @@
     "superproperty" : [ "41" ],
     "domain" : "47",
     "attributes" : [ "external", "object" ],
-    "id" : "81"
+    "id" : "83"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/category",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -5912,12 +5912,12 @@
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "gene product sequence variation encoded by gene mutant",
+        "value" : "gene product variant of gene product",
         "type" : "label"
       }, {
         "identifier" : "altLabel",
         "language" : "undefined",
-        "value" : "gene product variant of gene product",
+        "value" : "gene product sequence variation encoded by gene mutant",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -5940,7 +5940,7 @@
     "superproperty" : [ "41" ],
     "domain" : "1",
     "attributes" : [ "external", "object" ],
-    "id" : "82"
+    "id" : "84"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/has_evidence",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -6069,11 +6069,11 @@
     "superproperty" : [ "41" ],
     "domain" : "38",
     "attributes" : [ "external", "object" ],
-    "id" : "83"
+    "id" : "85"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/end_coordinate",
     "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "118",
+    "range" : "117",
     "annotations" : {
       "exactMatch" : [ {
         "identifier" : "exactMatch",
@@ -6081,16 +6081,16 @@
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#end",
         "type" : "iri"
       } ],
-      "closeMatch" : [ {
-        "identifier" : "closeMatch",
-        "language" : "undefined",
-        "value" : "http://biohackathon.org/resource/faldo#end",
-        "type" : "iri"
-      } ],
       "inScheme" : [ {
         "identifier" : "inScheme",
         "language" : "undefined",
         "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ],
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://biohackathon.org/resource/faldo#end",
         "type" : "iri"
       } ],
       "definition" : [ {
@@ -6112,7 +6112,7 @@
     },
     "domain" : "1",
     "attributes" : [ "external", "datatype" ],
-    "id" : "117"
+    "id" : "116"
   }, {
     "iri" : "https://w3id.org/mvikg#frequencyUnit",
     "baseIri" : "https://w3id.org/mvikg",
@@ -6209,7 +6209,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
-    "range" : "103",
+    "range" : "102",
     "domain" : "7",
     "attributes" : [ "anonymous", "object" ],
     "id" : "137"
@@ -6291,7 +6291,7 @@
     "id" : "153"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/has_phenotype",
-    "inverse" : "84",
+    "inverse" : "86",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "110",
     "annotations" : {
@@ -6350,17 +6350,17 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0004029",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/RO_0004022",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/NCIT_R89",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0004029",
         "type" : "iri"
       } ]
     },
@@ -6371,7 +6371,7 @@
     "superproperty" : [ "41" ],
     "domain" : "154",
     "attributes" : [ "external", "object" ],
-    "id" : "86"
+    "id" : "88"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/related_to",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -6410,72 +6410,12 @@
       "narrowMatch" : [ {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002339",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002573",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/FMA_homonym_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002177",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/GOREL_0012006",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002451",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_procedure_morphology",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/owning_section_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002176",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/FMA_related_developmental_entity_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/MONDO_disease_shares_features_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002372",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002092",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002328",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002495",
+        "value" : "http://loinc.org/rdf/has_answer",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6485,192 +6425,12 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://identifiers.org/umls/has_mapping_qualifier",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002385",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/exhibited_by",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/has_context_binding",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002371",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/NCIT_human_disease_maps_to_eo_disease",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002356",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/RO",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://loinc.org/rdf/mapped_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
         "value" : "http://purl.obolibrary.org/obo/SNOMED_relative_to_part_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/core#connected_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0009001",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002374",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://id.nlm.nih.gov/mesh/has_mapping_qualifier",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://loinc.org/rdf/mth_has_expanded_form",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002348",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002314",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/nbo#is_about",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/PATO_reciprocal_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://skr3.nlm.nih.gov/SemMedDBlower_than",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002349",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/hmdb/disease",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_is_interpreted_by",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002134",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_inheres_in",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/RXNORM/has_form",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.bioontology.org/ontology/HCPCS/mapped_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://id.nlm.nih.gov/mesh/RO",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/hmdb/has_protein_association",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/has_form",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/IAO_0000136",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/BTO_related_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://id.nlm.nih.gov/mesh/mapped_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/BFO_0000054",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://www.ama-assn.org/practice-management/cpt/mapped_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/RQ",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_disposition",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_associated_procedure",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002328",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6680,12 +6440,227 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/core#innervated_by",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002332",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002495",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/IAO_0000136",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://loinc.org/rdf/has_challenge",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002178",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://www.ebi.ac.uk/efo/EFO_0006351",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002338",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/owning_section_of",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/hmdb/disease",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_specimen_source_morphology",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://loinc.org/rdf/has_evaluation",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/NCIT_human_disease_maps_to_eo_disease",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/RO",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/hmdb/has_protein_association",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0000053",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002093",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002387",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/has_form",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.bioontology.org/ontology/HCPCS/mapped_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/NCIT_is_abnormal_cell_of_disease",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/BFO_0000054",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
         "value" : "http://purl.bioontology.org/ontology/RXNORM/reformulated_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://skr3.nlm.nih.gov/SemMedDBlower_than",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/exhibited_by",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002003",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/mapped_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002177",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002002",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0004026",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002314",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/GOREL_0012006",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002374",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_inheres_in",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_indirect_morphology",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002341",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_is_interpreted_by",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/BTO_related_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/uberon/core#protects",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002371",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0004027",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/core#innervated_by",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0009004",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_modification",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://id.nlm.nih.gov/mesh/RO",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/NCIT_is_related_to_endogenous_product",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6700,47 +6675,12 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://loinc.org/rdf/has_challenge",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_associated_morphology",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "https://skr3.nlm.nih.gov/SemMedDBASSOCIATED_WITH",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_specimen_source_morphology",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0004027",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://skr3.nlm.nih.gov/SemMedDBhigher_than",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002003",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "https://skr3.nlm.nih.gov/SemMedDBADMINISTERED_TO",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002084",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002387",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002451",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6750,32 +6690,12 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/GOREL_0002005",
+        "value" : "http://purl.obolibrary.org/obo/nbo#is_about",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002342",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://loinc.org/rdf/has_answer",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002373",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_associated_morphology",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002179",
+        "value" : "http://loinc.org/rdf/mapped_to",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6785,42 +6705,17 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002338",
+        "value" : "http://identifiers.org/umls/RQ",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/NCIT_is_related_to_endogenous_product",
+        "value" : "http://purl.obolibrary.org/obo/PATO_reciprocal_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://identifiers.org/umls/mapped_to",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/NCIT_disease_may_have_associated_disease",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002341",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/CHEBI_is_conjugate_base_of",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002322",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/NCIT_is_abnormal_cell_of_disease",
+        "value" : "http://purl.obolibrary.org/obo/FMA_homonym_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6830,37 +6725,27 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002332",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002084",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://loinc.org/rdf/has_evaluation",
+        "value" : "https://skr3.nlm.nih.gov/SemMedDBASSOCIATED_WITH",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002001",
+        "value" : "http://purl.obolibrary.org/obo/MONDO_disease_shares_features_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002178",
+        "value" : "http://purl.bioontology.org/ontology/RXNORM/has_form",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002093",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://identifiers.org/umls/class_code_classified_by",
-        "type" : "iri"
-      }, {
-        "identifier" : "narrowMatch",
-        "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/CHEBI_is_conjugate_acid_of",
+        "value" : "http://purl.obolibrary.org/obo/GOREL_0002005",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6870,12 +6755,17 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0004026",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002349",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_modification",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002372",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/CHEBI_is_conjugate_base_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6885,32 +6775,57 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://www.ebi.ac.uk/efo/EFO_0006351",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002342",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/FMA_connected_to",
+        "value" : "http://id.nlm.nih.gov/mesh/has_mapping_qualifier",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002002",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002322",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002008",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_disposition",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0000052",
+        "value" : "http://id.nlm.nih.gov/mesh/mapped_to",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "https://skr3.nlm.nih.gov/SemMedDBcompared_with",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002092",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002373",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002001",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://skr3.nlm.nih.gov/SemMedDBADMINISTERED_TO",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/core#connected_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://www.ama-assn.org/practice-management/cpt/mapped_to",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
@@ -6920,27 +6835,112 @@
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/uberon/core#protects",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_procedure_morphology",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0009004",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002385",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0000053",
+        "value" : "http://purl.obolibrary.org/obo/FMA_related_developmental_entity_of",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/RO_0002573",
+        "value" : "https://skr3.nlm.nih.gov/SemMedDBhigher_than",
         "type" : "iri"
       }, {
         "identifier" : "narrowMatch",
         "language" : "undefined",
-        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_indirect_morphology",
+        "value" : "http://purl.obolibrary.org/obo/CHEBI_is_conjugate_acid_of",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002176",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/has_mapping_qualifier",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002008",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/class_code_classified_by",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002339",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002356",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002134",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002348",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://loinc.org/rdf/mth_has_expanded_form",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://identifiers.org/umls/has_context_binding",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0009001",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "https://skr3.nlm.nih.gov/SemMedDBcompared_with",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/FMA_connected_to",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0002179",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/SNOMED_has_associated_procedure",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/RO_0000052",
+        "type" : "iri"
+      }, {
+        "identifier" : "narrowMatch",
+        "language" : "undefined",
+        "value" : "http://purl.obolibrary.org/obo/NCIT_disease_may_have_associated_disease",
         "type" : "iri"
       } ]
     },
@@ -6951,7 +6951,7 @@
     "domain" : "6",
     "subproperty" : [ "41" ],
     "attributes" : [ "external", "symmetric", "object" ],
-    "id" : "80"
+    "id" : "82"
   }, {
     "range" : "22",
     "domain" : "156",
@@ -6959,12 +6959,12 @@
     "id" : "155"
   }, {
     "range" : "22",
-    "domain" : "102",
+    "domain" : "103",
     "attributes" : [ "anonymous", "object" ],
     "id" : "157"
   }, {
     "range" : "22",
-    "domain" : "116",
+    "domain" : "118",
     "attributes" : [ "anonymous", "object" ],
     "id" : "158"
   }, {
@@ -6989,7 +6989,7 @@
       "IRI-based" : "sequence_localization_attribute",
       "undefined" : "sequence localization attribute"
     },
-    "domain" : "34",
+    "domain" : "33",
     "attributes" : [ "external", "datatype" ],
     "id" : "160"
   }, {
@@ -7014,16 +7014,16 @@
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "definition",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "undefined",
         "value" : "a human-readable description of an entity",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "definition",
         "type" : "label"
       } ],
       "narrowMatch" : [ {
@@ -7089,16 +7089,16 @@
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "start",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "undefined",
         "value" : "The position at which the subject genomic entity starts on the chromosome or other entity to which it is located on. (ie: the start of the sequence being referenced is 1).",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "start",
         "type" : "label"
       } ]
     },
@@ -7117,18 +7117,8 @@
       "IRI-based" : "mixins"
     },
     "domain" : "45",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "167"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
-    "range" : "93",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "51",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "168"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
     "baseIri" : "https://w3id.org/linkml",
@@ -7137,7 +7127,17 @@
       "IRI-based" : "mixins"
     },
     "domain" : "51",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "168"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "93",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "51",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "169"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
@@ -7147,7 +7147,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "51",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "170"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
@@ -7157,11 +7157,11 @@
       "IRI-based" : "mixins"
     },
     "domain" : "51",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "171"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/has_sequence_variant",
-    "inverse" : "82",
+    "inverse" : "84",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "1",
     "annotations" : {
@@ -7179,33 +7179,28 @@
     "superproperty" : [ "41" ],
     "domain" : "4",
     "attributes" : [ "external", "object" ],
-    "id" : "87"
+    "id" : "89"
   }, {
-    "iri" : "https://w3id.org/biolink/vocab/type",
+    "iri" : "https://w3id.org/biolink/vocab/category",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "173",
     "annotations" : {
-      "exactMatch" : [ {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
-        "type" : "iri"
-      } ],
       "inScheme" : [ {
         "identifier" : "inScheme",
         "language" : "undefined",
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "Name of the high level ontology class in which this entity is categorized. Corresponds to the label for the biolink entity type class. In a neo4j database this MAY correspond to the neo4j label tag. In an RDF database it should be a biolink model class URI. This field is multi-valued. It should include values for ancestors of the biolink class; for example, a protein such as Shh would have category values `biolink:Protein`, `biolink:GeneProduct`, `biolink:MolecularEntity`. In an RDF database, nodes will typically have an rdf:type triples. This can be to the most specific biolink class, or potentially to a class more specific than something in biolink. For example, a sequence feature `f` may have a rdf:type assertion to a SO class such as TF_binding_site, which is more specific than anything in biolink. Here we would have categories {biolink:GenomicEntity, biolink:MolecularEntity, biolink:NamedThing}",
+        "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "type",
-      "undefined" : "type"
+      "IRI-based" : "category",
+      "undefined" : "category"
     },
     "domain" : "7",
     "attributes" : [ "external", "allValues", "datatype" ],
@@ -7218,7 +7213,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "51",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "175"
   }, {
     "iri" : "http://www.w3.org/ns/sosa/hasSample",
@@ -7253,7 +7248,7 @@
     "comment" : {
       "en" : "Relation between a FeatureOfInterest and the Sample used to represent it."
     },
-    "attributes" : [ "external", "inverse functional", "object" ],
+    "attributes" : [ "external", "object", "inverse functional" ],
     "id" : "176"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/type",
@@ -7263,12 +7258,12 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
+        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7317,9 +7312,39 @@
     "attributes" : [ "datatype" ],
     "id" : "181"
   }, {
-    "iri" : "https://w3id.org/biolink/vocab/description",
+    "iri" : "https://w3id.org/biolink/vocab/type",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "183",
+    "annotations" : {
+      "exactMatch" : [ {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
+        "type" : "iri"
+      } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "type",
+      "undefined" : "type"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "allValues", "datatype" ],
+    "id" : "184"
+  }, {
+    "iri" : "https://w3id.org/biolink/vocab/description",
+    "baseIri" : "https://w3id.org/biolink/vocab",
+    "range" : "174",
     "annotations" : {
       "exactMatch" : [ {
         "identifier" : "exactMatch",
@@ -7338,16 +7363,16 @@
         "value" : "https://w3id.org/biolink/biolink-model",
         "type" : "iri"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "undefined",
-        "value" : "definition",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "undefined",
         "value" : "a human-readable description of an entity",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "undefined",
+        "value" : "definition",
         "type" : "label"
       } ],
       "narrowMatch" : [ {
@@ -7363,18 +7388,33 @@
     },
     "domain" : "7",
     "attributes" : [ "external", "allValues", "datatype" ],
-    "id" : "184"
+    "id" : "185"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "96",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "186"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "11",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "187"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/id",
     "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "174",
+    "range" : "188",
     "annotations" : {
       "exactMatch" : [ {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
-        "type" : "iri"
-      }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
@@ -7383,6 +7423,11 @@
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7404,17 +7449,7 @@
     },
     "domain" : "7",
     "attributes" : [ "external", "allValues", "datatype" ],
-    "id" : "185"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
-    "range" : "68",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "96",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "186"
+    "id" : "189"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
     "baseIri" : "https://w3id.org/linkml",
@@ -7423,42 +7458,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "11",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "187"
-  }, {
-    "iri" : "https://w3id.org/biolink/vocab/category",
-    "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "188",
-    "annotations" : {
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/biolink/biolink-model",
-        "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "Name of the high level ontology class in which this entity is categorized. Corresponds to the label for the biolink entity type class. In a neo4j database this MAY correspond to the neo4j label tag. In an RDF database it should be a biolink model class URI. This field is multi-valued. It should include values for ancestors of the biolink class; for example, a protein such as Shh would have category values `biolink:Protein`, `biolink:GeneProduct`, `biolink:MolecularEntity`. In an RDF database, nodes will typically have an rdf:type triples. This can be to the most specific biolink class, or potentially to a class more specific than something in biolink. For example, a sequence feature `f` may have a rdf:type assertion to a SO class such as TF_binding_site, which is more specific than anything in biolink. Here we would have categories {biolink:GenomicEntity, biolink:MolecularEntity, biolink:NamedThing}",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "category",
-      "undefined" : "category"
-    },
-    "domain" : "7",
-    "attributes" : [ "external", "allValues", "datatype" ],
-    "id" : "189"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
-    "range" : "104",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "11",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "190"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
@@ -7468,7 +7468,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "11",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "191"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
@@ -7478,7 +7478,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "11",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "192"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/id",
@@ -7488,17 +7488,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7546,20 +7546,55 @@
       "undefined" : "node property"
     },
     "domain" : "6",
-    "subproperty" : [ "33" ],
+    "subproperty" : [ "32" ],
     "attributes" : [ "external", "object" ],
-    "id" : "36"
+    "id" : "35"
   }, {
-    "iri" : "https://w3id.org/biolink/vocab/id",
+    "iri" : "https://w3id.org/biolink/vocab/type",
     "baseIri" : "https://w3id.org/biolink/vocab",
     "range" : "198",
     "annotations" : {
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
+        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
         "type" : "iri"
       }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
+        "type" : "iri"
+      } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/biolink/biolink-model",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "type",
+      "undefined" : "type"
+    },
+    "domain" : "145",
+    "attributes" : [ "external", "allValues", "datatype" ],
+    "id" : "199"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "200"
+  }, {
+    "iri" : "https://w3id.org/biolink/vocab/id",
+    "baseIri" : "https://w3id.org/biolink/vocab",
+    "range" : "202",
+    "annotations" : {
+      "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
@@ -7568,6 +7603,11 @@
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7589,46 +7629,6 @@
     },
     "domain" : "145",
     "attributes" : [ "external", "allValues", "datatype" ],
-    "id" : "199"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
-    "range" : "4",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "1",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "200"
-  }, {
-    "iri" : "https://w3id.org/biolink/vocab/type",
-    "baseIri" : "https://w3id.org/biolink/vocab",
-    "range" : "202",
-    "annotations" : {
-      "exactMatch" : [ {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
-        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
-        "type" : "iri"
-      } ],
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/biolink/biolink-model",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "type",
-      "undefined" : "type"
-    },
-    "domain" : "145",
-    "attributes" : [ "external", "allValues", "datatype" ],
     "id" : "203"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/id",
@@ -7638,17 +7638,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7679,7 +7679,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "1",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "205"
   }, {
     "iri" : "http://www.w3.org/ns/sosa/isSampleOf",
@@ -7745,12 +7745,12 @@
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
     "baseIri" : "https://w3id.org/linkml",
-    "range" : "68",
+    "range" : "4",
     "label" : {
       "IRI-based" : "mixins"
     },
     "domain" : "1",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "208"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/phenotype_of",
@@ -7771,7 +7771,7 @@
     "superproperty" : [ "41" ],
     "domain" : "110",
     "attributes" : [ "external", "object" ],
-    "id" : "84"
+    "id" : "86"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/publication_type",
     "baseIri" : "https://w3id.org/biolink/vocab",
@@ -7805,17 +7805,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -7841,33 +7841,13 @@
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
     "baseIri" : "https://w3id.org/linkml",
-    "range" : "68",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "79",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "213"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
-    "range" : "47",
-    "label" : {
-      "IRI-based" : "mixins"
-    },
-    "domain" : "79",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "214"
-  }, {
-    "iri" : "https://w3id.org/linkml/mixins",
-    "baseIri" : "https://w3id.org/linkml",
     "range" : "104",
     "label" : {
       "IRI-based" : "mixins"
     },
     "domain" : "79",
-    "attributes" : [ "external", "someValues", "object" ],
-    "id" : "215"
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "213"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
     "baseIri" : "https://w3id.org/linkml",
@@ -7876,7 +7856,27 @@
       "IRI-based" : "mixins"
     },
     "domain" : "79",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "214"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "79",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "215"
+  }, {
+    "iri" : "https://w3id.org/linkml/mixins",
+    "baseIri" : "https://w3id.org/linkml",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "mixins"
+    },
+    "domain" : "79",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "216"
   }, {
     "range" : "6",
@@ -8019,7 +8019,38 @@
     "superproperty" : [ "41" ],
     "domain" : "8",
     "attributes" : [ "external", "object" ],
-    "id" : "85"
+    "id" : "87"
+  }, {
+    "iri" : "https://w3id.org/mvikg#has_developmental_stage",
+    "baseIri" : "https://w3id.org/mvikg",
+    "range" : "39",
+    "annotations" : {
+      "note" : [ {
+        "identifier" : "note",
+        "language" : "undefined",
+        "value" : "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit).",
+        "type" : "label"
+      } ],
+      "inScheme" : [ {
+        "identifier" : "inScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/mvikg/linkml",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "undefined",
+        "value" : "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "has_developmental_stage",
+      "undefined" : "has developmental stage"
+    },
+    "domain" : "38",
+    "attributes" : [ "object", "allValues" ],
+    "id" : "230"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/mentioned_by",
     "inverse" : "40",
@@ -8045,8 +8076,8 @@
     },
     "superproperty" : [ "41" ],
     "domain" : "38",
-    "attributes" : [ "external", "allValues", "object" ],
-    "id" : "230"
+    "attributes" : [ "external", "object", "allValues" ],
+    "id" : "231"
   }, {
     "iri" : "http://www.w3.org/ns/sosa/isSampleOf",
     "baseIri" : "http://www.w3.org/ns/sosa",
@@ -8079,38 +8110,7 @@
     "comment" : {
       "en" : "Relation from a Sample to the FeatureOfInterest that it is intended to be representative of."
     },
-    "attributes" : [ "external", "functional", "allValues", "object" ],
-    "id" : "231"
-  }, {
-    "iri" : "https://w3id.org/mvikg#has_developmental_stage",
-    "baseIri" : "https://w3id.org/mvikg",
-    "range" : "39",
-    "annotations" : {
-      "note" : [ {
-        "identifier" : "note",
-        "language" : "undefined",
-        "value" : "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit).",
-        "type" : "label"
-      } ],
-      "inScheme" : [ {
-        "identifier" : "inScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/mvikg/linkml",
-        "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "undefined",
-        "value" : "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "has_developmental_stage",
-      "undefined" : "has developmental stage"
-    },
-    "domain" : "38",
-    "attributes" : [ "allValues", "object" ],
+    "attributes" : [ "external", "functional", "object", "allValues" ],
     "id" : "232"
   }, {
     "iri" : "https://w3id.org/linkml/mixins",
@@ -8120,7 +8120,7 @@
       "IRI-based" : "mixins"
     },
     "domain" : "9",
-    "attributes" : [ "external", "someValues", "object" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "233"
   }, {
     "iri" : "https://w3id.org/biolink/vocab/id",
@@ -8130,17 +8130,17 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
-        "type" : "iri"
-      }, {
-        "identifier" : "exactMatch",
-        "language" : "undefined",
         "value" : "https://www.alliancegenome.org/primaryId",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
         "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#ID",
+        "type" : "iri"
+      }, {
+        "identifier" : "exactMatch",
+        "language" : "undefined",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_ID",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -8171,12 +8171,12 @@
       "exactMatch" : [ {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
+        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
         "type" : "iri"
       }, {
         "identifier" : "exactMatch",
         "language" : "undefined",
-        "value" : "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#type",
+        "value" : "https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#DB_Object_Type",
         "type" : "iri"
       } ],
       "inScheme" : [ {
@@ -8231,7 +8231,7 @@
     "comment" : {
       "en" : "Relation between a FeatureOfInterest and the Sample used to represent it."
     },
-    "attributes" : [ "external", "allValues", "inverse functional", "object" ],
+    "attributes" : [ "external", "object", "allValues", "inverse functional" ],
     "id" : "239"
   }, {
     "range" : "13",

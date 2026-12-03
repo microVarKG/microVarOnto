@@ -5511,7 +5511,7 @@
     "@value" : "MVIKG"
   } ],
   "http://purl.org/dc/terms/description" : [ {
-    "@value" : "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed. Rather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible -- extracting only the relevant term subsets -- and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology."
+    "@value" : "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.\n\nRather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology."
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@value" : "https://creativecommons.org/licenses/by/4.0/"
