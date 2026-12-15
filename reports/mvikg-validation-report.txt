@@ -18,6 +18,8 @@ WARN	missing_definition	UO:0000063	IAO:0000115
 WARN	missing_definition	UO:0000064	IAO:0000115
 WARN	missing_definition	UO:0000065	IAO:0000115
 WARN	missing_definition	UO:0000176	IAO:0000115
+WARN	missing_definition	UO:0000186	IAO:0000115
+WARN	missing_definition	UO:0000187	IAO:0000115
 WARN	missing_definition	UO:0000221	IAO:0000115
 WARN	missing_definition	UO:0000222	IAO:0000115
 WARN	missing_definition	dc:bibliographicCitation	IAO:0000115
@@ -97,8 +99,6 @@ WARN	missing_definition	https://w3id.org/mvikg#DevelopmentalStage	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#alt	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#comparedTo	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#effect	IAO:0000115
-WARN	missing_definition	https://w3id.org/mvikg#frequencyUnit	IAO:0000115
-WARN	missing_definition	https://w3id.org/mvikg#frequencyValue	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#has_biome_term	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#has_biome_text	IAO:0000115
 WARN	missing_definition	https://w3id.org/mvikg#has_developmental_stage	IAO:0000115

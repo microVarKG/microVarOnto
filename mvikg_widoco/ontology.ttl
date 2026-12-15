@@ -751,18 +751,6 @@ xsd:string rdf:type rdfs:Datatype .
 <https://w3id.org/linkml/mixins> rdf:type owl:ObjectProperty .
 
 
-###  https://w3id.org/mvikg#frequencyUnit
-:frequencyUnit rdf:type owl:ObjectProperty ;
-               rdfs:domain <https://w3id.org/biolink/vocab/SequenceVariant> ;
-               rdfs:range [ rdf:type owl:Class ;
-                            owl:oneOf ( <http://purl.obolibrary.org/obo/UO_0000186>
-                                        <http://purl.obolibrary.org/obo/UO_0000187>
-                                      )
-                          ] ;
-               rdfs:label "frequency unit" ;
-               <http://www.w3.org/2004/02/skos/core#definition> "The unit — percent or unitless — in which a sequence variant's mvikg:frequencyValue is expressed." .
-
-
 ###  https://w3id.org/mvikg#has_biome_term
 :has_biome_term rdf:type owl:ObjectProperty ;
                 rdfs:domain [ rdf:type owl:Class ;
@@ -784,7 +772,7 @@ xsd:string rdf:type rdfs:Datatype .
                          rdfs:label "has developmental stage" ;
                          <http://www.w3.org/2004/02/skos/core#definition> "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from." ;
                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mvikg/linkml> ;
-                         <http://www.w3.org/2004/02/skos/core#note> "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit)." .
+                         <http://www.w3.org/2004/02/skos/core#note> "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared." .
 
 
 #################################################################
@@ -937,16 +925,6 @@ xsd:string rdf:type rdfs:Datatype .
         <http://www.w3.org/2004/02/skos/core#definition> "A free-text description of the functional effect of a sequence variant, as reported in the source." ;
         <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mvikg/linkml> ;
         <http://www.w3.org/2004/02/skos/core#note> "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
-
-
-###  https://w3id.org/mvikg#frequencyValue
-:frequencyValue rdf:type owl:DatatypeProperty ;
-                rdfs:domain <https://w3id.org/biolink/vocab/SequenceVariant> ;
-                rdfs:range xsd:decimal ;
-                rdfs:label "frequency value" ;
-                <http://www.w3.org/2004/02/skos/core#definition> "The numeric frequency value of a sequence variant or allele within a population; interpreted together with mvikg:frequencyUnit." ;
-                <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mvikg/linkml> ;
-                <http://www.w3.org/2004/02/skos/core#note> "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
 
 
 ###  https://w3id.org/mvikg#has_biome_text
@@ -2281,12 +2259,17 @@ xsd:string rdf:type rdfs:Datatype .
 
 ###  http://purl.obolibrary.org/obo/UO_0000186
 <http://purl.obolibrary.org/obo/UO_0000186> rdf:type owl:Class ;
-                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> .
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            rdfs:comment "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."@en ;
+                                            rdfs:label "dimensionless unit"@en .
 
 
 ###  http://purl.obolibrary.org/obo/UO_0000187
 <http://purl.obolibrary.org/obo/UO_0000187> rdf:type owl:Class ;
-                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000186> .
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000186> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "%" ;
+                                            rdfs:comment "A dimensionless ratio unit which denotes numbers as fractions of 100."@en ;
+                                            rdfs:label "percent"@en .
 
 
 ###  http://purl.obolibrary.org/obo/UO_0000221
@@ -3053,14 +3036,6 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                              <http://www.w3.org/2004/02/skos/core#definition> "A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion."@en .
 
 
-###  http://purl.obolibrary.org/obo/UO_0000186
-<http://purl.obolibrary.org/obo/UO_0000186> rdf:type owl:NamedIndividual .
-
-
-###  http://purl.obolibrary.org/obo/UO_0000187
-<http://purl.obolibrary.org/obo/UO_0000187> rdf:type owl:NamedIndividual .
-
-
 ###  https://w3id.org/mvikg/linkml
 <https://w3id.org/mvikg/linkml> rdf:type owl:NamedIndividual ,
                                          <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
@@ -3074,15 +3049,6 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
 
 <http://purl.obolibrary.org/obo/UO_0000000> rdfs:comment "A unit of measurement is a standardized quantity of a physical quality."@en ;
                                             rdfs:label "unit"@en .
-
-
-<http://purl.obolibrary.org/obo/UO_0000186> rdfs:comment "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."@en ;
-                                            rdfs:label "dimensionless unit"@en .
-
-
-<http://purl.obolibrary.org/obo/UO_0000187> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "%" ;
-                                            rdfs:comment "A dimensionless ratio unit which denotes numbers as fractions of 100."@en ;
-                                            rdfs:label "percent"@en .
 
 
 rdfs:comment rdfs:comment "A description of the subject resource." ;
