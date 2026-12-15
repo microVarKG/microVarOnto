@@ -362,55 +362,54 @@
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ]
 }, {
   "@id" : "_:genid126",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/biolink/vocab/has_attribute_type"
   } ]
 }, {
   "@id" : "_:genid127",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+    "@id" : "https://w3id.org/biolink/vocab/NamedThing"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/type"
+    "@id" : "https://w3id.org/biolink/vocab/has_qualitative_value"
   } ]
 }, {
   "@id" : "_:genid128",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/QuantityValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/has_quantitative_value"
+  } ]
+}, {
+  "@id" : "_:genid129",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/biolink/vocab/has_attribute_type"
   } ]
 }, {
-  "@id" : "_:genid129",
+  "@id" : "_:genid130",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
-  } ]
-}, {
-  "@id" : "_:genid130",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/published_in"
+    "@id" : "https://w3id.org/biolink/vocab/has_attribute_type"
   } ]
 }, {
   "@id" : "_:genid131",
@@ -420,7 +419,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/published_in"
+    "@id" : "https://w3id.org/biolink/vocab/has_qualitative_value"
   } ]
 }, {
   "@id" : "_:genid132",
@@ -429,64 +428,10 @@
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct"
+    "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
   } ]
 }, {
   "@id" : "_:genid133",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide"
-  } ]
-}, {
-  "@id" : "_:genid134",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment"
-  } ]
-}, {
-  "@id" : "_:genid135",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
-  } ]
-}, {
-  "@id" : "_:genid136",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
-  "@id" : "_:genid137",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#anyURI"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/category"
-  } ]
-}, {
-  "@id" : "_:genid138",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/description"
-  } ]
-}, {
-  "@id" : "_:genid139",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -495,17 +440,7 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
-  "@id" : "_:genid14",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
-    "@list" : [ {
-      "@id" : "http://qudt.org/vocab/unit/PERCENT"
-    }, {
-      "@id" : "http://qudt.org/vocab/unit/UNITLESS"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid140",
+  "@id" : "_:genid134",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -514,7 +449,7 @@
     "@id" : "https://w3id.org/biolink/vocab/type"
   } ]
 }, {
-  "@id" : "_:genid141",
+  "@id" : "_:genid135",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -524,7 +459,147 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
+  "@id" : "_:genid136",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid137",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/published_in"
+  } ]
+}, {
+  "@id" : "_:genid138",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/published_in"
+  } ]
+}, {
+  "@id" : "_:genid139",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct"
+  } ]
+}, {
+  "@id" : "_:genid14",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@id" : "http://purl.obolibrary.org/obo/UO_0000186"
+    }, {
+      "@id" : "http://purl.obolibrary.org/obo/UO_0000187"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid140",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide"
+  } ]
+}, {
+  "@id" : "_:genid141",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment"
+  } ]
+}, {
   "@id" : "_:genid142",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
+  } ]
+}, {
+  "@id" : "_:genid143",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
+  } ]
+}, {
+  "@id" : "_:genid144",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Attribute"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/has_attribute"
+  } ]
+}, {
+  "@id" : "_:genid145",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#anyURI"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/category"
+  } ]
+}, {
+  "@id" : "_:genid146",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/description"
+  } ]
+}, {
+  "@id" : "_:genid147",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid148",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/type"
+  } ]
+}, {
+  "@id" : "_:genid149",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid150",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -534,7 +609,7 @@
     "@id" : "https://w3id.org/biolink/vocab/description"
   } ]
 }, {
-  "@id" : "_:genid143",
+  "@id" : "_:genid151",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -544,7 +619,7 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
-  "@id" : "_:genid144",
+  "@id" : "_:genid152",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -553,7 +628,7 @@
     "@id" : "https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct"
   } ]
 }, {
-  "@id" : "_:genid145",
+  "@id" : "_:genid153",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -562,86 +637,13 @@
     "@id" : "https://w3id.org/biolink/vocab/GeneOrGeneProduct"
   } ]
 }, {
-  "@id" : "_:genid146",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/GenomicEntity"
-  } ]
-}, {
-  "@id" : "_:genid147",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
-  "@id" : "_:genid148",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
-  } ]
-}, {
-  "@id" : "_:genid149",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
-  "@id" : "_:genid150",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/category"
-  } ]
-}, {
-  "@id" : "_:genid151",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/category"
-  } ]
-}, {
-  "@id" : "_:genid152",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/GenomicEntity"
-  } ]
-}, {
-  "@id" : "_:genid153",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
   "@id" : "_:genid154",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
+    "@id" : "https://w3id.org/biolink/vocab/GenomicEntity"
   } ]
 }, {
   "@id" : "_:genid155",
@@ -650,35 +652,34 @@
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ]
 }, {
   "@id" : "_:genid156",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
   } ]
 }, {
   "@id" : "_:genid157",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/publication_type"
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ]
 }, {
   "@id" : "_:genid158",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/biolink/vocab/category"
   } ]
 }, {
   "@id" : "_:genid159",
@@ -688,20 +689,10 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/publication_type"
+    "@id" : "https://w3id.org/biolink/vocab/category"
   } ]
 }, {
   "@id" : "_:genid160",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
-  } ]
-}, {
-  "@id" : "_:genid161",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -710,7 +701,7 @@
     "@id" : "https://w3id.org/biolink/vocab/GenomicEntity"
   } ]
 }, {
-  "@id" : "_:genid162",
+  "@id" : "_:genid161",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -719,13 +710,22 @@
     "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ]
 }, {
-  "@id" : "_:genid163",
+  "@id" : "_:genid162",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
+  } ]
+}, {
+  "@id" : "_:genid163",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
   } ]
 }, {
   "@id" : "_:genid164",
@@ -739,17 +739,16 @@
 }, {
   "@id" : "_:genid165",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/biolink/vocab/publication_type"
   } ]
 }, {
   "@id" : "_:genid166",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
@@ -759,30 +758,31 @@
 }, {
   "@id" : "_:genid167",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
-  } ]
-}, {
-  "@id" : "_:genid168",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/type"
-  } ]
-}, {
-  "@id" : "_:genid169",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/publication_type"
+  } ]
+}, {
+  "@id" : "_:genid168",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid169",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/has_unit"
   } ]
 }, {
   "@id" : "_:genid17",
@@ -802,14 +802,39 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/id"
+    "@id" : "https://w3id.org/biolink/vocab/has_unit"
   } ]
 }, {
   "@id" : "_:genid171",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid172"
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#double"
   } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/has_numeric_value"
+  } ]
+}, {
+  "@id" : "_:genid172",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/has_numeric_value"
+  } ]
+}, {
+  "@id" : "_:genid173",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/GenomicEntity"
+  } ]
+}, {
+  "@id" : "_:genid174",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
   } ],
@@ -817,7 +842,16 @@
     "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
   } ]
 }, {
-  "@id" : "_:genid172",
+  "@id" : "_:genid175",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/PhysicalEssence"
+  } ]
+}, {
+  "@id" : "_:genid176",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
@@ -826,19 +860,7 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
-  "@id" : "_:genid173",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid174"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
-  "@id" : "_:genid174",
+  "@id" : "_:genid177",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -848,19 +870,7 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
-  "@id" : "_:genid175",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid176"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/linkml/mixins"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
-  } ]
-}, {
-  "@id" : "_:genid176",
+  "@id" : "_:genid178",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -870,10 +880,131 @@
     "@id" : "https://w3id.org/biolink/vocab/id"
   } ]
 }, {
-  "@id" : "_:genid177",
+  "@id" : "_:genid179",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid180",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/type"
+  } ]
+}, {
+  "@id" : "_:genid181",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid182",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid183",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#anyURI"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/category"
+  } ]
+}, {
+  "@id" : "_:genid184",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/type"
+  } ]
+}, {
+  "@id" : "_:genid185",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid178"
+    "@id" : "_:genid186"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
+  } ]
+}, {
+  "@id" : "_:genid186",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid187",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid188"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
+  } ]
+}, {
+  "@id" : "_:genid188",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid189",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid190"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/linkml/mixins"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
+  } ]
+}, {
+  "@id" : "_:genid190",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/id"
+  } ]
+}, {
+  "@id" : "_:genid191",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid192"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -882,7 +1013,7 @@
     "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
   } ]
 }, {
-  "@id" : "_:genid178",
+  "@id" : "_:genid192",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "https://w3id.org/biolink/vocab/OrganismTaxon"
@@ -891,10 +1022,10 @@
     "@id" : "https://w3id.org/biolink/vocab/in_taxon"
   } ]
 }, {
-  "@id" : "_:genid179",
+  "@id" : "_:genid193",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid180"
+    "@id" : "_:genid194"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/linkml/mixins"
@@ -903,7 +1034,7 @@
     "@id" : "https://w3id.org/biolink/vocab/ThingWithTaxon"
   } ]
 }, {
-  "@id" : "_:genid180",
+  "@id" : "_:genid194",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -3365,6 +3496,252 @@
     "@id" : "http://purl.obolibrary.org/obo/SO_0001411"
   } ]
 }, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000000",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype", "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A unit of measurement is a standardized quantity of a physical quality."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "unit"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000010",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "s"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A time unit which is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "second"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000016",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "millimetre"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A length unit which is equal to one thousandth of a meter or 10^[-3] m."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "millimeter"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000018",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "nanometre"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A length unit which is equal to one thousandth of one millionth of a meter or 10^[-9] m."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "nanometer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000027",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "C"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A temperature unit which is equal to one kelvin degree, but set with a null point at 273.15K."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "degree Celsius"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000031",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "min"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A time unit which is equal to 60 seconds."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "minute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000032",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "h"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A time unit which is equal to 3600 seconds or 60 minutes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "hour"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000063",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "mM"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "millimolar"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000064",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "uM"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "micromolar"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000065",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "nM"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A unit of molarity which is equal to one thousandth of one millionth of a molar or 10^[-9] M."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "nanomolar"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000176",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "mg/ml"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A mass unit density which is equal to mass of an object in milligrams divided by the volume of the object in milliliters."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "milligram per milliliter"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000186",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "dimensionless unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000187",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "%"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A dimensionless ratio unit which denotes numbers as fractions of 100."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "percent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000186"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000221",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "Da"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An independently-of-the-base-SI-units-defined mass unit which is equal to one twelfth of the mass of an unbound atom of carbon-12."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "dalton"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ]
+}, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000222",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "kDa"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A mass unit which is equal to one thousand daltons."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "kilodalton"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000221"
+  } ]
+}, {
   "@id" : "http://purl.org/dc/elements/1.1/description",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -3457,43 +3834,6 @@
 }, {
   "@id" : "http://purl.org/vocab/vann/preferredNamespaceUri",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
-}, {
-  "@id" : "http://qudt.org/schema/qudt/Unit",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Unit"
-  } ]
-}, {
-  "@id" : "http://qudt.org/schema/qudt/symbol",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
-}, {
-  "@id" : "http://qudt.org/vocab/unit/PERCENT",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://qudt.org/schema/qudt/symbol" : [ {
-    "@value" : "%"
-  } ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://qudt.org/schema/qudt/Unit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Percent"
-  } ]
-}, {
-  "@id" : "http://qudt.org/vocab/unit/UNITLESS",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://qudt.org/schema/qudt/Unit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Unitless"
-  } ]
 }, {
   "@id" : "http://schema.org/domainIncludes",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
@@ -3904,6 +4244,38 @@
     "@id" : "https://w3id.org/biolink/biolink-model"
   } ]
 }, {
+  "@id" : "https://w3id.org/biolink/vocab/Attribute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "attribute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/NamedThing"
+  }, {
+    "@id" : "_:genid125"
+  }, {
+    "@id" : "_:genid126"
+  }, {
+    "@id" : "_:genid127"
+  }, {
+    "@id" : "_:genid128"
+  }, {
+    "@id" : "_:genid129"
+  }, {
+    "@id" : "_:genid130"
+  }, {
+    "@id" : "_:genid131"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "A property or characteristic of an entity. For example, an apple may have properties such as color, shape, age, crispiness. An environmental sample may have attributes such as depth, lat, long, material."
+  } ],
+  "http://www.w3.org/2004/02/skos/core#exactMatch" : [ {
+    "@id" : "http://semanticscience.org/resource/SIO_000614"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ]
+}, {
   "@id" : "https://w3id.org/biolink/vocab/BiologicalEntity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -3912,7 +4284,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/NamedThing"
   }, {
-    "@id" : "_:genid125"
+    "@id" : "_:genid132"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "bioentity"
@@ -3938,13 +4310,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/Publication"
   }, {
-    "@id" : "_:genid126"
+    "@id" : "_:genid133"
   }, {
-    "@id" : "_:genid127"
+    "@id" : "_:genid134"
   }, {
-    "@id" : "_:genid128"
+    "@id" : "_:genid135"
   }, {
-    "@id" : "_:genid129"
+    "@id" : "_:genid136"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "This class may rarely be instantiated except if use cases of a given knowledge graph support its utility."
@@ -3961,9 +4333,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/Publication"
   }, {
-    "@id" : "_:genid130"
+    "@id" : "_:genid137"
   }, {
-    "@id" : "_:genid131"
+    "@id" : "_:genid138"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/biolink/biolink-model"
@@ -3977,13 +4349,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/NamedThing"
   }, {
-    "@id" : "_:genid132"
+    "@id" : "_:genid139"
   }, {
-    "@id" : "_:genid133"
+    "@id" : "_:genid140"
   }, {
-    "@id" : "_:genid134"
+    "@id" : "_:genid141"
   }, {
-    "@id" : "_:genid135"
+    "@id" : "_:genid142"
   } ],
   "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
     "@id" : "http://purl.bioontology.org/ontology/STY/T167"
@@ -4061,7 +4433,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/BiologicalEntity"
   }, {
-    "@id" : "_:genid136"
+    "@id" : "_:genid143"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "phenome"
@@ -4102,19 +4474,21 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/linkml/ClassDefinition"
   }, {
-    "@id" : "_:genid137"
+    "@id" : "_:genid144"
   }, {
-    "@id" : "_:genid138"
+    "@id" : "_:genid145"
   }, {
-    "@id" : "_:genid139"
+    "@id" : "_:genid146"
   }, {
-    "@id" : "_:genid140"
+    "@id" : "_:genid147"
   }, {
-    "@id" : "_:genid141"
+    "@id" : "_:genid148"
   }, {
-    "@id" : "_:genid142"
+    "@id" : "_:genid149"
   }, {
-    "@id" : "_:genid143"
+    "@id" : "_:genid150"
+  }, {
+    "@id" : "_:genid151"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "Root Biolink Model class for all things and informational relationships, real or imagined."
@@ -4134,15 +4508,15 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/BiologicalEntity"
   }, {
-    "@id" : "_:genid144"
+    "@id" : "_:genid152"
   }, {
-    "@id" : "_:genid145"
+    "@id" : "_:genid153"
   }, {
-    "@id" : "_:genid146"
+    "@id" : "_:genid154"
   }, {
-    "@id" : "_:genid147"
+    "@id" : "_:genid155"
   }, {
-    "@id" : "_:genid148"
+    "@id" : "_:genid156"
   } ],
   "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
     "@id" : "http://purl.obolibrary.org/obo/NCIT_C45822"
@@ -4274,7 +4648,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/ChemicalEntity"
   }, {
-    "@id" : "_:genid149"
+    "@id" : "_:genid157"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "A molecular entity is a chemical entity composed of individual or covalently bonded atoms."
@@ -4300,9 +4674,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/Entity"
   }, {
-    "@id" : "_:genid150"
+    "@id" : "_:genid158"
   }, {
-    "@id" : "_:genid151"
+    "@id" : "_:genid159"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "a databased entity or concept/class"
@@ -4330,13 +4704,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/MolecularEntity"
   }, {
-    "@id" : "_:genid152"
+    "@id" : "_:genid160"
   }, {
-    "@id" : "_:genid153"
+    "@id" : "_:genid161"
   }, {
-    "@id" : "_:genid154"
+    "@id" : "_:genid162"
   }, {
-    "@id" : "_:genid155"
+    "@id" : "_:genid163"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "genomic entity"
@@ -4575,15 +4949,15 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/InformationContentEntity"
   }, {
-    "@id" : "_:genid156"
+    "@id" : "_:genid164"
   }, {
-    "@id" : "_:genid157"
+    "@id" : "_:genid165"
   }, {
-    "@id" : "_:genid158"
+    "@id" : "_:genid166"
   }, {
-    "@id" : "_:genid159"
+    "@id" : "_:genid167"
   }, {
-    "@id" : "_:genid160"
+    "@id" : "_:genid168"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "Any ‘published’ piece of information. Publications are considered broadly to include any document or document part made available in print or on the web - which may include scientific journal issues, individual articles, and books - as well as things like pre-prints, white papers, patents, drug labels, web pages, protocol documents,  and even a part of a publication if of significant knowledge scope (e.g. a figure, figure legend, or section highlighted by NLP)."
@@ -4600,6 +4974,29 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000013"
   } ]
 }, {
+  "@id" : "https://w3id.org/biolink/vocab/QuantityValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "quantity value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/linkml/ClassDefinition"
+  }, {
+    "@id" : "_:genid169"
+  }, {
+    "@id" : "_:genid170"
+  }, {
+    "@id" : "_:genid171"
+  }, {
+    "@id" : "_:genid172"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ]
+}, {
   "@id" : "https://w3id.org/biolink/vocab/SequenceVariant",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -4611,17 +5008,17 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/BiologicalEntity"
   }, {
-    "@id" : "_:genid161"
+    "@id" : "_:genid173"
   }, {
-    "@id" : "_:genid162"
+    "@id" : "_:genid174"
   }, {
-    "@id" : "_:genid163"
+    "@id" : "_:genid175"
   }, {
-    "@id" : "_:genid164"
+    "@id" : "_:genid176"
   }, {
-    "@id" : "_:genid165"
+    "@id" : "_:genid177"
   }, {
-    "@id" : "_:genid166"
+    "@id" : "_:genid178"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "allele"
@@ -4658,13 +5055,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/biolink/vocab/Publication"
   }, {
-    "@id" : "_:genid167"
+    "@id" : "_:genid179"
   }, {
-    "@id" : "_:genid168"
+    "@id" : "_:genid180"
   }, {
-    "@id" : "_:genid169"
+    "@id" : "_:genid181"
   }, {
-    "@id" : "_:genid170"
+    "@id" : "_:genid182"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "journal"
@@ -4686,6 +5083,22 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "A mixin that can be used on any entity that can be taxonomically classified. This includes individual organisms; genes, their products and other molecular entities; body parts; biological processes"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ]
+}, {
+  "@id" : "https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "variant to phenotypic feature association"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Entity"
+  }, {
+    "@id" : "_:genid183"
+  }, {
+    "@id" : "_:genid184"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/biolink/biolink-model"
@@ -4822,6 +5235,200 @@
     "@id" : "https://w3id.org/biolink/biolink-model"
   } ]
 }, {
+  "@id" : "https://w3id.org/biolink/vocab/has_attribute",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Entity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has attribute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Attribute"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/OBI_0001927"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects any entity to an attribute"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#exactMatch" : [ {
+    "@id" : "http://semanticscience.org/resource/SIO_000008"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#narrowMatch" : [ {
+    "@id" : "http://identifiers.org/drugbank/category"
+  }, {
+    "@id" : "http://identifiers.org/umls/has_structural_class"
+  }, {
+    "@id" : "http://identifiers.org/umls/has_supported_concept_property"
+  }, {
+    "@id" : "http://identifiers.org/umls/has_supported_concept_relationship"
+  }, {
+    "@id" : "http://identifiers.org/umls/may_be_qualified_by"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_action_guidance"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_adjustment"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_aggregation_view"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_approach_guidance"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_divisor"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_exam"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_method"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_modality_subtype"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_object_guidance"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_scale"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_suffix"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_time_aspect"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_time_modifier"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_timing_of"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/INO_0000154"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_R88"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_eo_disease_has_property_or_attribute"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_data_element"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_administration_method"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_basic_dose_form"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_intended_site"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_release_characteristics"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_state_of_matter"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_transformation"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_is_qualified_by"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_qualifier_applies_to"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_role_has_domain"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/NCIT_role_has_range"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000053"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000086"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000087"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_access"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_clinical_course"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_count_of_base_of_active_ingredient"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_dose_form_administration_method"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_dose_form_release_characteristic"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_dose_form_transformation"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_finding_context"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_finding_informer"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_inherent_attribute"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_intent"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_interpretation"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_laterality"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_measurement_method"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_method"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_priority"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_procedure_context"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_process_duration"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_property"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_revision_status"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_scale_type"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_severity"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_specimen"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_state_of_matter"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_subject_relationship_context"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_surgical_approach"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_technique"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_temporal_context"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_time_aspect"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_units"
+  }, {
+    "@id" : "http://purl.org/oban/association_has_object_property"
+  }, {
+    "@id" : "http://purl.org/oban/association_has_subject_property"
+  }, {
+    "@id" : "http://www.ebi.ac.uk/ancestro/ancestro_0301"
+  }, {
+    "@id" : "http://www.ebi.ac.uk/ancestro/ancestro_0308"
+  }, {
+    "@id" : "http://www.ebi.ac.uk/efo/EFO_is_executed_in"
+  }, {
+    "@id" : "http://www.orpha.net/ORDO/Orphanet_C016"
+  }, {
+    "@id" : "http://www.orpha.net/ORDO/Orphanet_C017"
+  }, {
+    "@id" : "https://www.ama-assn.org/practice-management/cpt/has_possibly_included_panel_element"
+  } ]
+}, {
+  "@id" : "https://w3id.org/biolink/vocab/has_attribute_type",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Attribute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has attribute type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/OntologyClass"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects an attribute to a class that describes it"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#narrowMatch" : [ {
+    "@id" : "http://loinc.org/rdf/has_modality_type"
+  }, {
+    "@id" : "http://loinc.org/rdf/has_view_type"
+  } ]
+}, {
   "@id" : "https://w3id.org/biolink/vocab/has_evidence",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -4835,6 +5442,27 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@value" : "Connects a phenotypic feature assertion to the type of evidence (ECO) supporting it."
+  } ]
+}, {
+  "@id" : "https://w3id.org/biolink/vocab/has_numeric_value",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/QuantityValue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has numeric value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#double"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects a quantity value to a number"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#exactMatch" : [ {
+    "@id" : "http://qudt.org/1.1/schema/qudt#quantityValue"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
   } ]
 }, {
   "@id" : "https://w3id.org/biolink/vocab/has_phenotype",
@@ -4888,6 +5516,52 @@
     "@value" : "true"
   } ]
 }, {
+  "@id" : "https://w3id.org/biolink/vocab/has_qualitative_value",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Attribute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has qualitative value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/NamedThing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects an attribute to a value"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ]
+}, {
+  "@id" : "https://w3id.org/biolink/vocab/has_quantitative_value",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/Attribute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has quantitative value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/QuantityValue"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects an attribute to a value"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#exactMatch" : [ {
+    "@id" : "http://qudt.org/1.1/schema/qudt#quantityValue"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#narrowMatch" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_value"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_value"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_value"
+  } ]
+}, {
   "@id" : "https://w3id.org/biolink/vocab/has_sequence_variant",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -4907,6 +5581,45 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/biolink/biolink-model"
+  } ]
+}, {
+  "@id" : "https://w3id.org/biolink/vocab/has_unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/biolink/vocab/QuantityValue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/uo#is_unit_of"
+  }, {
+    "@id" : "http://www.ebi.ac.uk/efo/EFO_0001697"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@value" : "connects a quantity value to a unit"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#exactMatch" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000039"
+  }, {
+    "@id" : "http://qudt.org/1.1/schema/qudt#unit"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/biolink/biolink-model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#narrowMatch" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit"
+  }, {
+    "@id" : "http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation"
   } ]
 }, {
   "@id" : "https://w3id.org/biolink/vocab/id",
@@ -5505,7 +6218,7 @@
   "@id" : "https://w3id.org/mvikg",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/abstract" : [ {
-    "@value" : "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, QUDT, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions."
+    "@value" : "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions."
   } ],
   "http://purl.org/dc/terms/creator" : [ {
     "@value" : "MVIKG"

@@ -8,7 +8,7 @@
 
 <https://w3id.org/mvikg> rdf:type owl:Ontology ;
                           owl:versionIRI <https://w3id.org/mvikg/0.1.0> ;
-                          <http://purl.org/dc/terms/abstract> "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, QUDT, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." ;
+                          <http://purl.org/dc/terms/abstract> "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." ;
                           <http://purl.org/dc/terms/creator> "MVIKG" ;
                           <http://purl.org/dc/terms/description> """MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.
 
@@ -133,10 +133,6 @@ Rather than modeling this domain from scratch, MVIKG reuses established ontologi
 
 ###  http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
-
-
-###  http://qudt.org/schema/qudt/symbol
-<http://qudt.org/schema/qudt/symbol> rdf:type owl:AnnotationProperty .
 
 
 ###  http://schema.org/domainIncludes
@@ -271,6 +267,10 @@ Rather than modeling this domain from scratch, MVIKG reuses established ontologi
 #    Datatypes
 #################################################################
 
+###  http://purl.obolibrary.org/obo/UO_0000000
+<http://purl.obolibrary.org/obo/UO_0000000> rdf:type rdfs:Datatype .
+
+
 ###  http://www.w3.org/2001/XMLSchema#date
 xsd:date rdf:type rdfs:Datatype .
 
@@ -349,6 +349,101 @@ xsd:string rdf:type rdfs:Datatype .
                                        <http://www.w3.org/2004/02/skos/core#definition> "Relation from a Sample to the FeatureOfInterest that it is intended to be representative of."@en .
 
 
+###  https://w3id.org/biolink/vocab/has_attribute
+<https://w3id.org/biolink/vocab/has_attribute> rdf:type owl:ObjectProperty ;
+                                               rdfs:domain <https://w3id.org/biolink/vocab/Entity> ;
+                                               rdfs:range <https://w3id.org/biolink/vocab/Attribute> ;
+                                               rdfs:label "has attribute" ;
+                                               <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/OBI_0001927> ;
+                                               <http://www.w3.org/2004/02/skos/core#definition> "connects any entity to an attribute" ;
+                                               <http://www.w3.org/2004/02/skos/core#exactMatch> <http://semanticscience.org/resource/SIO_000008> ;
+                                               <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
+                                               <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/drugbank/category> ,
+                                                                                                 <http://identifiers.org/umls/has_structural_class> ,
+                                                                                                 <http://identifiers.org/umls/has_supported_concept_property> ,
+                                                                                                 <http://identifiers.org/umls/has_supported_concept_relationship> ,
+                                                                                                 <http://identifiers.org/umls/may_be_qualified_by> ,
+                                                                                                 <http://loinc.org/rdf/has_action_guidance> ,
+                                                                                                 <http://loinc.org/rdf/has_adjustment> ,
+                                                                                                 <http://loinc.org/rdf/has_aggregation_view> ,
+                                                                                                 <http://loinc.org/rdf/has_approach_guidance> ,
+                                                                                                 <http://loinc.org/rdf/has_divisor> ,
+                                                                                                 <http://loinc.org/rdf/has_exam> ,
+                                                                                                 <http://loinc.org/rdf/has_method> ,
+                                                                                                 <http://loinc.org/rdf/has_modality_subtype> ,
+                                                                                                 <http://loinc.org/rdf/has_object_guidance> ,
+                                                                                                 <http://loinc.org/rdf/has_scale> ,
+                                                                                                 <http://loinc.org/rdf/has_suffix> ,
+                                                                                                 <http://loinc.org/rdf/has_time_aspect> ,
+                                                                                                 <http://loinc.org/rdf/has_time_modifier> ,
+                                                                                                 <http://loinc.org/rdf/has_timing_of> ,
+                                                                                                 <http://purl.obolibrary.org/obo/INO_0000154> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_R88> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_eo_disease_has_property_or_attribute> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_data_element> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_administration_method> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_basic_dose_form> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_intended_site> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_release_characteristics> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_state_of_matter> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_transformation> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_is_qualified_by> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_qualifier_applies_to> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_role_has_domain> ,
+                                                                                                 <http://purl.obolibrary.org/obo/NCIT_role_has_range> ,
+                                                                                                 <http://purl.obolibrary.org/obo/RO_0000053> ,
+                                                                                                 <http://purl.obolibrary.org/obo/RO_0000086> ,
+                                                                                                 <http://purl.obolibrary.org/obo/RO_0000087> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_access> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_clinical_course> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_count_of_base_of_active_ingredient> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_administration_method> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_release_characteristic> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_transformation> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_finding_context> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_finding_informer> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_inherent_attribute> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_intent> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_interpretation> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_laterality> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_measurement_method> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_method> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_priority> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_procedure_context> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_process_duration> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_property> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_revision_status> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_scale_type> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_severity> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_specimen> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_state_of_matter> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_subject_relationship_context> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_surgical_approach> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_technique> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_temporal_context> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_time_aspect> ,
+                                                                                                 <http://purl.obolibrary.org/obo/SNOMED_has_units> ,
+                                                                                                 <http://purl.org/oban/association_has_object_property> ,
+                                                                                                 <http://purl.org/oban/association_has_subject_property> ,
+                                                                                                 <http://www.ebi.ac.uk/ancestro/ancestro_0301> ,
+                                                                                                 <http://www.ebi.ac.uk/ancestro/ancestro_0308> ,
+                                                                                                 <http://www.ebi.ac.uk/efo/EFO_is_executed_in> ,
+                                                                                                 <http://www.orpha.net/ORDO/Orphanet_C016> ,
+                                                                                                 <http://www.orpha.net/ORDO/Orphanet_C017> ,
+                                                                                                 <https://www.ama-assn.org/practice-management/cpt/has_possibly_included_panel_element> .
+
+
+###  https://w3id.org/biolink/vocab/has_attribute_type
+<https://w3id.org/biolink/vocab/has_attribute_type> rdf:type owl:ObjectProperty ;
+                                                    rdfs:domain <https://w3id.org/biolink/vocab/Attribute> ;
+                                                    rdfs:range <https://w3id.org/biolink/vocab/OntologyClass> ;
+                                                    rdfs:label "has attribute type" ;
+                                                    <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a class that describes it" ;
+                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
+                                                    <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_modality_type> ,
+                                                                                                      <http://loinc.org/rdf/has_view_type> .
+
+
 ###  https://w3id.org/biolink/vocab/has_evidence
 <https://w3id.org/biolink/vocab/has_evidence> rdf:type owl:ObjectProperty ;
                                               rdfs:domain <https://w3id.org/biolink/vocab/PhenotypicFeature> ;
@@ -388,6 +483,28 @@ xsd:string rdf:type rdfs:Datatype .
                                                <https://w3id.org/biolink/vocab/canonical_predicate> "true"^^xsd:boolean .
 
 
+###  https://w3id.org/biolink/vocab/has_qualitative_value
+<https://w3id.org/biolink/vocab/has_qualitative_value> rdf:type owl:ObjectProperty ;
+                                                       rdfs:domain <https://w3id.org/biolink/vocab/Attribute> ;
+                                                       rdfs:range <https://w3id.org/biolink/vocab/NamedThing> ;
+                                                       rdfs:label "has qualitative value" ;
+                                                       <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a value" ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
+###  https://w3id.org/biolink/vocab/has_quantitative_value
+<https://w3id.org/biolink/vocab/has_quantitative_value> rdf:type owl:ObjectProperty ;
+                                                        rdfs:domain <https://w3id.org/biolink/vocab/Attribute> ;
+                                                        rdfs:range <https://w3id.org/biolink/vocab/QuantityValue> ;
+                                                        rdfs:label "has quantitative value" ;
+                                                        <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a value" ;
+                                                        <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> ;
+                                                        <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
+                                                        <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_value> ,
+                                                                                                          <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_value> ,
+                                                                                                          <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_value> .
+
+
 ###  https://w3id.org/biolink/vocab/has_sequence_variant
 <https://w3id.org/biolink/vocab/has_sequence_variant> rdf:type owl:ObjectProperty ;
                                                       rdfs:subPropertyOf <https://w3id.org/biolink/vocab/related_to_at_instance_level> ;
@@ -396,6 +513,12 @@ xsd:string rdf:type rdfs:Datatype .
                                                       rdfs:range <https://w3id.org/biolink/vocab/SequenceVariant> ;
                                                       rdfs:label "has sequence variant" ;
                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
+###  https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> rdf:type owl:ObjectProperty ;
+                                          rdfs:domain <https://w3id.org/biolink/vocab/QuantityValue> ;
+                                          rdfs:range <http://purl.obolibrary.org/obo/UO_0000000> .
 
 
 ###  https://w3id.org/biolink/vocab/in_taxon
@@ -632,8 +755,8 @@ xsd:string rdf:type rdfs:Datatype .
 :frequencyUnit rdf:type owl:ObjectProperty ;
                rdfs:domain <https://w3id.org/biolink/vocab/SequenceVariant> ;
                rdfs:range [ rdf:type owl:Class ;
-                            owl:oneOf ( <http://qudt.org/vocab/unit/PERCENT>
-                                        <http://qudt.org/vocab/unit/UNITLESS>
+                            owl:oneOf ( <http://purl.obolibrary.org/obo/UO_0000186>
+                                        <http://purl.obolibrary.org/obo/UO_0000187>
                                       )
                           ] ;
                rdfs:label "frequency unit" ;
@@ -714,6 +837,20 @@ xsd:string rdf:type rdfs:Datatype .
                                                 <http://www.w3.org/2004/02/skos/core#definition> "The position at which the subject genomic entity ends on the chromosome or other entity to which it is located on." ;
                                                 <http://www.w3.org/2004/02/skos/core#exactMatch> <https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#end> ;
                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
+###  https://w3id.org/biolink/vocab/has_numeric_value
+<https://w3id.org/biolink/vocab/has_numeric_value> rdf:type owl:DatatypeProperty ;
+                                                   rdfs:domain <https://w3id.org/biolink/vocab/QuantityValue> ;
+                                                   rdfs:range xsd:double ;
+                                                   rdfs:label "has numeric value" ;
+                                                   <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a number" ;
+                                                   <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> ;
+                                                   <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
+###  https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> rdf:type owl:DatatypeProperty .
 
 
 ###  https://w3id.org/biolink/vocab/id
@@ -2058,10 +2195,114 @@ xsd:string rdf:type rdfs:Datatype .
  ] .
 
 
-###  http://qudt.org/schema/qudt/Unit
-<http://qudt.org/schema/qudt/Unit> rdf:type owl:Class ;
-                                   rdfs:comment "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind."@en ;
-                                   rdfs:label "Unit"@en .
+###  http://purl.obolibrary.org/obo/UO_0000000
+<http://purl.obolibrary.org/obo/UO_0000000> rdf:type owl:Class .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000010
+<http://purl.obolibrary.org/obo/UO_0000010> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "s" ;
+                                            rdfs:comment "A time unit which is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."@en ;
+                                            rdfs:label "second"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000016
+<http://purl.obolibrary.org/obo/UO_0000016> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "millimetre" ;
+                                            rdfs:comment "A length unit which is equal to one thousandth of a meter or 10^[-3] m."@en ;
+                                            rdfs:label "millimeter"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000018
+<http://purl.obolibrary.org/obo/UO_0000018> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nanometre" ;
+                                            rdfs:comment "A length unit which is equal to one thousandth of one millionth of a meter or 10^[-9] m."@en ;
+                                            rdfs:label "nanometer"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000027
+<http://purl.obolibrary.org/obo/UO_0000027> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "C" ;
+                                            rdfs:comment "A temperature unit which is equal to one kelvin degree, but set with a null point at 273.15K."@en ;
+                                            rdfs:label "degree Celsius"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000031
+<http://purl.obolibrary.org/obo/UO_0000031> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "min" ;
+                                            rdfs:comment "A time unit which is equal to 60 seconds."@en ;
+                                            rdfs:label "minute"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000032
+<http://purl.obolibrary.org/obo/UO_0000032> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "h" ;
+                                            rdfs:comment "A time unit which is equal to 3600 seconds or 60 minutes."@en ;
+                                            rdfs:label "hour"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000063
+<http://purl.obolibrary.org/obo/UO_0000063> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mM" ;
+                                            rdfs:comment "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M."@en ;
+                                            rdfs:label "millimolar"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000064
+<http://purl.obolibrary.org/obo/UO_0000064> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "uM" ;
+                                            rdfs:comment "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M."@en ;
+                                            rdfs:label "micromolar"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000065
+<http://purl.obolibrary.org/obo/UO_0000065> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nM" ;
+                                            rdfs:comment "A unit of molarity which is equal to one thousandth of one millionth of a molar or 10^[-9] M."@en ;
+                                            rdfs:label "nanomolar"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000176
+<http://purl.obolibrary.org/obo/UO_0000176> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mg/ml" ;
+                                            rdfs:comment "A mass unit density which is equal to mass of an object in milligrams divided by the volume of the object in milliliters."@en ;
+                                            rdfs:label "milligram per milliliter"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000186
+<http://purl.obolibrary.org/obo/UO_0000186> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000187
+<http://purl.obolibrary.org/obo/UO_0000187> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000186> .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000221
+<http://purl.obolibrary.org/obo/UO_0000221> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Da" ;
+                                            rdfs:comment "An independently-of-the-base-SI-units-defined mass unit which is equal to one twelfth of the mass of an unbound atom of carbon-12."@en ;
+                                            rdfs:label "dalton"@en .
+
+
+###  http://purl.obolibrary.org/obo/UO_0000222
+<http://purl.obolibrary.org/obo/UO_0000222> rdf:type owl:Class ;
+                                            rdfs:subClassOf <http://purl.obolibrary.org/obo/UO_0000221> ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "kDa" ;
+                                            rdfs:comment "A mass unit which is equal to one thousand daltons."@en ;
+                                            rdfs:label "kilodalton"@en .
 
 
 ###  http://www.w3.org/2004/02/skos/core#ConceptScheme
@@ -2142,6 +2383,43 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                          <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.org/spar/fabio/article> ,
                                                                                           <http://semanticscience.org/resource/SIO_000154> ;
                                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
+###  https://w3id.org/biolink/vocab/Attribute
+<https://w3id.org/biolink/vocab/Attribute> rdf:type owl:Class ;
+                                           rdfs:subClassOf <https://w3id.org/biolink/vocab/NamedThing> ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/linkml/mixins> ;
+                                                             owl:someValuesFrom <https://w3id.org/biolink/vocab/OntologyClass>
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_attribute_type> ;
+                                                             owl:allValuesFrom <https://w3id.org/biolink/vocab/OntologyClass>
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_qualitative_value> ;
+                                                             owl:allValuesFrom <https://w3id.org/biolink/vocab/NamedThing>
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_quantitative_value> ;
+                                                             owl:allValuesFrom <https://w3id.org/biolink/vocab/QuantityValue>
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_attribute_type> ;
+                                                             owl:minCardinality "1"^^xsd:nonNegativeInteger
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_attribute_type> ;
+                                                             owl:maxCardinality "1"^^xsd:nonNegativeInteger
+                                                           ] ,
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://w3id.org/biolink/vocab/has_qualitative_value> ;
+                                                             owl:maxCardinality "1"^^xsd:nonNegativeInteger
+                                                           ] ;
+                                           rdfs:label "attribute" ;
+                                           <http://www.w3.org/2004/02/skos/core#definition> "A property or characteristic of an entity. For example, an apple may have properties such as color, shape, age, crispiness. An environmental sample may have attributes such as depth, lat, long, material." ;
+                                           <http://www.w3.org/2004/02/skos/core#exactMatch> <http://semanticscience.org/resource/SIO_000614> ;
+                                           <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 
 
 ###  https://w3id.org/biolink/vocab/BiologicalEntity
@@ -2280,6 +2558,10 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
 ###  https://w3id.org/biolink/vocab/Entity
 <https://w3id.org/biolink/vocab/Entity> rdf:type owl:Class ;
                                         rdfs:subClassOf <https://w3id.org/linkml/ClassDefinition> ,
+                                                        [ rdf:type owl:Restriction ;
+                                                          owl:onProperty <https://w3id.org/biolink/vocab/has_attribute> ;
+                                                          owl:allValuesFrom <https://w3id.org/biolink/vocab/Attribute>
+                                                        ] ,
                                                         [ rdf:type owl:Restriction ;
                                                           owl:onProperty <https://w3id.org/biolink/vocab/category> ;
                                                           owl:allValuesFrom xsd:anyURI
@@ -2596,6 +2878,30 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                                                                                <http://purl.obolibrary.org/obo/IAO_0000013> .
 
 
+###  https://w3id.org/biolink/vocab/QuantityValue
+<https://w3id.org/biolink/vocab/QuantityValue> rdf:type owl:Class ;
+                                               rdfs:subClassOf <https://w3id.org/linkml/ClassDefinition> ,
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_unit> ;
+                                                                 owl:allValuesFrom <http://purl.obolibrary.org/obo/UO_0000000>
+                                                               ] ,
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_unit> ;
+                                                                 owl:maxCardinality "1"^^xsd:nonNegativeInteger
+                                                               ] ,
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_numeric_value> ;
+                                                                 owl:allValuesFrom xsd:double
+                                                               ] ,
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_numeric_value> ;
+                                                                 owl:maxCardinality "1"^^xsd:nonNegativeInteger
+                                                               ] ;
+                                               rdfs:label "quantity value" ;
+                                               <http://www.w3.org/2004/02/skos/core#definition> "A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value" ;
+                                               <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
 ###  https://w3id.org/biolink/vocab/SequenceVariant
 <https://w3id.org/biolink/vocab/SequenceVariant> rdf:type owl:Class ;
                                                  rdfs:subClassOf <https://w3id.org/biolink/vocab/BiologicalEntity> ,
@@ -2670,6 +2976,21 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 
 
+###  https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> rdf:type owl:Class ;
+                                                                       rdfs:subClassOf <https://w3id.org/biolink/vocab/Entity> ,
+                                                                                       [ rdf:type owl:Restriction ;
+                                                                                         owl:onProperty <https://w3id.org/biolink/vocab/category> ;
+                                                                                         owl:allValuesFrom xsd:anyURI
+                                                                                       ] ,
+                                                                                       [ rdf:type owl:Restriction ;
+                                                                                         owl:onProperty <https://w3id.org/biolink/vocab/type> ;
+                                                                                         owl:allValuesFrom xsd:string
+                                                                                       ] ;
+                                                                       rdfs:label "variant to phenotypic feature association" ;
+                                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+
+
 ###  https://w3id.org/biolink/vocab/WebPage
 <https://w3id.org/biolink/vocab/WebPage> rdf:type owl:Class ;
                                          rdfs:subClassOf <https://w3id.org/biolink/vocab/Publication> ;
@@ -2732,17 +3053,12 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                              <http://www.w3.org/2004/02/skos/core#definition> "A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion."@en .
 
 
-###  http://qudt.org/vocab/unit/PERCENT
-<http://qudt.org/vocab/unit/PERCENT> rdf:type owl:NamedIndividual ,
-                                              <http://qudt.org/schema/qudt/Unit> ;
-                                     <http://qudt.org/schema/qudt/symbol> "%" ;
-                                     rdfs:label "Percent"@en .
+###  http://purl.obolibrary.org/obo/UO_0000186
+<http://purl.obolibrary.org/obo/UO_0000186> rdf:type owl:NamedIndividual .
 
 
-###  http://qudt.org/vocab/unit/UNITLESS
-<http://qudt.org/vocab/unit/UNITLESS> rdf:type owl:NamedIndividual ,
-                                               <http://qudt.org/schema/qudt/Unit> ;
-                                      rdfs:label "Unitless"@en .
+###  http://purl.obolibrary.org/obo/UO_0000187
+<http://purl.obolibrary.org/obo/UO_0000187> rdf:type owl:NamedIndividual .
 
 
 ###  https://w3id.org/mvikg/linkml
@@ -2755,6 +3071,19 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
 #################################################################
 #    Annotations
 #################################################################
+
+<http://purl.obolibrary.org/obo/UO_0000000> rdfs:comment "A unit of measurement is a standardized quantity of a physical quality."@en ;
+                                            rdfs:label "unit"@en .
+
+
+<http://purl.obolibrary.org/obo/UO_0000186> rdfs:comment "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."@en ;
+                                            rdfs:label "dimensionless unit"@en .
+
+
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "%" ;
+                                            rdfs:comment "A dimensionless ratio unit which denotes numbers as fractions of 100."@en ;
+                                            rdfs:label "percent"@en .
+
 
 rdfs:comment rdfs:comment "A description of the subject resource." ;
              rdfs:isDefinedBy rdfs: ;
@@ -2769,6 +3098,20 @@ rdfs:label rdfs:comment "A human-readable name for the subject." ;
 rdfs:subClassOf rdfs:comment "The subject is a subclass of a class." ;
                 rdfs:isDefinedBy rdfs: ;
                 rdfs:label "subClassOf" .
+
+
+<https://w3id.org/biolink/vocab/has_unit> rdfs:label "has unit" ;
+                                          <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> ,
+                                                                                           <http://www.ebi.ac.uk/efo/EFO_0001697> ;
+                                          <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" ;
+                                          <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> ,
+                                                                                           <http://qudt.org/1.1/schema/qudt#unit> ;
+                                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
+                                          <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
 
 
 <https://w3id.org/biolink/vocab/published_in> rdfs:label "published in" ;
