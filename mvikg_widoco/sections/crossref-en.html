@@ -4,6 +4,7 @@ This section provides details for each class and property defined by MVIKG Ontol
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
   <li><a href="#https://w3id.org/biolink/vocab/Article" title="https://w3id.org/biolink/vocab/Article">article</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001411" title="http://purl.obolibrary.org/obo/SO_0001411">biological_region</a></li>
   <li><a href="#Biome" title="https://w3id.org/mvikg#Biome">Biome</a></li>
@@ -16,9 +17,12 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001580" title="http://purl.obolibrary.org/obo/SO_0001580">coding_sequence_variant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001968" title="http://purl.obolibrary.org/obo/SO_0001968">coding_transcript_variant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_1000005" title="http://purl.obolibrary.org/obo/SO_1000005">complex_substitution</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000221" title="http://purl.obolibrary.org/obo/UO_0000221">dalton</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000027" title="http://purl.obolibrary.org/obo/UO_0000027">degree Celsius</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0000159" title="http://purl.obolibrary.org/obo/SO_0000159">deletion</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_1000032" title="http://purl.obolibrary.org/obo/SO_1000032">delins</a></li>
   <li><a href="#DevelopmentalStage" title="https://w3id.org/mvikg#DevelopmentalStage">DevelopmentalStage</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000186" title="http://purl.obolibrary.org/obo/UO_0000186"> <span>dimensionless unit</span> </a></li>
   <li><a href="#https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature" title="https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature">disease or phenotypic feature</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/DrugLabel" title="https://w3id.org/biolink/vocab/DrugLabel">drug label</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_1000035" title="http://purl.obolibrary.org/obo/SO_1000035">duplication</a></li>
@@ -32,30 +36,42 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#https://w3id.org/biolink/vocab/GeneOrGeneProduct" title="https://w3id.org/biolink/vocab/GeneOrGeneProduct">gene or gene product</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001564" title="http://purl.obolibrary.org/obo/SO_0001564">gene_variant</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/GenomicEntity" title="https://w3id.org/biolink/vocab/GenomicEntity">genomic entity</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000032" title="http://purl.obolibrary.org/obo/UO_0000032">hour</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001822" title="http://purl.obolibrary.org/obo/SO_0001822">inframe_deletion</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001820" title="http://purl.obolibrary.org/obo/SO_0001820">inframe_indel</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001650" title="http://purl.obolibrary.org/obo/SO_0001650">inframe_variant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0000667" title="http://purl.obolibrary.org/obo/SO_0000667">insertion</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_1000036" title="http://purl.obolibrary.org/obo/SO_1000036">inversion</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000222" title="http://purl.obolibrary.org/obo/UO_0000222">kilodalton</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/MacromolecularMachineMixin" title="https://w3id.org/biolink/vocab/MacromolecularMachineMixin">macromolecular machine mixin</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000064" title="http://purl.obolibrary.org/obo/UO_0000064">micromolar</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000176" title="http://purl.obolibrary.org/obo/UO_0000176">milligram per milliliter</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000016" title="http://purl.obolibrary.org/obo/UO_0000016">millimeter</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000063" title="http://purl.obolibrary.org/obo/UO_0000063">millimolar</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000031" title="http://purl.obolibrary.org/obo/UO_0000031">minute</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001583" title="http://purl.obolibrary.org/obo/SO_0001583">missense_variant</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/MolecularEntity" title="https://w3id.org/biolink/vocab/MolecularEntity">molecular entity</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000018" title="http://purl.obolibrary.org/obo/UO_0000018">nanometer</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000065" title="http://purl.obolibrary.org/obo/UO_0000065">nanomolar</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001992" title="http://purl.obolibrary.org/obo/SO_0001992">nonsynonymous_variant</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/NucleicAcidEntity" title="https://w3id.org/biolink/vocab/NucleicAcidEntity">nucleic acid entity</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/OntologyClass" title="https://w3id.org/biolink/vocab/OntologyClass">ontology class</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/Patent" title="https://w3id.org/biolink/vocab/Patent">patent</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000187" title="http://purl.obolibrary.org/obo/UO_0000187"> <span>percent</span> </a></li>
   <li><a href="#https://w3id.org/biolink/vocab/PhenotypicFeature" title="https://w3id.org/biolink/vocab/PhenotypicFeature">phenotypic feature</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/PhysicalEssence" title="https://w3id.org/biolink/vocab/PhysicalEssence">physical essence</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent" title="https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent">physical essence or occurrent</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/PreprintPublication" title="https://w3id.org/biolink/vocab/PreprintPublication">preprint publication</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001818" title="http://purl.obolibrary.org/obo/SO_0001818">protein_altering_variant</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0000001" title="http://purl.obolibrary.org/obo/SO_0000001">region</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/Result" title="http://www.w3.org/ns/sosa/Result">Result</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/Sample" title="http://www.w3.org/ns/sosa/Sample">Sample</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/UO_0000010" title="http://purl.obolibrary.org/obo/UO_0000010">second</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/SequenceVariant" title="https://w3id.org/biolink/vocab/SequenceVariant">sequence variant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001059" title="http://purl.obolibrary.org/obo/SO_0001059">sequence_alteration</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0000400" title="http://purl.obolibrary.org/obo/SO_0000400">sequence_attribute</a></li>
@@ -70,7 +86,7 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#http://purl.obolibrary.org/obo/SO_1000002" title="http://purl.obolibrary.org/obo/SO_1000002">substitution</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/ThingWithTaxon" title="https://w3id.org/biolink/vocab/ThingWithTaxon">thing with taxon</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0001576" title="http://purl.obolibrary.org/obo/SO_0001576">transcript_variant</a></li>
-  <li><a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation" title="https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation">variant to phenotypic feature association</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/WebPage" title="https://w3id.org/biolink/vocab/WebPage">web page</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/SO_0000817" title="http://purl.obolibrary.org/obo/SO_0000817">wild_type</a></li>
  </ul>
@@ -86,6 +102,33 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dt>
    <dd>
     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/Attribute">
+  <h3>attribute<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/Attribute</p>
+  <div class="comment">
+   <span class="markdown">A property or characteristic of an entity. For example, an apple may have properties such as color, shape, age, crispiness. An environmental sample may have attributes such as depth, lat, long, material.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_attribute_type" title="https://w3id.org/biolink/vocab/has_attribute_type">has attribute type</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/has_qualitative_value" title="https://w3id.org/biolink/vocab/has_qualitative_value">has qualitative value</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/has_quantitative_value" title="https://w3id.org/biolink/vocab/has_quantitative_value">has quantitative value</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_attribute" title="https://w3id.org/biolink/vocab/has_attribute">has attribute</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -302,6 +345,42 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dd>
   </dl>
  </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000221">
+  <h3>dalton<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000221</p>
+  <div class="comment">
+   <span class="markdown">An independently-of-the-base-SI-units-defined mass unit which is equal to one twelfth of the mass of an unbound atom of carbon-12.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/UO_0000222" title="http://purl.obolibrary.org/obo/UO_0000222">kilodalton</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000027">
+  <h3>degree Celsius<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000027</p>
+  <div class="comment">
+   <span class="markdown">A temperature unit which is equal to one kelvin degree, but set with a null point at 273.15K.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000159">
   <h3>deletion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000159</p>
@@ -350,6 +429,30 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dt>
    <dd>
     <a href="#has_developmental_stage" title="https://w3id.org/mvikg#has_developmental_stage">has developmental stage</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000186">
+  <h3>dimensionless unit<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000186</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/UO_0000187" title="http://purl.obolibrary.org/obo/UO_0000187">percent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is also defined as
+   </dt>
+   <dd>
+    named individual
    </dd>
   </dl>
  </div>
@@ -424,13 +527,13 @@ This section provides details for each class and property defined by MVIKG Ontol
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation" title="https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation">variant to phenotypic feature association</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#https://w3id.org/biolink/vocab/category" title="https://w3id.org/biolink/vocab/category">category</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/type" title="https://w3id.org/biolink/vocab/type">type</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#https://w3id.org/biolink/vocab/category" title="https://w3id.org/biolink/vocab/category">category</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_attribute" title="https://w3id.org/biolink/vocab/has_attribute">has attribute</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/type" title="https://w3id.org/biolink/vocab/type">type</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
@@ -676,6 +779,21 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dd>
   </dl>
  </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000032">
+  <h3>hour<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000032</p>
+  <div class="comment">
+   <span class="markdown">A time unit which is equal to 3600 seconds or 60 minutes.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="https://w3id.org/biolink/vocab/InformationContentEntity">
   <h3>information content entity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/InformationContentEntity</p>
@@ -805,6 +923,21 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dd>
   </dl>
  </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000222">
+  <h3>kilodalton<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000222</p>
+  <div class="comment">
+   <span class="markdown">A mass unit which is equal to one thousand daltons.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/UO_0000221" title="http://purl.obolibrary.org/obo/UO_0000221">dalton</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="https://w3id.org/biolink/vocab/MacromolecularMachineMixin">
   <h3>macromolecular machine mixin<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/MacromolecularMachineMixin</p>
@@ -823,6 +956,81 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dt>
    <dd>
     <a href="#https://w3id.org/biolink/vocab/GeneOrGeneProduct" title="https://w3id.org/biolink/vocab/GeneOrGeneProduct">gene or gene product</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000064">
+  <h3>micromolar<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000064</p>
+  <div class="comment">
+   <span class="markdown">A unit of molarity which is equal to one millionth of a molar or 10^[-6] M.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000176">
+  <h3>milligram per milliliter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000176</p>
+  <div class="comment">
+   <span class="markdown">A mass unit density which is equal to mass of an object in milligrams divided by the volume of the object in milliliters.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000016">
+  <h3>millimeter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000016</p>
+  <div class="comment">
+   <span class="markdown">A length unit which is equal to one thousandth of a meter or 10^[-3] m.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000063">
+  <h3>millimolar<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000063</p>
+  <div class="comment">
+   <span class="markdown">A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000031">
+  <h3>minute<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000031</p>
+  <div class="comment">
+   <span class="markdown">A time unit which is equal to 60 seconds.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -882,7 +1090,7 @@ This section provides details for each class and property defined by MVIKG Ontol
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/ChemicalEntity" title="https://w3id.org/biolink/vocab/ChemicalEntity">chemical entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/BiologicalEntity" title="https://w3id.org/biolink/vocab/BiologicalEntity">biological entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/ChemicalEntity" title="https://w3id.org/biolink/vocab/ChemicalEntity">chemical entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/InformationContentEntity" title="https://w3id.org/biolink/vocab/InformationContentEntity">information content entity</a> <sup class="type-c" title="class">c</sup>, <a href="#https://w3id.org/biolink/vocab/OrganismTaxon" title="https://w3id.org/biolink/vocab/OrganismTaxon">organism taxon</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
@@ -894,7 +1102,37 @@ This section provides details for each class and property defined by MVIKG Ontol
     is in range of
    </dt>
    <dd>
-    <a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://w3id.org/biolink/vocab/has_qualitative_value" title="https://w3id.org/biolink/vocab/has_qualitative_value">has qualitative value</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/related_to" title="https://w3id.org/biolink/vocab/related_to">related to</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000018">
+  <h3>nanometer<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000018</p>
+  <div class="comment">
+   <span class="markdown">A length unit which is equal to one thousandth of one millionth of a meter or 10^[-9] m.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000065">
+  <h3>nanomolar<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000065</p>
+  <div class="comment">
+   <span class="markdown">A unit of molarity which is equal to one thousandth of one millionth of a molar or 10^[-9] M.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -950,6 +1188,12 @@ This section provides details for each class and property defined by MVIKG Ontol
    <dd>
     <a href="https://w3id.org/linkml/ClassDefinition#Mixin" target="_blank" title="https://w3id.org/linkml/ClassDefinition#Mixin">Mixin</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_attribute_type" title="https://w3id.org/biolink/vocab/has_attribute_type">has attribute type</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
   </dl>
  </div>
  <div class="entity" id="https://w3id.org/biolink/vocab/OrganismTaxon">
@@ -994,6 +1238,24 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dt>
    <dd>
     <a href="#https://w3id.org/biolink/vocab/Publication" title="https://w3id.org/biolink/vocab/Publication">publication</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000187">
+  <h3>percent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000187</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://purl.obolibrary.org/obo/UO_0000186" title="http://purl.obolibrary.org/obo/UO_0000186">dimensionless unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is also defined as
+   </dt>
+   <dd>
+    named individual
    </dd>
   </dl>
  </div>
@@ -1135,6 +1397,33 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dd>
   </dl>
  </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/QuantityValue">
+  <h3>quantity value<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/QuantityValue</p>
+  <div class="comment">
+   <span class="markdown">A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="https://w3id.org/linkml/ClassDefinition" target="_blank" title="https://w3id.org/linkml/ClassDefinition">Class Definition</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_numeric_value" title="https://w3id.org/biolink/vocab/has_numeric_value">has numeric value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit">has unit</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/biolink/vocab/has_quantitative_value" title="https://w3id.org/biolink/vocab/has_quantitative_value">has quantitative value</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="http://purl.obolibrary.org/obo/SO_0000001">
   <h3>region<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/SO_0000001</p>
@@ -1239,6 +1528,21 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dt>
    <dd>
     <a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/mentions" title="https://w3id.org/biolink/vocab/mentions">mentions</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://w3id.org/biolink/vocab/phenotype_of" title="https://w3id.org/biolink/vocab/phenotype_of">phenotype of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/UO_0000010">
+  <h3>second<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/UO_0000010</p>
+  <div class="comment">
+   <span class="markdown">A time unit which is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1560,18 +1864,15 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dd>
   </dl>
  </div>
- <div class="entity" id="http://qudt.org/schema/qudt/Unit">
-  <h3>Unit<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://qudt.org/schema/qudt/Unit</p>
-  <div class="comment">
-   <span class="markdown">A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind.</span>
-  </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation">
+  <h3>variant to phenotypic feature association<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation</p>
   <dl class="description">
    <dt>
-    has members
+    has super-classes
    </dt>
    <dd>
-    <a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1613,12 +1914,17 @@ This section provides details for each class and property defined by MVIKG Ontol
  <ul class="hlist">
   <li><a href="#http://www.w3.org/2004/02/skos/core#broader" title="http://www.w3.org/2004/02/skos/core#broader">broader term</a></li>
   <li><a href="#frequencyUnit" title="https://w3id.org/mvikg#frequencyUnit">frequency unit</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_attribute" title="https://w3id.org/biolink/vocab/has_attribute">has attribute</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_attribute_type" title="https://w3id.org/biolink/vocab/has_attribute_type">has attribute type</a></li>
   <li><a href="#has_developmental_stage" title="https://w3id.org/mvikg#has_developmental_stage">has developmental stage</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/has_evidence" title="https://w3id.org/biolink/vocab/has_evidence">has evidence</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/hasFeatureOfInterest" title="http://www.w3.org/ns/sosa/hasFeatureOfInterest">has feature of interest</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/has_phenotype" title="https://w3id.org/biolink/vocab/has_phenotype">has phenotype</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_qualitative_value" title="https://w3id.org/biolink/vocab/has_qualitative_value">has qualitative value</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_quantitative_value" title="https://w3id.org/biolink/vocab/has_quantitative_value">has quantitative value</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit"> <span>has unit</span> </a></li>
   <li><a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a></li>
@@ -1666,7 +1972,53 @@ This section provides details for each class and property defined by MVIKG Ontol
      has range
     </dt>
     <dd>
-     { <a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a> <sup class="type-ni" title="named individual">ni</sup> }
+     { <a href="#http://purl.obolibrary.org/obo/UO_0000186" title="http://purl.obolibrary.org/obo/UO_0000186">dimensionless unit</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#http://purl.obolibrary.org/obo/UO_0000187" title="http://purl.obolibrary.org/obo/UO_0000187">percent</a> <sup class="type-ni" title="named individual">ni</sup> }
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_attribute">
+  <h3>has attribute<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_attribute</p>
+  <div class="comment">
+   <span class="markdown">connects any entity to an attribute</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Entity" title="https://w3id.org/biolink/vocab/Entity">entity</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_attribute_type">
+  <h3>has attribute type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_attribute_type</p>
+  <div class="comment">
+   <span class="markdown">connects an attribute to a class that describes it</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/OntologyClass" title="https://w3id.org/biolink/vocab/OntologyClass">ontology class</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1823,6 +2175,52 @@ This section provides details for each class and property defined by MVIKG Ontol
    </dl>
   </div>
  </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_qualitative_value">
+  <h3>has qualitative value<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_qualitative_value</p>
+  <div class="comment">
+   <span class="markdown">connects an attribute to a value</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/NamedThing" title="https://w3id.org/biolink/vocab/NamedThing">named thing</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_quantitative_value">
+  <h3>has quantitative value<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_quantitative_value</p>
+  <div class="comment">
+   <span class="markdown">connects an attribute to a value</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/Attribute" title="https://w3id.org/biolink/vocab/Attribute">attribute</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="http://www.w3.org/ns/sosa/hasSample">
   <h3>has sample<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/ns/sosa/hasSample</p>
@@ -1898,6 +2296,32 @@ This section provides details for each class and property defined by MVIKG Ontol
     </dt>
     <dd>
      <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_unit">
+  <h3>has unit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_unit</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is also defined as
+    </dt>
+    <dd>
+     data property
     </dd>
    </dl>
   </div>
@@ -2358,6 +2782,7 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/end_coordinate" title="https://w3id.org/biolink/vocab/end_coordinate">end coordinate</a></li>
   <li><a href="#frequencyValue" title="https://w3id.org/mvikg#frequencyValue">frequency value</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_numeric_value" title="https://w3id.org/biolink/vocab/has_numeric_value">has numeric value</a></li>
   <li><a href="#has_biome_text" title="https://w3id.org/mvikg#has_biome_text">has_biome_text</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/publication_type" title="https://w3id.org/biolink/vocab/publication_type">publication type</a></li>
@@ -2550,6 +2975,29 @@ This section provides details for each class and property defined by MVIKG Ontol
     </dt>
     <dd>
      <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_numeric_value">
+  <h3>has numeric value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_numeric_value</p>
+  <div class="comment">
+   <span class="markdown">connects a quantity value to a number</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#double" target="_blank" title="http://www.w3.org/2001/XMLSchema#double">double</a>
     </dd>
    </dl>
   </div>
@@ -2790,8 +3238,6 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#http://purl.obolibrary.org/obo/ECO_0000305" title="http://purl.obolibrary.org/obo/ECO_0000305">curator inference used in manual assertion</a></li>
   <li><a href="#/linkml" title="https://w3id.org/mvikg/linkml">MVIKG LinkML-generated schema subset</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/ECO_0000035" title="http://purl.obolibrary.org/obo/ECO_0000035">no evidence data found</a></li>
-  <li><a href="#http://qudt.org/vocab/unit/PERCENT" title="http://qudt.org/vocab/unit/PERCENT">Percent</a></li>
-  <li><a href="#http://qudt.org/vocab/unit/UNITLESS" title="http://qudt.org/vocab/unit/UNITLESS">Unitless</a></li>
  </ul>
  <div class="entity" id="http://purl.obolibrary.org/obo/ECO_0000305">
   <h3>curator inference used in manual assertion<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
@@ -2821,36 +3267,6 @@ This section provides details for each class and property defined by MVIKG Ontol
   <div class="comment">
    <span class="markdown">A type of curator inference that results when research finds no evidence information in the scientific literature, at reference databases, or from other resources.</span>
   </div>
- </div>
- <div class="entity" id="http://qudt.org/vocab/unit/PERCENT">
-  <h3>Percent<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://qudt.org/vocab/unit/PERCENT</p>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="http://qudt.org/schema/qudt/symbol" target="_blank" title="http://qudt.org/schema/qudt/symbol">symbol</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"%"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="http://qudt.org/vocab/unit/UNITLESS">
-  <h3>Unitless<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://qudt.org/vocab/unit/UNITLESS</p>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#http://qudt.org/schema/qudt/Unit" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-  </dl>
  </div>
 </div><div id="legend">
 <h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>

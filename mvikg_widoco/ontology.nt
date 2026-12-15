@@ -1,6 +1,6 @@
 <https://w3id.org/mvikg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://w3id.org/mvikg> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/mvikg/0.1.0> .
-<https://w3id.org/mvikg> <http://purl.org/dc/terms/abstract> "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, QUDT, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." .
+<https://w3id.org/mvikg> <http://purl.org/dc/terms/abstract> "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/creator> "MVIKG" .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/description> "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.\n\nRather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology." .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" .
@@ -98,9 +98,6 @@
 #
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-#
-# http://qudt.org/schema/qudt/symbol
-<http://qudt.org/schema/qudt/symbol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 #
 # http://schema.org/domainIncludes
 <http://schema.org/domainIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -207,6 +204,9 @@
 # #################################################################
 #
 #
+# http://purl.obolibrary.org/obo/UO_0000000
+<http://purl.obolibrary.org/obo/UO_0000000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+#
 # http://www.w3.org/2001/XMLSchema#date
 <http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 #
@@ -282,6 +282,99 @@
 <http://www.w3.org/ns/sosa/isSampleOf> <http://www.w3.org/2000/01/rdf-schema#label> "is sample of"@en .
 <http://www.w3.org/ns/sosa/isSampleOf> <http://www.w3.org/2004/02/skos/core#definition> "Relation from a Sample to the FeatureOfInterest that it is intended to be representative of."@en .
 #
+# https://w3id.org/biolink/vocab/has_attribute
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/Entity> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/Attribute> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2000/01/rdf-schema#label> "has attribute" .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/OBI_0001927> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#definition> "connects any entity to an attribute" .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://semanticscience.org/resource/SIO_000008> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/drugbank/category> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/umls/has_structural_class> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/umls/has_supported_concept_property> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/umls/has_supported_concept_relationship> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://identifiers.org/umls/may_be_qualified_by> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_action_guidance> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_adjustment> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_aggregation_view> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_approach_guidance> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_divisor> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_exam> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_method> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_modality_subtype> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_object_guidance> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_scale> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_suffix> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_time_aspect> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_time_modifier> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_timing_of> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/INO_0000154> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_R88> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_eo_disease_has_property_or_attribute> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_data_element> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_administration_method> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_basic_dose_form> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_intended_site> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_release_characteristics> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_state_of_matter> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_has_pharmaceutical_transformation> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_is_qualified_by> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_qualifier_applies_to> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_role_has_domain> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/NCIT_role_has_range> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/RO_0000053> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/RO_0000086> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/RO_0000087> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_access> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_clinical_course> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_count_of_base_of_active_ingredient> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_administration_method> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_release_characteristic> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_dose_form_transformation> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_finding_context> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_finding_informer> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_inherent_attribute> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_intent> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_interpretation> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_laterality> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_measurement_method> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_method> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_priority> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_procedure_context> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_process_duration> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_property> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_revision_status> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_scale_type> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_severity> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_specimen> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_state_of_matter> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_subject_relationship_context> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_surgical_approach> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_technique> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_temporal_context> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_time_aspect> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_units> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.org/oban/association_has_object_property> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.org/oban/association_has_subject_property> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://www.ebi.ac.uk/ancestro/ancestro_0301> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://www.ebi.ac.uk/ancestro/ancestro_0308> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://www.ebi.ac.uk/efo/EFO_is_executed_in> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://www.orpha.net/ORDO/Orphanet_C016> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://www.orpha.net/ORDO/Orphanet_C017> .
+<https://w3id.org/biolink/vocab/has_attribute> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://www.ama-assn.org/practice-management/cpt/has_possibly_included_panel_element> .
+#
+# https://w3id.org/biolink/vocab/has_attribute_type
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/Attribute> .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/OntologyClass> .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2000/01/rdf-schema#label> "has attribute type" .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a class that describes it" .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_modality_type> .
+<https://w3id.org/biolink/vocab/has_attribute_type> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://loinc.org/rdf/has_view_type> .
+#
 # https://w3id.org/biolink/vocab/has_evidence
 <https://w3id.org/biolink/vocab/has_evidence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/biolink/vocab/has_evidence> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/PhenotypicFeature> .
@@ -331,6 +424,26 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://w3id.org/biolink/vocab/has_phenotype> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/doid#has_symptom> .
 <https://w3id.org/biolink/vocab/has_phenotype> <https://w3id.org/biolink/vocab/canonical_predicate> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 #
+# https://w3id.org/biolink/vocab/has_qualitative_value
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/Attribute> .
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/NamedThing> .
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/2000/01/rdf-schema#label> "has qualitative value" .
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a value" .
+<https://w3id.org/biolink/vocab/has_qualitative_value> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
+# https://w3id.org/biolink/vocab/has_quantitative_value
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/Attribute> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/QuantityValue> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2000/01/rdf-schema#label> "has quantitative value" .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#definition> "connects an attribute to a value" .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_value> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_value> .
+<https://w3id.org/biolink/vocab/has_quantitative_value> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_value> .
+#
 # https://w3id.org/biolink/vocab/has_sequence_variant
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/biolink/vocab/related_to_at_instance_level> .
@@ -339,6 +452,11 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/SequenceVariant> .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#label> "has sequence variant" .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
+# https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/UO_0000000> .
 #
 # https://w3id.org/biolink/vocab/in_taxon
 <https://w3id.org/biolink/vocab/in_taxon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -574,9 +692,9 @@ _:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 _:genid14 <http://www.w3.org/2002/07/owl#oneOf> _:genid16 .
 _:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://qudt.org/vocab/unit/UNITLESS> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/UO_0000187> .
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://qudt.org/vocab/unit/PERCENT> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://purl.obolibrary.org/obo/UO_0000186> .
 _:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/mvikg#frequencyUnit> <http://www.w3.org/2000/01/rdf-schema#label> "frequency unit" .
@@ -660,6 +778,18 @@ _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/biolink/vocab/end_coordinate> <http://www.w3.org/2004/02/skos/core#definition> "The position at which the subject genomic entity ends on the chromosome or other entity to which it is located on." .
 <https://w3id.org/biolink/vocab/end_coordinate> <http://www.w3.org/2004/02/skos/core#exactMatch> <https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#end> .
 <https://w3id.org/biolink/vocab/end_coordinate> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
+# https://w3id.org/biolink/vocab/has_numeric_value
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2000/01/rdf-schema#label> "has numeric value" .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a number" .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> .
+<https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
+# https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 #
 # https://w3id.org/biolink/vocab/id
 <https://w3id.org/biolink/vocab/id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -1776,10 +1906,100 @@ _:genid117 <http://www.w3.org/2002/07/owl#annotatedTarget> "inversion" .
 _:genid117 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "http://www.ncbi.nlm.nih.gov/dbvar/" .
 _:genid117 <http://www.geneontology.org/formats/oboInOwl#hasSynonymType> <http://purl.obolibrary.org/obo/so#dbvar> .
 #
-# http://qudt.org/schema/qudt/Unit
-<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities of the same kind."@en .
-<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/2000/01/rdf-schema#label> "Unit"@en .
+# http://purl.obolibrary.org/obo/UO_0000000
+<http://purl.obolibrary.org/obo/UO_0000000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+#
+# http://purl.obolibrary.org/obo/UO_0000010
+<http://purl.obolibrary.org/obo/UO_0000010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000010> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "s" .
+<http://purl.obolibrary.org/obo/UO_0000010> <http://www.w3.org/2000/01/rdf-schema#comment> "A time unit which is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."@en .
+<http://purl.obolibrary.org/obo/UO_0000010> <http://www.w3.org/2000/01/rdf-schema#label> "second"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000016
+<http://purl.obolibrary.org/obo/UO_0000016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000016> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000016> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "millimetre" .
+<http://purl.obolibrary.org/obo/UO_0000016> <http://www.w3.org/2000/01/rdf-schema#comment> "A length unit which is equal to one thousandth of a meter or 10^[-3] m."@en .
+<http://purl.obolibrary.org/obo/UO_0000016> <http://www.w3.org/2000/01/rdf-schema#label> "millimeter"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000018
+<http://purl.obolibrary.org/obo/UO_0000018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000018> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nanometre" .
+<http://purl.obolibrary.org/obo/UO_0000018> <http://www.w3.org/2000/01/rdf-schema#comment> "A length unit which is equal to one thousandth of one millionth of a meter or 10^[-9] m."@en .
+<http://purl.obolibrary.org/obo/UO_0000018> <http://www.w3.org/2000/01/rdf-schema#label> "nanometer"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000027
+<http://purl.obolibrary.org/obo/UO_0000027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000027> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000027> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "C" .
+<http://purl.obolibrary.org/obo/UO_0000027> <http://www.w3.org/2000/01/rdf-schema#comment> "A temperature unit which is equal to one kelvin degree, but set with a null point at 273.15K."@en .
+<http://purl.obolibrary.org/obo/UO_0000027> <http://www.w3.org/2000/01/rdf-schema#label> "degree Celsius"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000031
+<http://purl.obolibrary.org/obo/UO_0000031> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000031> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000031> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "min" .
+<http://purl.obolibrary.org/obo/UO_0000031> <http://www.w3.org/2000/01/rdf-schema#comment> "A time unit which is equal to 60 seconds."@en .
+<http://purl.obolibrary.org/obo/UO_0000031> <http://www.w3.org/2000/01/rdf-schema#label> "minute"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000032
+<http://purl.obolibrary.org/obo/UO_0000032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000032> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000032> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "h" .
+<http://purl.obolibrary.org/obo/UO_0000032> <http://www.w3.org/2000/01/rdf-schema#comment> "A time unit which is equal to 3600 seconds or 60 minutes."@en .
+<http://purl.obolibrary.org/obo/UO_0000032> <http://www.w3.org/2000/01/rdf-schema#label> "hour"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000063
+<http://purl.obolibrary.org/obo/UO_0000063> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000063> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000063> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mM" .
+<http://purl.obolibrary.org/obo/UO_0000063> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M."@en .
+<http://purl.obolibrary.org/obo/UO_0000063> <http://www.w3.org/2000/01/rdf-schema#label> "millimolar"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000064
+<http://purl.obolibrary.org/obo/UO_0000064> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000064> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000064> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "uM" .
+<http://purl.obolibrary.org/obo/UO_0000064> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M."@en .
+<http://purl.obolibrary.org/obo/UO_0000064> <http://www.w3.org/2000/01/rdf-schema#label> "micromolar"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000065
+<http://purl.obolibrary.org/obo/UO_0000065> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000065> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000065> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nM" .
+<http://purl.obolibrary.org/obo/UO_0000065> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of molarity which is equal to one thousandth of one millionth of a molar or 10^[-9] M."@en .
+<http://purl.obolibrary.org/obo/UO_0000065> <http://www.w3.org/2000/01/rdf-schema#label> "nanomolar"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000176
+<http://purl.obolibrary.org/obo/UO_0000176> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000176> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000176> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mg/ml" .
+<http://purl.obolibrary.org/obo/UO_0000176> <http://www.w3.org/2000/01/rdf-schema#comment> "A mass unit density which is equal to mass of an object in milligrams divided by the volume of the object in milliliters."@en .
+<http://purl.obolibrary.org/obo/UO_0000176> <http://www.w3.org/2000/01/rdf-schema#label> "milligram per milliliter"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000186
+<http://purl.obolibrary.org/obo/UO_0000186> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000186> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+#
+# http://purl.obolibrary.org/obo/UO_0000187
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000186> .
+#
+# http://purl.obolibrary.org/obo/UO_0000221
+<http://purl.obolibrary.org/obo/UO_0000221> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000221> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000000> .
+<http://purl.obolibrary.org/obo/UO_0000221> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Da" .
+<http://purl.obolibrary.org/obo/UO_0000221> <http://www.w3.org/2000/01/rdf-schema#comment> "An independently-of-the-base-SI-units-defined mass unit which is equal to one twelfth of the mass of an unbound atom of carbon-12."@en .
+<http://purl.obolibrary.org/obo/UO_0000221> <http://www.w3.org/2000/01/rdf-schema#label> "dalton"@en .
+#
+# http://purl.obolibrary.org/obo/UO_0000222
+<http://purl.obolibrary.org/obo/UO_0000222> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.obolibrary.org/obo/UO_0000222> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/UO_0000221> .
+<http://purl.obolibrary.org/obo/UO_0000222> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "kDa" .
+<http://purl.obolibrary.org/obo/UO_0000222> <http://www.w3.org/2000/01/rdf-schema#comment> "A mass unit which is equal to one thousand daltons."@en .
+<http://purl.obolibrary.org/obo/UO_0000222> <http://www.w3.org/2000/01/rdf-schema#label> "kilodalton"@en .
 #
 # http://www.w3.org/2004/02/skos/core#ConceptScheme
 <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -1854,13 +2074,49 @@ _:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/biolink/vocab/Article> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://semanticscience.org/resource/SIO_000154> .
 <https://w3id.org/biolink/vocab/Article> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 #
+# https://w3id.org/biolink/vocab/Attribute
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/NamedThing> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid125 .
+_:genid125 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid125 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid126 .
+_:genid126 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid126 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_attribute_type> .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid127 .
+_:genid127 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/NamedThing> .
+_:genid127 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_qualitative_value> .
+_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid128 .
+_:genid128 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/QuantityValue> .
+_:genid128 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_quantitative_value> .
+_:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid129 .
+_:genid129 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid129 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_attribute_type> .
+_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid130 .
+_:genid130 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid130 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_attribute_type> .
+_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid131 .
+_:genid131 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid131 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_qualitative_value> .
+_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2000/01/rdf-schema#label> "attribute" .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2004/02/skos/core#definition> "A property or characteristic of an entity. For example, an apple may have properties such as color, shape, age, crispiness. An environmental sample may have attributes such as depth, lat, long, material." .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://semanticscience.org/resource/SIO_000614> .
+<https://w3id.org/biolink/vocab/Attribute> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
 # https://w3id.org/biolink/vocab/BiologicalEntity
 <https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/NamedThing> .
-<https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid125 .
-_:genid125 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
-_:genid125 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid132 .
+_:genid132 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
+_:genid132 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2000/01/rdf-schema#label> "biological entity" .
 <https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2004/02/skos/core#altLabel> "bioentity" .
 <https://w3id.org/biolink/vocab/BiologicalEntity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
@@ -1872,22 +2128,22 @@ _:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/Book
 <https://w3id.org/biolink/vocab/Book> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Publication> .
-<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid126 .
-_:genid126 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid126 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid127 .
-_:genid127 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid127 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
-_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid128 .
-_:genid128 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid128 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid129 .
-_:genid129 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid129 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid133 .
+_:genid133 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid133 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid134 .
+_:genid134 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid134 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
+_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid135 .
+_:genid135 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid135 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid136 .
+_:genid136 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid136 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2000/01/rdf-schema#label> "book" .
 <https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2004/02/skos/core#definition> "This class may rarely be instantiated except if use cases of a given knowledge graph support its utility." .
 <https://w3id.org/biolink/vocab/Book> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
@@ -1895,36 +2151,36 @@ _:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/BookChapter
 <https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Publication> .
-<https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid130 .
-_:genid130 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid130 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/published_in> .
-_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid131 .
-_:genid131 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid131 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/published_in> .
-_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid137 .
+_:genid137 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid137 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/published_in> .
+_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid138 .
+_:genid138 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid138 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/published_in> .
+_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2000/01/rdf-schema#label> "book chapter" .
 <https://w3id.org/biolink/vocab/BookChapter> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 #
 # https://w3id.org/biolink/vocab/ChemicalEntity
 <https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/NamedThing> .
-<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid132 .
-_:genid132 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct> .
-_:genid132 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid133 .
-_:genid133 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide> .
-_:genid133 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid134 .
-_:genid134 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment> .
-_:genid134 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid135 .
-_:genid135 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
-_:genid135 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid139 .
+_:genid139 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct> .
+_:genid139 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid140 .
+_:genid140 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrProteinOrPolypeptide> .
+_:genid140 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid141 .
+_:genid141 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalOrDrugOrTreatment> .
+_:genid141 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid142 .
+_:genid142 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
+_:genid142 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2000/01/rdf-schema#label> "chemical entity" .
 <https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://purl.bioontology.org/ontology/STY/T167> .
 <https://w3id.org/biolink/vocab/ChemicalEntity> <http://www.w3.org/2004/02/skos/core#definition> "A chemical entity is a physical entity that pertains to chemistry or biochemistry." .
@@ -1960,10 +2216,10 @@ _:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature
 <https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/BiologicalEntity> .
-<https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid136 .
-_:genid136 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid136 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid143 .
+_:genid143 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid143 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2000/01/rdf-schema#label> "disease or phenotypic feature" .
 <https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2004/02/skos/core#altLabel> "phenome" .
 <https://w3id.org/biolink/vocab/DiseaseOrPhenotypicFeature> <http://www.w3.org/2004/02/skos/core#definition> "Either one of a disease or an individual phenotypic feature. Some knowledge resources such as Monarch treat these as distinct, others such as MESH conflate.  Please see definitions of phenotypic feature and disease in this model for their independent descriptions.  This class is helpful to enforce domains and ranges that may involve either a disease or a phenotypic feature." .
@@ -1981,34 +2237,38 @@ _:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/Entity
 <https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/linkml/ClassDefinition> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid137 .
-_:genid137 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#anyURI> .
-_:genid137 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
-_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid138 .
-_:genid138 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid138 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/description> .
-_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid139 .
-_:genid139 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid139 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid140 .
-_:genid140 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid140 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
-_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid141 .
-_:genid141 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid141 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid142 .
-_:genid142 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid142 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/description> .
-_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid143 .
-_:genid143 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid143 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid144 .
+_:genid144 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/Attribute> .
+_:genid144 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_attribute> .
+_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid145 .
+_:genid145 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#anyURI> .
+_:genid145 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid146 .
+_:genid146 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid146 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/description> .
+_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid147 .
+_:genid147 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid147 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid148 .
+_:genid148 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid148 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
+_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid149 .
+_:genid149 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid149 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid150 .
+_:genid150 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid150 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/description> .
+_:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid151 .
+_:genid151 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid151 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2000/01/rdf-schema#label> "entity" .
 <https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2004/02/skos/core#definition> "Root Biolink Model class for all things and informational relationships, real or imagined." .
 <https://w3id.org/biolink/vocab/Entity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
@@ -2016,26 +2276,26 @@ _:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/Gene
 <https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/BiologicalEntity> .
-<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid144 .
-_:genid144 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct> .
-_:genid144 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid145 .
-_:genid145 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GeneOrGeneProduct> .
-_:genid145 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid146 .
-_:genid146 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
-_:genid146 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid147 .
-_:genid147 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid147 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid148 .
-_:genid148 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
-_:genid148 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid152 .
+_:genid152 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ChemicalEntityOrGeneOrGeneProduct> .
+_:genid152 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid153 .
+_:genid153 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GeneOrGeneProduct> .
+_:genid153 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid153 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid154 .
+_:genid154 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
+_:genid154 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid155 .
+_:genid155 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid155 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid156 .
+_:genid156 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
+_:genid156 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid156 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#comment> "In MVIKG: A gene that may have sequence variants and associated phenotypes" .
 <https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2000/01/rdf-schema#label> "gene" .
 <https://w3id.org/biolink/vocab/Gene> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://purl.obolibrary.org/obo/NCIT_C45822> .
@@ -2096,10 +2356,10 @@ _:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/MolecularEntity
 <https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/ChemicalEntity> .
-<https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid149 .
-_:genid149 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid149 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid157 .
+_:genid157 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid157 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2000/01/rdf-schema#label> "molecular entity" .
 <https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2004/02/skos/core#definition> "A molecular entity is a chemical entity composed of individual or covalently bonded atoms." .
 <https://w3id.org/biolink/vocab/MolecularEntity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
@@ -2111,14 +2371,14 @@ _:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/NamedThing
 <https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Entity> .
-<https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid150 .
-_:genid150 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid150 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
-_:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid151 .
-_:genid151 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid151 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
-_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid158 .
+_:genid158 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid158 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
+_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid159 .
+_:genid159 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid159 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
+_:genid159 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2000/01/rdf-schema#label> "named thing" .
 <https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2004/02/skos/core#definition> "a databased entity or concept/class" .
 <https://w3id.org/biolink/vocab/NamedThing> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.bioontology.org/ontology/STY/T071> .
@@ -2131,22 +2391,22 @@ _:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/NucleicAcidEntity
 <https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/MolecularEntity> .
-<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid152 .
-_:genid152 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
-_:genid152 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid153 .
-_:genid153 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid153 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid153 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid154 .
-_:genid154 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
-_:genid154 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid155 .
-_:genid155 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
-_:genid155 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid160 .
+_:genid160 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
+_:genid160 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid161 .
+_:genid161 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid161 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid161 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid162 .
+_:genid162 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
+_:genid162 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid162 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid163 .
+_:genid163 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
+_:genid163 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid163 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2000/01/rdf-schema#label> "nucleic acid entity" .
 <https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2004/02/skos/core#altLabel> "genomic entity" .
 <https://w3id.org/biolink/vocab/NucleicAcidEntity> <http://www.w3.org/2004/02/skos/core#altLabel> "sequence feature" .
@@ -2253,26 +2513,26 @@ _:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/Publication
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/InformationContentEntity> .
-<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid156 .
-_:genid156 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid156 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid156 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid157 .
-_:genid157 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid157 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/publication_type> .
-_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid158 .
-_:genid158 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid158 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid159 .
-_:genid159 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid159 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/publication_type> .
-_:genid159 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid160 .
-_:genid160 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid160 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid164 .
+_:genid164 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid164 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid164 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid165 .
+_:genid165 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid165 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/publication_type> .
+_:genid165 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid166 .
+_:genid166 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid166 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid167 .
+_:genid167 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/publication_type> .
+_:genid167 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid168 .
+_:genid168 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid168 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2000/01/rdf-schema#label> "publication" .
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2004/02/skos/core#definition> "Any ‘published’ piece of information. Publications are considered broadly to include any document or document part made available in print or on the web - which may include scientific journal issues, individual articles, and books - as well as things like pre-prints, white papers, patents, drug labels, web pages, protocol documents,  and even a part of a publication if of significant knowledge scope (e.g. a figure, figure legend, or section highlighted by NLP)." .
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000311> .
@@ -2280,33 +2540,56 @@ _:genid160 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.bioontology.org/ontology/STY/T170> .
 <https://w3id.org/biolink/vocab/Publication> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/IAO_0000013> .
 #
+# https://w3id.org/biolink/vocab/QuantityValue
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/linkml/ClassDefinition> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid169 .
+_:genid169 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://purl.obolibrary.org/obo/UO_0000000> .
+_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
+_:genid169 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid170 .
+_:genid170 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid170 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
+_:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid171 .
+_:genid171 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#double> .
+_:genid171 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
+_:genid171 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid172 .
+_:genid172 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid172 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
+_:genid172 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#label> "quantity value" .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2004/02/skos/core#definition> "A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value" .
+<https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
 # https://w3id.org/biolink/vocab/SequenceVariant
 <https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/BiologicalEntity> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid161 .
-_:genid161 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
-_:genid161 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid161 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid162 .
-_:genid162 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid162 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid162 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid163 .
-_:genid163 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
-_:genid163 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid163 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid164 .
-_:genid164 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid164 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid164 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid165 .
-_:genid165 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid165 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid165 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid166 .
-_:genid166 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid166 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid173 .
+_:genid173 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/GenomicEntity> .
+_:genid173 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid174 .
+_:genid174 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid174 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid174 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid175 .
+_:genid175 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/PhysicalEssence> .
+_:genid175 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid175 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid176 .
+_:genid176 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid176 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid176 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid177 .
+_:genid177 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid177 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid177 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid178 .
+_:genid178 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid178 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#comment> "In MVIKG: A genomic variant associated with a specific gene" .
 <https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2000/01/rdf-schema#label> "sequence variant" .
 <https://w3id.org/biolink/vocab/SequenceVariant> <http://www.w3.org/2004/02/skos/core#altLabel> "allele" .
@@ -2323,22 +2606,22 @@ _:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://w3id.org/biolink/vocab/Serial
 <https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Publication> .
-<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid167 .
-_:genid167 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid167 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid168 .
-_:genid168 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid168 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
-_:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid169 .
-_:genid169 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid169 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid170 .
-_:genid170 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid170 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid179 .
+_:genid179 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid179 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid179 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid180 .
+_:genid180 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid180 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
+_:genid180 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid181 .
+_:genid181 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid181 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid181 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid182 .
+_:genid182 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid182 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid182 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2000/01/rdf-schema#label> "serial" .
 <https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2004/02/skos/core#altLabel> "journal" .
 <https://w3id.org/biolink/vocab/Serial> <http://www.w3.org/2004/02/skos/core#definition> "This class may rarely be instantiated except if use cases of a given knowledge graph support its utility." .
@@ -2350,6 +2633,20 @@ _:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/biolink/vocab/ThingWithTaxon> <http://www.w3.org/2000/01/rdf-schema#label> "thing with taxon" .
 <https://w3id.org/biolink/vocab/ThingWithTaxon> <http://www.w3.org/2004/02/skos/core#definition> "A mixin that can be used on any entity that can be taxonomically classified. This includes individual organisms; genes, their products and other molecular entities; body parts; biological processes" .
 <https://w3id.org/biolink/vocab/ThingWithTaxon> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+#
+# https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Entity> .
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid183 .
+_:genid183 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#anyURI> .
+_:genid183 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/category> .
+_:genid183 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid184 .
+_:genid184 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid184 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/type> .
+_:genid184 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/2000/01/rdf-schema#label> "variant to phenotypic feature association" .
+<https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 #
 # https://w3id.org/biolink/vocab/WebPage
 <https://w3id.org/biolink/vocab/WebPage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2409,16 +2706,11 @@ _:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://purl.obolibrary.org/obo/ECO_0000305> <http://www.w3.org/2000/01/rdf-schema#label> "curator inference used in manual assertion"@en .
 <http://purl.obolibrary.org/obo/ECO_0000305> <http://www.w3.org/2004/02/skos/core#definition> "A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion."@en .
 #
-# http://qudt.org/vocab/unit/PERCENT
-<http://qudt.org/vocab/unit/PERCENT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://qudt.org/vocab/unit/PERCENT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
-<http://qudt.org/vocab/unit/PERCENT> <http://qudt.org/schema/qudt/symbol> "%" .
-<http://qudt.org/vocab/unit/PERCENT> <http://www.w3.org/2000/01/rdf-schema#label> "Percent"@en .
+# http://purl.obolibrary.org/obo/UO_0000186
+<http://purl.obolibrary.org/obo/UO_0000186> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 #
-# http://qudt.org/vocab/unit/UNITLESS
-<http://qudt.org/vocab/unit/UNITLESS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://qudt.org/vocab/unit/UNITLESS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
-<http://qudt.org/vocab/unit/UNITLESS> <http://www.w3.org/2000/01/rdf-schema#label> "Unitless"@en .
+# http://purl.obolibrary.org/obo/UO_0000187
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 #
 # https://w3id.org/mvikg/linkml
 <https://w3id.org/mvikg/linkml> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -2435,6 +2727,16 @@ _:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # #################################################################
 #
 #
+<http://purl.obolibrary.org/obo/UO_0000000> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit of measurement is a standardized quantity of a physical quality."@en .
+<http://purl.obolibrary.org/obo/UO_0000000> <http://www.w3.org/2000/01/rdf-schema#label> "unit"@en .
+#
+<http://purl.obolibrary.org/obo/UO_0000186> <http://www.w3.org/2000/01/rdf-schema#comment> "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."@en .
+<http://purl.obolibrary.org/obo/UO_0000186> <http://www.w3.org/2000/01/rdf-schema#label> "dimensionless unit"@en .
+#
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "%" .
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.w3.org/2000/01/rdf-schema#comment> "A dimensionless ratio unit which denotes numbers as fractions of 100."@en .
+<http://purl.obolibrary.org/obo/UO_0000187> <http://www.w3.org/2000/01/rdf-schema#label> "percent"@en .
+#
 <http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2000/01/rdf-schema#comment> "A description of the subject resource." .
 <http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/2000/01/rdf-schema#> .
 <http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2000/01/rdf-schema#label> "comment" .
@@ -2446,6 +2748,19 @@ _:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#comment> "The subject is a subclass of a class." .
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/2000/01/rdf-schema#> .
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#label> "subClassOf" .
+#
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#label> "has unit" .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://www.ebi.ac.uk/efo/EFO_0001697> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
 #
 <https://w3id.org/biolink/vocab/published_in> <http://www.w3.org/2000/01/rdf-schema#label> "published in" .
 <https://w3id.org/biolink/vocab/published_in> <http://www.w3.org/2004/02/skos/core#definition> "CURIE identifier of a broader publication context within which the publication may be placed, e.g. a specified book or journal." .
@@ -2461,44 +2776,44 @@ _:genid170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # #################################################################
 #
 #
-_:genid171 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid171 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid171 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid171 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid172 .
-_:genid172 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
-_:genid172 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid172 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid185 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid185 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid185 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid185 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid186 .
+_:genid186 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid186 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid186 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 #
-_:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid173 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid173 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid173 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid174 .
-_:genid174 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid174 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid174 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid187 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid187 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid187 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid187 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid188 .
+_:genid188 <http://www.w3.org/2002/07/owl#minCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid188 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid188 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 #
-_:genid175 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid175 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid175 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
-_:genid175 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid176 .
-_:genid176 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid176 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
-_:genid176 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid189 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid189 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid189 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/OntologyClass> .
+_:genid189 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid190 .
+_:genid190 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid190 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/id> .
+_:genid190 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 #
-_:genid177 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid177 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid177 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
-_:genid177 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid178 .
-_:genid178 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/OrganismTaxon> .
-_:genid178 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/in_taxon> .
-_:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid191 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid191 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid191 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
+_:genid191 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid192 .
+_:genid192 <http://www.w3.org/2002/07/owl#allValuesFrom> <https://w3id.org/biolink/vocab/OrganismTaxon> .
+_:genid192 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/in_taxon> .
+_:genid192 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 #
-_:genid179 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-_:genid179 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
-_:genid179 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
-_:genid179 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid180 .
-_:genid180 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid180 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/in_taxon> .
-_:genid180 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid193 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid193 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/linkml/mixins> .
+_:genid193 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/biolink/vocab/ThingWithTaxon> .
+_:genid193 <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid194 .
+_:genid194 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid194 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/in_taxon> .
+_:genid194 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 #
 # Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
