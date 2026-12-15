@@ -31,7 +31,7 @@ mvikg:has_biome_term rdf:type owl:ObjectProperty ;
 mvikg:has_biome_text rdf:type owl:DatatypeProperty ;
     rdfs:domain [ rdf:type owl:Class ; owl:unionOf ( sosa:Sample biolink:OrganismTaxon ) ] .
 
-# Domains for mvikg:comparedTo/ref/alt/length/effect/frequencyValue (ranges +
+# Domains for mvikg:comparedTo/ref/alt/length/effect (ranges +
 # labels + definitions now generated from linkml/mvikg.yaml into
 # mvikg/mvikg-generated.ttl) -- domain classes are external, so they stay here.
 # rdf:type is repeated here (matching mvikg-generated.ttl) even though it's
@@ -52,9 +52,6 @@ mvikg:length rdf:type owl:DatatypeProperty ;
     rdfs:domain biolink:SequenceVariant .
 
 mvikg:effect rdf:type owl:DatatypeProperty ;
-    rdfs:domain biolink:SequenceVariant .
-
-mvikg:frequencyValue rdf:type owl:DatatypeProperty ;
     rdfs:domain biolink:SequenceVariant .
 
 mvikg:has_developmental_stage rdf:type owl:ObjectProperty ;

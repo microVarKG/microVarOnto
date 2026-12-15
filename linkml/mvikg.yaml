@@ -96,16 +96,9 @@ slots:
     comments:
       - "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl."
 
-  frequency value:
-    slot_uri: mvikg:frequencyValue
-    range: decimal
-    description: "The numeric frequency value of a sequence variant or allele within a population; interpreted together with mvikg:frequencyUnit."
-    comments:
-      - "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl."
-
   has developmental stage:
     slot_uri: mvikg:has_developmental_stage
     range: DevelopmentalStage
     description: "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from."
     comments:
-      - "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit)."
+      - "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared."

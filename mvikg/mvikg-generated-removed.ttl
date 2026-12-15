@@ -54,7 +54,7 @@ mvikg:has_developmental_stage rdf:type owl:ObjectProperty ;
                               rdfs:label "has developmental stage" ;
                               skos:definition "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from." ;
                               skos:inScheme <https://w3id.org/mvikg/linkml> ;
-                              skos:note "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit)." .
+                              skos:note "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared." .
 
 
 #################################################################
@@ -86,15 +86,6 @@ mvikg:effect rdf:type owl:DatatypeProperty ;
              skos:definition "A free-text description of the functional effect of a sequence variant, as reported in the source." ;
              skos:inScheme <https://w3id.org/mvikg/linkml> ;
              skos:note "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
-
-
-###  https://w3id.org/mvikg#frequencyValue
-mvikg:frequencyValue rdf:type owl:DatatypeProperty ;
-                     rdfs:range xsd:decimal ;
-                     rdfs:label "frequency value" ;
-                     skos:definition "The numeric frequency value of a sequence variant or allele within a population; interpreted together with mvikg:frequencyUnit." ;
-                     skos:inScheme <https://w3id.org/mvikg/linkml> ;
-                     skos:note "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
 
 
 ###  https://w3id.org/mvikg#has_biome_text

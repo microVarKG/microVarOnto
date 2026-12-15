@@ -17,24 +17,23 @@
 # (src/kgBuilder{Xls,BioC,ClaudeSkills}.py) still emit the old predicate as
 # of this date — that Python-side migration is tracked separately, not here.
 
-# mvikg:comparedTo, mvikg:ref, mvikg:alt, mvikg:length, mvikg:effect,
-# mvikg:frequencyValue migrated to linkml/mvikg.yaml (generated via
-# `gen-owl --no-use-native-uris` into mvikg/mvikg-generated.ttl, merged in
-# build-mvikg.sh Step 2). Their domains (biolink:PhenotypicFeature /
-# biolink:SequenceVariant — external classes) moved to mvikg-restrictions.ttl.
-# See NOTES.md item 15/16.
+# mvikg:comparedTo, mvikg:ref, mvikg:alt, mvikg:length, mvikg:effect
+# migrated to linkml/mvikg.yaml (generated via `gen-owl --no-use-native-uris`
+# into mvikg/mvikg-generated.ttl, merged in build-mvikg.sh Step 2). Their
+# domains (biolink:PhenotypicFeature / biolink:SequenceVariant — external
+# classes) moved to mvikg-restrictions.ttl. See NOTES.md item 15/16.
 
-# Switched from QUDT (qudt:PERCENT/unit:UNITLESS) to the Unit Ontology (UO)
-# — see NOTES.md #20. UO_0000187/UO_0000186 are owl:Class terms (not
-# owl:NamedIndividual, unlike QUDT's unit vocabulary), used directly here
-# via OWL 2 punning rather than minting separate mvikg-side individuals —
-# this matches biolink:has_unit's own range (the UO root class UO_0000000).
-mvikg:frequencyUnit rdf:type owl:ObjectProperty ;
-    rdfs:label "frequency unit" ;
-    rdfs:domain biolink:SequenceVariant ;
-    rdfs:range [ rdf:type owl:Class ; owl:oneOf ( obo:UO_0000187 obo:UO_0000186 ) ] ;
-    skos:definition "The unit — percent or unitless — in which a sequence variant's mvikg:frequencyValue is expressed." .
+# mvikg:frequencyValue/mvikg:frequencyUnit retired (see NOTES.md #20):
+# sequence-variant allele frequency is now modeled the same way as
+# phenotype magnitude — biolink:has_attribute -> biolink:Attribute ->
+# biolink:has_quantitative_value -> biolink:QuantityValue ->
+# biolink:has_numeric_value (the frequency, as xsd:double) / biolink:has_unit
+# (obo:UO_0000187 "percent" or obo:UO_0000186 "dimensionless unit") — no
+# bespoke mvikg predicate needed. has_attribute's domain (biolink:Entity)
+# already covers biolink:SequenceVariant via the extracted
+# SequenceVariant -> BiologicalEntity -> NamedThing -> Entity subclass
+# chain, so no additional restriction is needed here either.
 
 # mvikg:has_developmental_stage and mvikg:DevelopmentalStage migrated to
 # linkml/mvikg.yaml. Domain (sosa:Sample) moved to mvikg-restrictions.ttl.
-# No inverse declared (same resolution as frequencyUnit).
+# No inverse declared.

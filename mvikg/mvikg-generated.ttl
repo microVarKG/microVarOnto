@@ -36,12 +36,6 @@ mvikg:effect a owl:DatatypeProperty ;
 	skos:definition "A free-text description of the functional effect of a sequence variant, as reported in the source." ;
 	skos:inScheme <https://w3id.org/mvikg/linkml> ;
 	skos:note "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
-mvikg:frequencyValue a owl:DatatypeProperty ;
-	rdfs:label "frequency value" ;
-	rdfs:range xsd:decimal ;
-	skos:definition "The numeric frequency value of a sequence variant or allele within a population; interpreted together with mvikg:frequencyUnit." ;
-	skos:inScheme <https://w3id.org/mvikg/linkml> ;
-	skos:note "Domain (biolink:SequenceVariant) is external — see mvikg-restrictions.ttl." .
 mvikg:has_biome_term a owl:ObjectProperty ;
 	rdfs:label "has_biome_term" ;
 	rdfs:range mvikg:Biome ;
@@ -59,7 +53,7 @@ mvikg:has_developmental_stage a owl:ObjectProperty ;
 	rdfs:range mvikg:DevelopmentalStage ;
 	skos:definition "Relates a sample to the developmental stage (e.g. exponential, lag) of the organism it was taken from." ;
 	skos:inScheme <https://w3id.org/mvikg/linkml> ;
-	skos:note "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared (same resolution as frequencyUnit)." .
+	skos:note "Domain (sosa:Sample) is external — see mvikg-restrictions.ttl. No inverse declared." .
 mvikg:length a owl:DatatypeProperty ;
 	rdfs:label "variant length" ;
 	rdfs:range xsd:string ;
