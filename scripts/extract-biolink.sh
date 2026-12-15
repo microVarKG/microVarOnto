@@ -10,7 +10,7 @@ robot extract \
 	--prefix 'biolink: https://w3id.org/biolink/vocab/' \
 	--output ../extracted/biolink_bot_temp.owl
 
-echo "Pruning Association/evidence-provenance cluster pulled in incidentally by GenomicEntity's BOT module (see NOTES.md #9)..."
+echo "Pruning Association/evidence-provenance cluster pulled in incidentally by GenomicEntity's BOT module (see NOTES.md #9), plus the mixin/quantifier cluster pulled in incidentally by VariantToPhenotypicFeatureAssociation's BOT module (same issue, see NOTES.md #20)..."
 robot remove \
 	--input ../extracted/biolink_bot_temp.owl \
 	--term biolink:GenomicSequenceLocalization \
@@ -22,6 +22,13 @@ robot remove \
 	--term biolink:predicate \
 	--term biolink:subject \
 	--term biolink:object \
+	--term biolink:Annotation \
+	--term biolink:EntityToFeatureOrDiseaseQualifiersMixin \
+	--term biolink:EntityToPhenotypicFeatureAssociationMixin \
+	--term biolink:FrequencyQualifierMixin \
+	--term biolink:FrequencyQuantifier \
+	--term biolink:RelationshipQuantifier \
+	--term biolink:VariantToEntityAssociationMixin \
 	--term biolink:AgentTypeEnum \
 	--term biolink:AgentTypeEnum#automated_agent \
 	--term biolink:AgentTypeEnum#computational_model \

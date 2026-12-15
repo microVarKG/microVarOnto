@@ -21,3 +21,12 @@ biolink:Patent
 biolink:PreprintPublication
 biolink:Serial
 biolink:WebPage
+biolink:VariantToPhenotypicFeatureAssociation
+biolink:Attribute
+biolink:has_attribute
+biolink:has_attribute_type
+biolink:has_qualitative_value
+biolink:has_quantitative_value
+biolink:QuantityValue
+biolink:has_numeric_value
+biolink:has_unit
