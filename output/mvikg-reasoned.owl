@@ -21,7 +21,7 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/mvikg">
         <owl:versionIRI rdf:resource="https://w3id.org/mvikg/0.1.0"/>
-        <terms:abstract>MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, QUDT, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions.</terms:abstract>
+        <terms:abstract>MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions.</terms:abstract>
         <terms:creator>MVIKG</terms:creator>
         <terms:description>MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.
 
