@@ -7,8 +7,20 @@ WARN	annotation_whitespace	dc:bibliographicCitation	dc11:description	"Recommende
 WARN	duplicate_label_synonym	SO:0000667	oboInOwl:hasExactSynonym	insertion
 WARN	duplicate_label_synonym	SO:1000036	oboInOwl:hasExactSynonym	inversion
 WARN	duplicate_label_synonym	https://w3id.org/biolink/vocab/SequenceVariant	oboInOwl:hasExactSynonym	sequence variant
+WARN	missing_definition	UO:0000000	IAO:0000115
+WARN	missing_definition	UO:0000010	IAO:0000115
+WARN	missing_definition	UO:0000016	IAO:0000115
+WARN	missing_definition	UO:0000018	IAO:0000115
+WARN	missing_definition	UO:0000027	IAO:0000115
+WARN	missing_definition	UO:0000031	IAO:0000115
+WARN	missing_definition	UO:0000032	IAO:0000115
+WARN	missing_definition	UO:0000063	IAO:0000115
+WARN	missing_definition	UO:0000064	IAO:0000115
+WARN	missing_definition	UO:0000065	IAO:0000115
+WARN	missing_definition	UO:0000176	IAO:0000115
+WARN	missing_definition	UO:0000221	IAO:0000115
+WARN	missing_definition	UO:0000222	IAO:0000115
 WARN	missing_definition	dc:bibliographicCitation	IAO:0000115
-WARN	missing_definition	http://qudt.org/schema/qudt/Unit	IAO:0000115
 WARN	missing_definition	skos:broader	IAO:0000115
 WARN	missing_definition	skos:narrower	IAO:0000115
 WARN	missing_definition	http://www.w3.org/ns/sosa/FeatureOfInterest	IAO:0000115
@@ -19,6 +31,7 @@ WARN	missing_definition	http://www.w3.org/ns/sosa/hasSample	IAO:0000115
 WARN	missing_definition	http://www.w3.org/ns/sosa/isFeatureOfInterestOf	IAO:0000115
 WARN	missing_definition	http://www.w3.org/ns/sosa/isSampleOf	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/Article	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/Attribute	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/BiologicalEntity	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/Book	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/BookChapter	IAO:0000115
@@ -45,17 +58,25 @@ WARN	missing_definition	https://w3id.org/biolink/vocab/PhysicalEssence	IAO:00001
 WARN	missing_definition	https://w3id.org/biolink/vocab/PhysicalEssenceOrOccurrent	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/PreprintPublication	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/Publication	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/QuantityValue	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/SequenceVariant	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/Serial	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/ThingWithTaxon	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/VariantToPhenotypicFeatureAssociation	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/WebPage	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/base_coordinate	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/category	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/description	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/end_coordinate	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_attribute	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_attribute_type	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/has_evidence	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_numeric_value	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/has_phenotype	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_qualitative_value	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_quantitative_value	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/has_sequence_variant	IAO:0000115
+WARN	missing_definition	https://w3id.org/biolink/vocab/has_unit	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/id	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/in_taxon	IAO:0000115
 WARN	missing_definition	https://w3id.org/biolink/vocab/is_sequence_variant_of	IAO:0000115
@@ -92,7 +113,7 @@ WARN	missing_synonymtype_declaration	obo:so#dbvar	rdfs:subPropertyOf
 INFO	missing_superclass	SO:0000110	rdfs:subClassOf
 INFO	missing_superclass	SO:0000400	rdfs:subClassOf
 INFO	missing_superclass	SO:0001060	rdfs:subClassOf
-INFO	missing_superclass	http://qudt.org/schema/qudt/Unit	rdfs:subClassOf
+INFO	missing_superclass	UO:0000000	rdfs:subClassOf
 INFO	missing_superclass	http://www.w3.org/ns/sosa/Result	rdfs:subClassOf
 INFO	missing_superclass	https://w3id.org/mvikg#Biome	rdfs:subClassOf
 INFO	missing_superclass	https://w3id.org/mvikg#DevelopmentalStage	rdfs:subClassOf

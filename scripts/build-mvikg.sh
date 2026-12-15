@@ -11,6 +11,7 @@ echo "================================================"
 echo ""
 
 echo "Step 1: Merging source ../ontologies..."
+# uo_star.owl replaces qudt_star.owl (retired — see NOTES.md #20 and scripts/extract-qudt.sh).
 robot merge \
   --input ../extracted/biolink_bot.owl \
   --input ../extracted/sosa_star.owl \
@@ -18,7 +19,7 @@ robot merge \
   --input ../extracted/dcterms_star.owl \
   --input ../extracted/skos_star.owl \
   --input ../extracted/eco_star.owl \
-  --input ../extracted/qudt_star.owl \
+  --input ../extracted/uo_star.owl \
   --input ../extracted/so_star.owl \
   --output ../output/temp-sources-merged.owl
 #  --input ../extracted/ro_star.owl \

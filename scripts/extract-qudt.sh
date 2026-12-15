@@ -1,6 +1,13 @@
 
 #!/bin/bash
 
+# RETIRED (see NOTES.md #20) — MVIKG switched from QUDT to the Unit Ontology
+# (UO) for all unit terms (frequencyUnit, and the harmonized phenotype
+# magnitude/unit values via biolink:has_unit, whose own declared range is
+# UO's root class). Use scripts/extract-uo.sh instead; this script and
+# extracted/qudt_unit_stub.ttl are kept around for reference/history, not
+# called from build-mvikg.sh or README.md's pipeline anymore.
+
 # Extract the quantity/unit terms used for variant allele-frequency values.
 #
 # QUDT ships as two files: the core schema (qudt:Unit, qudt:symbol — see

@@ -15,7 +15,8 @@ sh scripts/extract-biolink.sh
 sh scripts/extract-ro.sh
 sh scripts/extract-so.sh
 sh scripts/extract-eco.sh
-sh scripts/extract-qudt.sh
+# sh scripts/extract-qudt.sh  # retired in favour of extract-uo.sh — see NOTES.md #20
+sh scripts/extract-uo.sh
 sh scripts/extract-gold.sh
 sh scripts/extract-dcterms.sh
 ```

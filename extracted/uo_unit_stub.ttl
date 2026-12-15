@@ -1,0 +1,113 @@
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+# These UO (Units of Measurement Ontology) classes are declared by hand
+# rather than via robot extract. UO encodes every SI-prefixed unit variant
+# as an owl:equivalentClass intersection with obo:has_prefix (e.g.
+# UO_0000063 "millimolar" = UO_1000062 "molarity based unit" intersected
+# with has_prefix some UO_0000297 "milli"), so a BOT module on the root
+# class UO_0000000 pulls in all ~530 UO classes, and a STAR module on even
+# two leaf terms (UO_0000187/UO_0000186) pulls in ~340 unrelated classes —
+# the same density problem documented for QUDT in NOTES.md and
+# qudt_unit_stub.ttl (now retired in favour of this file, per NOTES.md #20).
+# We only need the bare class identity (label + exact synonym + definition,
+# copied verbatim from ontologies/uo.owl) for each term actually used —
+# the full prefix/based-unit axiom machinery is dropped.
+#
+# UO classes are used directly (no separate owl:NamedIndividual layer, via
+# OWL 2 punning) as the values of mvikg:frequencyUnit and biolink:has_unit —
+# this matches biolink's own has_unit declaration, whose range is the UO
+# root class obo:UO_0000000 itself.
+
+obo:UO_0000000 a owl:Class ;
+    rdfs:label "unit"@en ;
+    rdfs:comment "A unit of measurement is a standardized quantity of a physical quality."@en .
+
+obo:UO_0000186 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "dimensionless unit"@en ;
+    rdfs:comment "A unit which is a standard measure of physical quantity consisting of only a numerical number without any units."@en .
+
+# UO_0000187's real parent is UO_0000190 "ratio unit" (itself a subclass of
+# UO_0000186); simplified to a direct subClassOf UO_0000186 here since we
+# are not pulling in the rest of UO's dimensionless-unit hierarchy.
+obo:UO_0000187 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000186 ;
+    rdfs:label "percent"@en ;
+    rdfs:comment "A dimensionless ratio unit which denotes numbers as fractions of 100."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "%" .
+
+obo:UO_0000064 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "micromolar"@en ;
+    rdfs:comment "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "uM" .
+
+obo:UO_0000063 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "millimolar"@en ;
+    rdfs:comment "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mM" .
+
+obo:UO_0000065 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "nanomolar"@en ;
+    rdfs:comment "A unit of molarity which is equal to one thousandth of one millionth of a molar or 10^[-9] M."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nM" .
+
+obo:UO_0000018 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "nanometer"@en ;
+    rdfs:comment "A length unit which is equal to one thousandth of one millionth of a meter or 10^[-9] m."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "nanometre" .
+
+obo:UO_0000016 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "millimeter"@en ;
+    rdfs:comment "A length unit which is equal to one thousandth of a meter or 10^[-3] m."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "millimetre" .
+
+obo:UO_0000027 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "degree Celsius"@en ;
+    rdfs:comment "A temperature unit which is equal to one kelvin degree, but set with a null point at 273.15K."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "C" .
+
+obo:UO_0000032 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "hour"@en ;
+    rdfs:comment "A time unit which is equal to 3600 seconds or 60 minutes."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "h" .
+
+obo:UO_0000031 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "minute"@en ;
+    rdfs:comment "A time unit which is equal to 60 seconds."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "min" .
+
+obo:UO_0000010 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "second"@en ;
+    rdfs:comment "A time unit which is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "s" .
+
+obo:UO_0000176 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "milligram per milliliter"@en ;
+    rdfs:comment "A mass unit density which is equal to mass of an object in milligrams divided by the volume of the object in milliliters."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "mg/ml" .
+
+obo:UO_0000221 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000000 ;
+    rdfs:label "dalton"@en ;
+    rdfs:comment "An independently-of-the-base-SI-units-defined mass unit which is equal to one twelfth of the mass of an unbound atom of carbon-12."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Da" .
+
+# UO has a native kilodalton term, unlike QUDT — closes the gap flagged
+# earlier when QUDT units were first added (no QUDT term for kDa).
+obo:UO_0000222 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000221 ;
+    rdfs:label "kilodalton"@en ;
+    rdfs:comment "A mass unit which is equal to one thousand daltons."@en ;
+    <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "kDa" .

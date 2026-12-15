@@ -1,0 +1,17 @@
+Level	Rule Name	Subject	Property	Value
+WARN	missing_definition	UO:0000000	IAO:0000115
+WARN	missing_definition	UO:0000010	IAO:0000115
+WARN	missing_definition	UO:0000016	IAO:0000115
+WARN	missing_definition	UO:0000018	IAO:0000115
+WARN	missing_definition	UO:0000027	IAO:0000115
+WARN	missing_definition	UO:0000031	IAO:0000115
+WARN	missing_definition	UO:0000032	IAO:0000115
+WARN	missing_definition	UO:0000063	IAO:0000115
+WARN	missing_definition	UO:0000064	IAO:0000115
+WARN	missing_definition	UO:0000065	IAO:0000115
+WARN	missing_definition	UO:0000176	IAO:0000115
+WARN	missing_definition	UO:0000186	IAO:0000115
+WARN	missing_definition	UO:0000187	IAO:0000115
+WARN	missing_definition	UO:0000221	IAO:0000115
+WARN	missing_definition	UO:0000222	IAO:0000115
+INFO	missing_superclass	UO:0000000	rdfs:subClassOf
