@@ -31,11 +31,12 @@ robot remove \
   --select ontology \
   --output ../output/temp-sources-merged-removed.owl
 
-echo "Step 1b: Dropping confusing vendor SOSA annotation (sosa:Sample as a rangeIncludes value on hasFeatureOfInterest clashes with MVIKG's own domain/range for that property)..."
+echo "Step 1b: Dropping confusing vendor SOSA annotation (sosa:Sample as a rangeIncludes value on hasFeatureOfInterest clashes with MVIKG's own domain/range for that property), and a spurious owl:ObjectProperty punning declaration on biolink:has_unit introduced by the robot remove --select ontology round-trip above (see remove-has-unit-objectproperty.ru)..."
 robot query \
   --input ../output/temp-sources-merged-removed.owl \
   --update ../mvikg/remove-sample-range.ru \
   --update ../mvikg/remove-has-phenotype-biologicalentity.ru \
+  --update ../mvikg/remove-has-unit-objectproperty.ru \
   --output ../output/temp-sources-merged-removed.owl
 
 

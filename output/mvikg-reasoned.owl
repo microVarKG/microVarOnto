@@ -738,15 +738,6 @@ Rather than modeling this domain from scratch, MVIKG reuses established ontologi
 
 
 
-    <!-- https://w3id.org/biolink/vocab/has_unit -->
-
-    <owl:ObjectProperty rdf:about="https://w3id.org/biolink/vocab/has_unit">
-        <rdfs:domain rdf:resource="https://w3id.org/biolink/vocab/QuantityValue"/>
-        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/UO_0000000"/>
-    </owl:ObjectProperty>
-
-
-
     <!-- https://w3id.org/biolink/vocab/in_taxon -->
 
     <owl:ObjectProperty rdf:about="https://w3id.org/biolink/vocab/in_taxon">
@@ -1131,7 +1122,10 @@ Rather than modeling this domain from scratch, MVIKG reuses established ontologi
 
     <!-- https://w3id.org/biolink/vocab/has_unit -->
 
-    <owl:DatatypeProperty rdf:about="https://w3id.org/biolink/vocab/has_unit"/>
+    <owl:DatatypeProperty rdf:about="https://w3id.org/biolink/vocab/has_unit">
+        <rdfs:domain rdf:resource="https://w3id.org/biolink/vocab/QuantityValue"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/UO_0000000"/>
+    </owl:DatatypeProperty>
 
 
 
@@ -3458,12 +3452,6 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/biolink/vocab/has_unit"/>
-                <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/biolink/vocab/has_numeric_value"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
             </owl:Restriction>
@@ -3471,6 +3459,12 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/biolink/vocab/has_numeric_value"/>
+                <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/biolink/vocab/has_unit"/>
                 <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
             </owl:Restriction>
         </rdfs:subClassOf>
