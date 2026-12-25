@@ -9,6 +9,7 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/"
@@ -22,7 +23,7 @@
     <owl:Ontology rdf:about="https://w3id.org/mvikg">
         <owl:versionIRI rdf:resource="https://w3id.org/mvikg/0.1.0"/>
         <terms:abstract>MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions.</terms:abstract>
-        <terms:creator>MVIKG</terms:creator>
+        <terms:creator rdf:resource="https://orcid.org/0009-0005-5515-1230"/>
         <terms:description>MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.
 
 Rather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology.</terms:description>
@@ -406,6 +407,12 @@ Rather than modeling this domain from scratch, MVIKG reuses established ontologi
     <!-- http://www.w3.org/2004/02/skos/core#note -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note"/>
+
+
+
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
 
 
 
@@ -2753,6 +2760,12 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
 
 
 
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+
+
+
     <!-- https://w3id.org/biolink/vocab/Article -->
 
     <owl:Class rdf:about="https://w3id.org/biolink/vocab/Article">
@@ -3688,6 +3701,16 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/ECO_0000305">
         <rdfs:label xml:lang="en">curator inference used in manual assertion</rdfs:label>
         <skos:definition xml:lang="en">A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion.</skos:definition>
+    </owl:NamedIndividual>
+
+
+
+    <!-- https://orcid.org/0009-0005-5515-1230 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0009-0005-5515-1230">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:label>Disha Tandon</rdfs:label>
+        <foaf:name>Disha Tandon</foaf:name>
     </owl:NamedIndividual>
 
 
