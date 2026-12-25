@@ -30,18 +30,22 @@ robot merge \
 #  --input ../extracted/ro_star.owl \
 #  --input ../extracted/gold_bot.owl \
 
+echo "Step 1a: Retyping biolink:has_unit from DatatypeProperty to ObjectProperty (source biolink-model.owl.ttl mistypes it; range obo:UO_0000000 is a class, not a datatype). Must run here, post-merge with uo_star.owl and pre-'robot remove --select ontology': UO_0000000 needs to already be locally typed as owl:Class for OWLAPI to type has_unit consistently on every later round-trip — fixing it any earlier (still in extract-biolink.sh, before UO_0000000 is known) or any later (after the remove --select ontology round-trip below) gets re-split into dueling ObjectProperty/DatatypeProperty declarations again (see fix-has-unit-objectproperty.ru)..."
+robot query \
+  --input ../output/temp-sources-merged.owl \
+  --update ../mvikg/fix-has-unit-objectproperty.ru \
+  --output ../output/temp-sources-merged.owl
 
 robot remove \
   --input ../output/temp-sources-merged.owl \
   --select ontology \
   --output ../output/temp-sources-merged-removed.owl
 
-echo "Step 1b: Dropping confusing vendor SOSA annotation (sosa:Sample as a rangeIncludes value on hasFeatureOfInterest clashes with MVIKG's own domain/range for that property), and a spurious owl:ObjectProperty punning declaration on biolink:has_unit introduced by the robot remove --select ontology round-trip above (see remove-has-unit-objectproperty.ru)..."
+echo "Step 1b: Dropping confusing vendor SOSA annotation (sosa:Sample as a rangeIncludes value on hasFeatureOfInterest clashes with MVIKG's own domain/range for that property)..."
 robot query \
   --input ../output/temp-sources-merged-removed.owl \
   --update ../mvikg/remove-sample-range.ru \
   --update ../mvikg/remove-has-phenotype-biologicalentity.ru \
-  --update ../mvikg/remove-has-unit-objectproperty.ru \
   --output ../output/temp-sources-merged-removed.owl
 
 
