@@ -1,0 +1,12 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Display name for the dc:creator ORCID IRI set in build-mvikg.sh Step 4,
+# so Widoco renders a name instead of the bare ORCID URL. Generated into
+# mvikg/mvikg-author.ttl from mvikg/author.conf by build-mvikg.sh.
+# rdfs:label (not just foaf:name) is required to satisfy robot report's
+# missing_label check for named individuals.
+<AUTHOR_ORCID>
+    a foaf:Person ;
+    foaf:name "AUTHOR_NAME" ;
+    rdfs:label "AUTHOR_NAME" .
