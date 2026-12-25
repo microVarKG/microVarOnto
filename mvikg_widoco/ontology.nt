@@ -456,6 +456,23 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#label> "has sequence variant" .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 #
+# https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/UO_0000000> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#label> "has unit" .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://www.ebi.ac.uk/efo/EFO_0001697> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
+#
 # https://w3id.org/biolink/vocab/in_taxon
 <https://w3id.org/biolink/vocab/in_taxon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/biolink/vocab/in_taxon> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/biolink/vocab/related_to_at_instance_level> .
@@ -770,11 +787,6 @@ _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a number" .
 <https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> .
 <https://w3id.org/biolink/vocab/has_numeric_value> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
-#
-# https://w3id.org/biolink/vocab/has_unit
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/UO_0000000> .
 #
 # https://w3id.org/biolink/vocab/id
 <https://w3id.org/biolink/vocab/id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2530,19 +2542,18 @@ _:genid165 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid166 .
 _:genid166 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://purl.obolibrary.org/obo/UO_0000000> .
 _:genid166 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 _:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid167 .
-_:genid167 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#double> .
-_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
+_:genid167 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
 _:genid167 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid168 .
-_:genid168 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid168 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#double> .
 _:genid168 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
 _:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid169 .
 _:genid169 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
+_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
 _:genid169 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#label> "quantity value" .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2004/02/skos/core#definition> "A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value" .
@@ -2726,19 +2737,6 @@ _:genid181 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#comment> "The subject is a subclass of a class." .
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/2000/01/rdf-schema#> .
 <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2000/01/rdf-schema#label> "subClassOf" .
-#
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#label> "has unit" .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://www.ebi.ac.uk/efo/EFO_0001697> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
 #
 <https://w3id.org/biolink/vocab/published_in> <http://www.w3.org/2000/01/rdf-schema#label> "published in" .
 <https://w3id.org/biolink/vocab/published_in> <http://www.w3.org/2004/02/skos/core#definition> "CURIE identifier of a broader publication context within which the publication may be placed, e.g. a specified book or journal." .

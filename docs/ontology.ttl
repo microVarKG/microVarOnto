@@ -519,6 +519,24 @@ xsd:string rdf:type rdfs:Datatype .
                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
 
 
+###  https://w3id.org/biolink/vocab/has_unit
+<https://w3id.org/biolink/vocab/has_unit> rdf:type owl:ObjectProperty ;
+                                          rdfs:domain <https://w3id.org/biolink/vocab/QuantityValue> ;
+                                          rdfs:range <http://purl.obolibrary.org/obo/UO_0000000> ;
+                                          rdfs:label "has unit" ;
+                                          <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> ,
+                                                                                           <http://www.ebi.ac.uk/efo/EFO_0001697> ;
+                                          <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" ;
+                                          <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> ,
+                                                                                           <http://qudt.org/1.1/schema/qudt#unit> ;
+                                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
+                                          <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> ,
+                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
+
+
 ###  https://w3id.org/biolink/vocab/in_taxon
 <https://w3id.org/biolink/vocab/in_taxon> rdf:type owl:ObjectProperty ;
                                           rdfs:subPropertyOf <https://w3id.org/biolink/vocab/related_to_at_instance_level> ;
@@ -833,12 +851,6 @@ xsd:string rdf:type rdfs:Datatype .
                                                    <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a number" ;
                                                    <http://www.w3.org/2004/02/skos/core#exactMatch> <http://qudt.org/1.1/schema/qudt#quantityValue> ;
                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
-
-
-###  https://w3id.org/biolink/vocab/has_unit
-<https://w3id.org/biolink/vocab/has_unit> rdf:type owl:DatatypeProperty ;
-                                          rdfs:domain <https://w3id.org/biolink/vocab/QuantityValue> ;
-                                          rdfs:range <http://purl.obolibrary.org/obo/UO_0000000> .
 
 
 ###  https://w3id.org/biolink/vocab/id
@@ -2873,15 +2885,15 @@ A Sample is intended to sample some FatureOfInterest, so there is an expectation
                                                                  owl:allValuesFrom <http://purl.obolibrary.org/obo/UO_0000000>
                                                                ] ,
                                                                [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_unit> ;
+                                                                 owl:maxCardinality "1"^^xsd:nonNegativeInteger
+                                                               ] ,
+                                                               [ rdf:type owl:Restriction ;
                                                                  owl:onProperty <https://w3id.org/biolink/vocab/has_numeric_value> ;
                                                                  owl:allValuesFrom xsd:double
                                                                ] ,
                                                                [ rdf:type owl:Restriction ;
                                                                  owl:onProperty <https://w3id.org/biolink/vocab/has_numeric_value> ;
-                                                                 owl:maxCardinality "1"^^xsd:nonNegativeInteger
-                                                               ] ,
-                                                               [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty <https://w3id.org/biolink/vocab/has_unit> ;
                                                                  owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                                                ] ;
                                                rdfs:label "quantity value" ;
@@ -3075,20 +3087,6 @@ rdfs:label rdfs:comment "A human-readable name for the subject." ;
 rdfs:subClassOf rdfs:comment "The subject is a subclass of a class." ;
                 rdfs:isDefinedBy rdfs: ;
                 rdfs:label "subClassOf" .
-
-
-<https://w3id.org/biolink/vocab/has_unit> rdfs:label "has unit" ;
-                                          <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/uo#is_unit_of> ,
-                                                                                           <http://www.ebi.ac.uk/efo/EFO_0001697> ;
-                                          <http://www.w3.org/2004/02/skos/core#definition> "connects a quantity value to a unit" ;
-                                          <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.obolibrary.org/obo/IAO_0000039> ,
-                                                                                           <http://qudt.org/1.1/schema/qudt#unit> ;
-                                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> ;
-                                          <http://www.w3.org/2004/02/skos/core#narrowMatch> <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_denominator_unit> ,
-                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_concentration_strength_numerator_unit> ,
-                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_denominator_unit> ,
-                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_presentation_strength_numerator_unit> ,
-                                                                                            <http://purl.obolibrary.org/obo/SNOMED_has_unit_of_presentation> .
 
 
 <https://w3id.org/biolink/vocab/published_in> rdfs:label "published in" ;
