@@ -739,18 +739,18 @@
 }, {
   "@id" : "_:genid167",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#double"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/has_unit"
+    "@id" : "https://w3id.org/biolink/vocab/has_numeric_value"
   } ]
 }, {
   "@id" : "_:genid168",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#double"
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/biolink/vocab/has_numeric_value"
@@ -763,7 +763,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/biolink/vocab/has_numeric_value"
+    "@id" : "https://w3id.org/biolink/vocab/has_unit"
   } ]
 }, {
   "@id" : "_:genid17",
@@ -4210,6 +4210,24 @@
     "@value" : "Relation from a Sample to the FeatureOfInterest that it is intended to be representative of."
   } ]
 }, {
+  "@id" : "http://xmlns.com/foaf/0.1/Person",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://orcid.org/0009-0005-5515-1230",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Disha Tandon"
+  } ],
+  "http://xmlns.com/foaf/0.1/name" : [ {
+    "@value" : "Disha Tandon"
+  } ]
+}, {
   "@id" : "https://w3id.org/biolink/vocab/Article",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -5574,7 +5592,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/biolink/vocab/has_unit",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/biolink/vocab/QuantityValue"
   } ],
@@ -6211,7 +6229,7 @@
     "@value" : "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions."
   } ],
   "http://purl.org/dc/terms/creator" : [ {
-    "@value" : "MVIKG"
+    "@id" : "https://orcid.org/0009-0005-5515-1230"
   } ],
   "http://purl.org/dc/terms/description" : [ {
     "@value" : "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.\n\nRather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology."

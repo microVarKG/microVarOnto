@@ -1408,7 +1408,7 @@ This section provides details for each class and property defined by MVIKG Ontol
     is in domain of
    </dt>
    <dd>
-    <a href="#https://w3id.org/biolink/vocab/has_numeric_value" title="https://w3id.org/biolink/vocab/has_numeric_value">has numeric value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit">has unit</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://w3id.org/biolink/vocab/has_numeric_value" title="https://w3id.org/biolink/vocab/has_numeric_value">has numeric value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit">has unit</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
@@ -1917,7 +1917,6 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#https://w3id.org/biolink/vocab/has_quantitative_value" title="https://w3id.org/biolink/vocab/has_quantitative_value">has quantitative value</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/hasSample" title="http://www.w3.org/ns/sosa/hasSample">has sample</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/has_sequence_variant" title="https://w3id.org/biolink/vocab/has_sequence_variant">has sequence variant</a></li>
-  <li><a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit"> <span>has unit</span> </a></li>
   <li><a href="#has_biome_term" title="https://w3id.org/mvikg#has_biome_term">has_biome_term</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/in_taxon" title="https://w3id.org/biolink/vocab/in_taxon">in taxon</a></li>
   <li><a href="#http://www.w3.org/ns/sosa/isFeatureOfInterestOf" title="http://www.w3.org/ns/sosa/isFeatureOfInterestOf">is feature of interest of</a></li>
@@ -2266,32 +2265,6 @@ This section provides details for each class and property defined by MVIKG Ontol
     </dt>
     <dd>
      <a href="#https://w3id.org/biolink/vocab/is_sequence_variant_of" title="https://w3id.org/biolink/vocab/is_sequence_variant_of">is sequence variant of</a> <sup class="type-op" title="object property">op</sup>
-    </dd>
-   </dl>
-  </div>
- </div>
- <div class="entity" id="https://w3id.org/biolink/vocab/has_unit">
-  <h3>has unit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_unit</p>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     is also defined as
-    </dt>
-    <dd>
-     data property
     </dd>
    </dl>
   </div>
@@ -2752,6 +2725,7 @@ This section provides details for each class and property defined by MVIKG Ontol
   <li><a href="#https://w3id.org/biolink/vocab/description" title="https://w3id.org/biolink/vocab/description">description</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/end_coordinate" title="https://w3id.org/biolink/vocab/end_coordinate">end coordinate</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/has_numeric_value" title="https://w3id.org/biolink/vocab/has_numeric_value">has numeric value</a></li>
+  <li><a href="#https://w3id.org/biolink/vocab/has_unit" title="https://w3id.org/biolink/vocab/has_unit"> <span>has unit</span> </a></li>
   <li><a href="#has_biome_text" title="https://w3id.org/mvikg#has_biome_text">has_biome_text</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/id" title="https://w3id.org/biolink/vocab/id">id</a></li>
   <li><a href="#https://w3id.org/biolink/vocab/publication_type" title="https://w3id.org/biolink/vocab/publication_type">publication type</a></li>
@@ -2944,6 +2918,26 @@ This section provides details for each class and property defined by MVIKG Ontol
     </dt>
     <dd>
      <a href="http://www.w3.org/2001/XMLSchema#double" target="_blank" title="http://www.w3.org/2001/XMLSchema#double">double</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/biolink/vocab/has_unit">
+  <h3>has unit<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/biolink/vocab/has_unit</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/biolink/vocab/QuantityValue" title="https://w3id.org/biolink/vocab/QuantityValue">quantity value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://purl.obolibrary.org/obo/UO_0000000" target="_blank" title="http://purl.obolibrary.org/obo/UO_0000000">unit</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -3182,6 +3176,7 @@ This section provides details for each class and property defined by MVIKG Ontol
  <h3 id="namedindividuals" class="list">Named Individuals</h3>
  <ul class="hlist">
   <li><a href="#http://purl.obolibrary.org/obo/ECO_0000305" title="http://purl.obolibrary.org/obo/ECO_0000305">curator inference used in manual assertion</a></li>
+  <li><a href="#https://orcid.org/0009-0005-5515-1230" title="https://orcid.org/0009-0005-5515-1230">Disha Tandon</a></li>
   <li><a href="#/linkml" title="https://w3id.org/mvikg/linkml">MVIKG LinkML-generated schema subset</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/ECO_0000035" title="http://purl.obolibrary.org/obo/ECO_0000035">no evidence data found</a></li>
  </ul>
@@ -3191,6 +3186,24 @@ This section provides details for each class and property defined by MVIKG Ontol
   <div class="comment">
    <span class="markdown">A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion.</span>
   </div>
+ </div>
+ <div class="entity" id="https://orcid.org/0009-0005-5515-1230">
+  <h3>Disha Tandon<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://orcid.org/0009-0005-5515-1230</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="http://xmlns.com/foaf/0.1/Person" target="_blank" title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://xmlns.com/foaf/0.1/name" target="_blank" title="http://xmlns.com/foaf/0.1/name">name</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Disha Tandon"</span>
+   </dd>
+  </dl>
  </div>
  <div class="entity" id="/linkml">
   <h3>MVIKG LinkML-generated schema subset<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>

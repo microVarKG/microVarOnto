@@ -10,6 +10,11 @@ echo "================================================"
 
 echo ""
 
+echo "Step 0: Loading author info from ../mvikg/author.conf..."
+. ../mvikg/author.conf
+sed -e "s|AUTHOR_ORCID|$AUTHOR_ORCID|g" -e "s|AUTHOR_NAME|$AUTHOR_NAME|g" \
+  ../mvikg/mvikg-author.ttl.template > ../mvikg/mvikg-author.ttl
+
 echo "Step 1: Merging source ../ontologies..."
 # uo_star.owl replaces qudt_star.owl (retired — see NOTES.md #20 and scripts/extract-qudt.sh).
 robot merge \
@@ -53,6 +58,7 @@ echo "Step 2: Merging schema files..."
 robot merge \
   --input ../mvikg/mvikg-generated-removed.ttl \
   --input ../mvikg/mvikg-annotations.ttl \
+  --input ../mvikg/mvikg-author.ttl \
   --input ../mvikg/mvikg-property-constraints.ttl \
   --input ../mvikg/mvikg-restrictions.ttl \
   --output ../output/temp-mvikg-merged.owl
@@ -78,7 +84,7 @@ robot annotate \
 
 Rather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology." \
   --annotation dc:license "https://creativecommons.org/licenses/by/4.0/" \
-  --annotation dc:creator "MVIKG" \
+  --link-annotation dc:creator "$AUTHOR_ORCID" \
   --annotation owl:versionInfo "0.0.1" \
 
 

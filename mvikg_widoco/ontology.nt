@@ -1,7 +1,7 @@
 <https://w3id.org/mvikg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://w3id.org/mvikg> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/mvikg/0.1.0> .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/abstract> "MVIKG (Multi-Variant Integration Knowledge Graph) is an ontology for integrating bacterial genotype-phenotype data. It links samples, organisms, genomes, sequence variants, phenotypic features, and environmental metadata by combining terms selectively extracted from BioLink, SOSA, RDFS, SKOS, ECO, UO, SO, RO, GOLD, and DCTerms with an MVIKG schema of classes, properties, and restrictions." .
-<https://w3id.org/mvikg> <http://purl.org/dc/terms/creator> "MVIKG" .
+<https://w3id.org/mvikg> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0005-5515-1230> .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/description> "MVIKG addresses the lack of a shared, machine-readable model connecting bacterial genomic variants to the phenotypes and environmental conditions under which they were observed.\n\nRather than modeling this domain from scratch, MVIKG reuses established ontologies wherever possible, extracting only the relevant term subsets, and adds its own classes, properties, and OWL restrictions to express the relationships between genotype, phenotype, and sample context that are not captured by any single source ontology." .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" .
 <https://w3id.org/mvikg> <http://purl.org/dc/terms/title> "MVIKG: Multi-Variant Integration Knowledge Graph" .
@@ -188,6 +188,9 @@
 #
 # http://www.w3.org/2004/02/skos/core#note
 <http://www.w3.org/2004/02/skos/core#note> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+#
+# http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 #
 # https://w3id.org/biolink/vocab/canonical_predicate
 <https://w3id.org/biolink/vocab/canonical_predicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -452,11 +455,6 @@ _:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/biolink/vocab/SequenceVariant> .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2000/01/rdf-schema#label> "has sequence variant" .
 <https://w3id.org/biolink/vocab/has_sequence_variant> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/biolink/biolink-model> .
-#
-# https://w3id.org/biolink/vocab/has_unit
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
-<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/UO_0000000> .
 #
 # https://w3id.org/biolink/vocab/in_taxon
 <https://w3id.org/biolink/vocab/in_taxon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -775,6 +773,8 @@ _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 #
 # https://w3id.org/biolink/vocab/has_unit
 <https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/biolink/vocab/QuantityValue> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/UO_0000000> .
 #
 # https://w3id.org/biolink/vocab/id
 <https://w3id.org/biolink/vocab/id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2038,6 +2038,9 @@ _:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://www.w3.org/ns/sosa/Sample> <http://www.w3.org/2004/02/skos/core#note> "A transient sample, such as a ships-track or flight-line, might be identified and described, but is unlikely to be revisited exactly."@en .
 <http://www.w3.org/ns/sosa/Sample> <http://www.w3.org/2004/02/skos/core#note> "Samples are central to MVIKG, linking organisms, genomes, environments, and phenotypes" .
 #
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+#
 # https://w3id.org/biolink/vocab/Article
 <https://w3id.org/biolink/vocab/Article> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/biolink/vocab/Article> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/biolink/vocab/Publication> .
@@ -2527,18 +2530,19 @@ _:genid165 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid166 .
 _:genid166 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://purl.obolibrary.org/obo/UO_0000000> .
 _:genid166 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
+<https://w3id.org/biolink/vocab/has_unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 _:genid166 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid167 .
-_:genid167 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
+_:genid167 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#double> .
+_:genid167 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
 _:genid167 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid168 .
-_:genid168 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#double> .
+_:genid168 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
 _:genid168 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
 _:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid169 .
 _:genid169 <http://www.w3.org/2002/07/owl#maxCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_numeric_value> .
+_:genid169 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/biolink/vocab/has_unit> .
 _:genid169 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2000/01/rdf-schema#label> "quantity value" .
 <https://w3id.org/biolink/vocab/QuantityValue> <http://www.w3.org/2004/02/skos/core#definition> "A value of an attribute that is quantitative and measurable, expressed as a combination of a unit and a numeric value" .
@@ -2686,6 +2690,12 @@ _:genid181 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://purl.obolibrary.org/obo/ECO_0000305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <http://purl.obolibrary.org/obo/ECO_0000305> <http://www.w3.org/2000/01/rdf-schema#label> "curator inference used in manual assertion"@en .
 <http://purl.obolibrary.org/obo/ECO_0000305> <http://www.w3.org/2004/02/skos/core#definition> "A type of curator inference used when a curator reviewed the literature and made a manual evidence assertion."@en .
+#
+# https://orcid.org/0009-0005-5515-1230
+<https://orcid.org/0009-0005-5515-1230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0005-5515-1230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0005-5515-1230> <http://www.w3.org/2000/01/rdf-schema#label> "Disha Tandon" .
+<https://orcid.org/0009-0005-5515-1230> <http://xmlns.com/foaf/0.1/name> "Disha Tandon" .
 #
 # https://w3id.org/mvikg/linkml
 <https://w3id.org/mvikg/linkml> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .

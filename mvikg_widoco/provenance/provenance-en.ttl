@@ -4,7 +4,7 @@
 @prefix : <> .
 <https://w3id.org/mvikg/0.1.0> a prov:Entity;
 	 dc:title "MVIKG: Multi-Variant Integration Knowledge Graph";
-	 prov:wasAttributedTo :agent0;
+	 prov:wasAttributedTo <https://orcid.org/0009-0005-5515-1230>;
+	 dc:creator <https://orcid.org/0009-0005-5515-1230>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 .
-:agent0 a prov:Agent; foaf:name "MVIKG".

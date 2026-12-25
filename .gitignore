@@ -24,6 +24,7 @@ linkml/gen-owl.log
 linkml/gen-shacl.log
 linkml/mvikg-generated.owl.ttl
 linkml/mvikg-generated.shacl.ttl
+mvikg/mvikg-author.ttl
 
 # softwares
 *jar
